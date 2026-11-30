@@ -161,6 +161,11 @@ export const strings = {
     kanaHintTitle: '想先練練平假名嗎？',
     kanaHintBody: '題目都是用假名寫的，先把平假名練熟，單字會更好上手。',
     kanaHintButton: '來一場平假名 ›',
+    celebrateSkip: '點一下跳過',
+    stampLabel: '今日完成',
+    stampDate: (m: number, d: number) => `${m} / ${d}`,
+    allDoneTitle: '今天的任務全部完成！',
+    allDoneSub: '明天會有新主題，記得回來',
   },
 
   en: {
@@ -306,6 +311,11 @@ export const strings = {
     kanaHintTitle: 'Warm up with hiragana?',
     kanaHintBody: 'Questions are written in kana. Getting comfortable with hiragana makes the words easier.',
     kanaHintButton: 'Play a hiragana round ›',
+    celebrateSkip: 'Tap to skip',
+    stampLabel: 'DONE',
+    stampDate: (m: number, d: number) => `${m} / ${d}`,
+    allDoneTitle: 'All of today\'s missions done!',
+    allDoneSub: 'A new theme is waiting tomorrow',
   },
 };
 

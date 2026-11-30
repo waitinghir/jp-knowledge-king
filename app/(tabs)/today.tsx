@@ -1,5 +1,6 @@
-import { useCallback, useState } from 'react';
-import { Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Animated, Easing, Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFocusEffect, useRouter } from 'expo-router';
 
 import { INITIAL_PLAYER_DATA, type PlayerData } from '../../types';
@@ -10,6 +11,11 @@ import FlameIcon from '../../components/FlameIcon';
 import { useDaily } from '../../utils/useDaily';
 import type { MissionKey } from '../../utils/progress';
 import { logEvent } from '../../utils/telemetry';
+import { localDate } from '../../utils/progress';
+
+// 1.8.4: the first visit after all of today's missions are done plays a short
+// celebration once (banner drops in, today's calendar day gets stamped).
+const CELEBRATED_KEY = 'jp_king_today_celebrated';
 
 export default function TodayScreen() {
   const s = useStrings();
@@ -17,6 +23,33 @@ export default function TodayScreen() {
   const [player, setPlayer] = useState<PlayerData>(INITIAL_PLAYER_DATA);
   useFocusEffect(useCallback(() => { loadPlayerData().then(setPlayer); }, []));
   const d = useDaily();
+  const allDone = !!d && d.missions.length > 0 && d.missionsDone === d.missions.length;
+  const [play, setPlay] = useState(false);
+  const banner = useRef(new Animated.Value(1)).current;
+  const stamp = useRef(new Animated.Value(1)).current;
+  const flame = useRef(new Animated.Value(0)).current;
+  const [focused, setFocused] = useState(0);
+  useFocusEffect(useCallback(() => { setFocused((n) => n + 1); }, []));
+
+  useEffect(() => {
+    if (!allDone || !focused) return;
+    const today = localDate();
+    AsyncStorage.getItem(CELEBRATED_KEY).then((v) => {
+      if (v === today) return;
+      AsyncStorage.setItem(CELEBRATED_KEY, today).catch(() => {});
+      logEvent('today_celebration');
+      banner.setValue(0);
+      stamp.setValue(0);
+      flame.setValue(0);
+      setPlay(true);
+      Animated.sequence([
+        Animated.timing(banner, { toValue: 1, duration: 450, delay: 200, easing: Easing.out(Easing.quad), useNativeDriver: true }),
+        Animated.timing(stamp, { toValue: 1, duration: 450, delay: 150, easing: Easing.out(Easing.back(2)), useNativeDriver: true }),
+        Animated.sequence([0, 1, 0, 1, 0].map((v) =>
+          Animated.timing(flame, { toValue: v, duration: 200, useNativeDriver: true }))),
+      ]).start(() => setPlay(false));
+    }).catch(() => {});
+  }, [allDone, focused, banner, stamp, flame]);
 
   const missionLabel = (key: MissionKey, target: number) => {
     switch (key) {
@@ -47,8 +80,24 @@ export default function TodayScreen() {
       <ScrollView contentContainerStyle={styles.container}>
         <Text style={styles.title}>{s.dailyTitle}</Text>
         <Text style={styles.theme}>{s.todayTheme(themeName(d.theme, getLang()))}</Text>
+        {allDone && (
+          <Animated.View
+            style={[
+              styles.doneBanner,
+              { opacity: banner, transform: [{ translateY: banner.interpolate({ inputRange: [0, 1], outputRange: [-12, 0] }) }] },
+            ]}
+          >
+            <Text style={styles.doneCheck}>✓</Text>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Text style={styles.doneTitle}>{s.allDoneTitle}</Text>
+              <Text style={styles.doneSub}>{s.allDoneSub}</Text>
+            </View>
+          </Animated.View>
+        )}
         <View style={styles.streakRow}>
-          <FlameIcon lit={d.playedToday} size={18} />
+          <Animated.View style={{ transform: [{ scale: flame.interpolate({ inputRange: [0, 1], outputRange: [1, 1.3] }) }] }}>
+            <FlameIcon lit={d.playedToday} size={18} />
+          </Animated.View>
           <Text style={styles.streak}>{s.daysPracticed(d.daysPracticed)} · {s.streakDays(d.streak)}</Text>
         </View>
 
@@ -83,12 +132,23 @@ export default function TodayScreen() {
             {cells.map((day, i) => {
               const stamped = day !== null && d.stampedDaysThisMonth.includes(day);
               const today = day === now.getDate();
+              const animated = today && stamped && play;
               return (
                 <View key={i} style={styles.cell}>
                   {day !== null && (
-                    <View style={[styles.dayCircle, stamped && styles.dayStamped, today && styles.dayToday]}>
+                    <Animated.View
+                      style={[
+                        styles.dayCircle,
+                        stamped && styles.dayStamped,
+                        today && styles.dayToday,
+                        animated && {
+                          opacity: stamp,
+                          transform: [{ scale: stamp.interpolate({ inputRange: [0, 1], outputRange: [2.2, 1] }) }],
+                        },
+                      ]}
+                    >
                       <Text style={[styles.dayText, stamped && styles.dayTextStamped]}>{day}</Text>
-                    </View>
+                    </Animated.View>
                   )}
                 </View>
               );
@@ -114,6 +174,13 @@ const styles = StyleSheet.create({
   container: { padding: 24, paddingTop: 40, gap: 20 },
   title: { fontSize: 24, fontWeight: '900', color: '#fff' },
   theme: { fontSize: 15, color: '#F1C40F', fontWeight: '600' },
+  doneBanner: {
+    flexDirection: 'row', alignItems: 'center', gap: 12,
+    backgroundColor: '#27AE60', borderRadius: 16, paddingVertical: 14, paddingHorizontal: 16, marginTop: -6,
+  },
+  doneCheck: { fontSize: 24, fontWeight: '900', color: '#fff' },
+  doneTitle: { fontSize: 16, fontWeight: '800', color: '#fff' },
+  doneSub: { fontSize: 13, color: '#fff' },
   streakRow: { flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: -10 },
   streak: { fontSize: 14, color: '#95A5A6' },
   card: { backgroundColor: '#34495E', borderRadius: 16, padding: 18, gap: 14 },

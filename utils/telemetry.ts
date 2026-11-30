@@ -115,7 +115,10 @@ export type AppEvent =
   | 'kana_hint_accept'
   | 'battle_background'
   | 'battle_quit'
-  | 'tab_view';
+  | 'tab_view'
+  | 'celebration_shown'
+  | 'celebration_closed'
+  | 'today_celebration';
 
 /** Fire-and-forget event log; never throws, never blocks. */
 export async function logEvent(name: AppEvent, props?: Record<string, string | number | boolean>) {
