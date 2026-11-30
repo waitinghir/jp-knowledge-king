@@ -17,6 +17,8 @@ import { pushPlayerData } from '../../utils/cloudSync';
 import { maybeAskForReview } from '../../utils/reviewPrompt';
 import { answerProps, answerReminderAsk, shouldAskAgain } from '../../utils/reminders';
 import ReminderAsk from '../../components/ReminderAsk';
+import WinCelebration, { type CloseHow } from '../../components/WinCelebration';
+import MissionStamp from '../../components/MissionStamp';
 import { playSound } from '../../utils/sound';
 import { getLang, useStrings } from '../../utils/i18n';
 import { logBattleAnswers, logEvent, newId, reportQuestion, type ReportReason } from '../../utils/telemetry';
@@ -39,6 +41,9 @@ export default function ResultScreen() {
   const [askReminder, setAskReminder] = useState(false);
   const [kanaHint, setKanaHint] = useState(false);
   const [updatedPlayer, setUpdatedPlayer] = useState<PlayerData | null>(null);
+  // 1.8.4: full-screen moment after every win; prompts wait until it closes
+  const [celebrating, setCelebrating] = useState(false);
+  const afterCelebration = useRef<(() => void) | null>(null);
   const battleId = useRef(newId()).current;
   // L5: "report this question" state, per question index
   const [reported, setReported] = useState<Record<number, boolean>>({});
@@ -59,6 +64,7 @@ export default function ResultScreen() {
       };
 
   const config = getOutcomeConfig(s)[result.outcome];
+  const isWin = result.outcome === 'win';
 
   const reportReasons: { key: ReportReason; label: string }[] = [
     { key: 'multiple_correct', label: s.reportMultipleCorrect },
@@ -90,6 +96,25 @@ export default function ResultScreen() {
   const headerScale = useRef(new Animated.Value(0.5)).current;
   const headerOpacity = useRef(new Animated.Value(0)).current;
   const bodyOpacity = useRef(new Animated.Value(0)).current;
+
+  const reveal = () =>
+    Animated.sequence([
+      Animated.parallel([
+        Animated.spring(headerScale, { toValue: 1, useNativeDriver: true }),
+        Animated.timing(headerOpacity, { toValue: 1, duration: 400, useNativeDriver: true }),
+      ]),
+      Animated.timing(bodyOpacity, { toValue: 1, duration: 300, useNativeDriver: true }),
+    ]).start();
+
+  const closeCelebration = (how: CloseHow, ms: number) => {
+    setCelebrating(false);
+    logEvent('celebration_closed', { how, ms, mission: !!daily?.completedToday });
+    reveal();
+    const next = afterCelebration.current;
+    afterCelebration.current = null;
+    // let the overlay fade out before a card or the iOS rating sheet appears
+    if (next) setTimeout(next, 600);
+  };
 
   useEffect(() => {
     // Save result to AsyncStorage; 1.8.0: per-word stats, missions, practised days
@@ -123,13 +148,23 @@ export default function ResultScreen() {
         }
       });
       // "先不要" on first launch → ask once more two battles later; never together with the rating ask
-      shouldAskAgain(d.gamesPlayed).then((again) => {
-        if (again) {
-          setAskReminder(true);
-          logEvent('reminder_ask_shown', { where: 'result' });
-        }
-        maybeAskForReview(result.outcome, d, summary.daysPracticed, again);
-      });
+      const prompts = () =>
+        shouldAskAgain(d.gamesPlayed).then((again) => {
+          if (again) {
+            setAskReminder(true);
+            logEvent('reminder_ask_shown', { where: 'result' });
+          }
+          maybeAskForReview(result.outcome, d, summary.daysPracticed, again);
+        });
+      if (isWin) {
+        afterCelebration.current = prompts;
+        setCelebrating(true);
+        logEvent('celebration_shown', { mission: summary.completedToday, games: d.gamesPlayed });
+      } else {
+        prompts();
+      }
+    }).catch(() => {
+      if (isWin) reveal(); // never leave a win on a blank screen
     });
 
     // L5: anonymous answer log for word bank quality monitoring
@@ -142,14 +177,8 @@ export default function ResultScreen() {
       else if (result.outcome === 'lose') playSound('lose');
     }, delay);
 
-    // Animate header in
-    Animated.sequence([
-      Animated.parallel([
-        Animated.spring(headerScale, { toValue: 1, useNativeDriver: true }),
-        Animated.timing(headerOpacity, { toValue: 1, duration: 400, useNativeDriver: true }),
-      ]),
-      Animated.timing(bodyOpacity, { toValue: 1, duration: 300, useNativeDriver: true }),
-    ]).start();
+    // Animate header in (after a win: once the celebration closes)
+    if (!isWin) reveal();
   }, []);
 
   return (
@@ -171,7 +200,7 @@ export default function ResultScreen() {
         <Animated.View style={[styles.body, { opacity: bodyOpacity }]}>
 
           {/* Daily loop: what this battle did for today's missions and mastery */}
-          {daily && (
+          {daily && !daily.completedToday && (
             <View style={styles.dailyCard}>
               {(daily.newlyMastered > 0 || daily.fixed > 0) && (
                 <Text style={styles.dailyLine}>
@@ -181,11 +210,37 @@ export default function ResultScreen() {
                   ].filter(Boolean).join(' · ')}
                 </Text>
               )}
-              <Text style={styles.dailyMissions}>
-                {daily.completedToday
-                  ? `✓ ${s.todayDone}`
-                  : s.missionsProgress(daily.missionsAfter, daily.missionsTotal)}
-              </Text>
+              {!daily.completedToday && (
+                <Text style={styles.dailyMissions}>
+                  {s.missionsProgress(daily.missionsAfter, daily.missionsTotal)}
+                </Text>
+              )}
+            </View>
+          )}
+
+          {/* This battle completed today's missions: stamp it. After a win the
+              celebration already stamped it, so here it is shown already done. */}
+          {daily?.completedToday && (
+            <View style={styles.stampCard}>
+              <MissionStamp
+                date={s.stampDate(new Date().getMonth() + 1, new Date().getDate())}
+                label={s.stampLabel}
+                size={64}
+                animate={!isWin}
+                delay={700}
+              />
+              <View style={styles.stampText}>
+                <Text style={styles.stampTitle}>{s.allDoneTitle}</Text>
+                <Text style={styles.stampSub}>{s.monthStamps(daily.stampsThisMonth)}</Text>
+                {(daily.newlyMastered > 0 || daily.fixed > 0) && (
+                  <Text style={styles.stampGain}>
+                    {[
+                      daily.fixed > 0 ? s.fixedMistakes(daily.fixed) : null,
+                      daily.newlyMastered > 0 ? s.newlyMastered(daily.newlyMastered) : null,
+                    ].filter(Boolean).join(' · ')}
+                  </Text>
+                )}
+              </View>
             </View>
           )}
 
@@ -395,6 +450,19 @@ export default function ResultScreen() {
           </Pressable>
         </Pressable>
       </Modal>
+      <WinCelebration
+        visible={celebrating}
+        you={result.playerTotalScore}
+        opponent={result.aiTotalScore}
+        newlyMastered={daily?.newlyMastered ?? 0}
+        mission={
+          daily?.completedToday
+            ? { month: new Date().getMonth() + 1, day: new Date().getDate(), monthStamps: daily.stampsThisMonth }
+            : null
+        }
+        s={s}
+        onClose={closeCelebration}
+      />
       <ReminderAsk
         visible={askReminder}
         onChoose={(choice) => {
@@ -557,6 +625,19 @@ const styles = StyleSheet.create({
   // flex: long English lines wrap instead of pushing the mission status off screen
   dailyLine: { flex: 1, marginRight: 12, fontSize: 14, color: '#2ECC71', fontWeight: '600' },
   dailyMissions: { fontSize: 13, color: '#F1C40F', fontWeight: '600' },
+  stampCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 16,
+    backgroundColor: '#34495E',
+    borderRadius: 16,
+    paddingVertical: 14,
+    paddingHorizontal: 18,
+  },
+  stampText: { flex: 1, gap: 4 },
+  stampTitle: { fontSize: 16, fontWeight: '800', color: '#fff' },
+  stampSub: { fontSize: 13, color: '#BDC3C7' },
+  stampGain: { fontSize: 13, color: '#2ECC71', fontWeight: '600' },
   hintCard: {
     flexDirection: 'row',
     alignItems: 'flex-start',

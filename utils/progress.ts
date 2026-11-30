@@ -80,6 +80,8 @@ export interface BattleSummary {
   missionsTotal: number;
   completedToday: boolean;
   daysPracticed: number;
+  /** days stamped (all missions done) this month, including today */
+  stampsThisMonth: number;
 }
 
 // ── Dates (always the phone's local date) ──────────────────────────────────
@@ -490,6 +492,7 @@ export async function recordBattle(input: {
     missionsTotal: missions.length,
     completedToday,
     daysPracticed: state.days.length,
+    stampsThisMonth: state.stamps.filter((d) => d.startsWith(today.slice(0, 8))).length,
   };
 }
 
