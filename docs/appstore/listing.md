@@ -123,6 +123,20 @@ GREAT FOR
 
 ---
 
+## 1.8.4 版本更新說明
+
+**繁體中文**
+```
+・贏得對戰時加入慶祝畫面
+・完成每日任務會蓋上完成章，記錄本月完成天數
+```
+
+**English**
+```
+- A new celebration screen when you win a battle
+- Finishing your daily missions now earns a stamp and counts toward this month
+```
+
 ## 1.8.3 版本更新說明
 
 **繁體中文**
