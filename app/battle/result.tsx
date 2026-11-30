@@ -200,7 +200,7 @@ export default function ResultScreen() {
         <Animated.View style={[styles.body, { opacity: bodyOpacity }]}>
 
           {/* Daily loop: what this battle did for today's missions and mastery */}
-          {daily && (daily.newlyMastered > 0 || daily.fixed > 0 || !daily.completedToday) && (
+          {daily && !daily.completedToday && (
             <View style={styles.dailyCard}>
               {(daily.newlyMastered > 0 || daily.fixed > 0) && (
                 <Text style={styles.dailyLine}>
@@ -232,6 +232,14 @@ export default function ResultScreen() {
               <View style={styles.stampText}>
                 <Text style={styles.stampTitle}>{s.allDoneTitle}</Text>
                 <Text style={styles.stampSub}>{s.monthStamps(daily.stampsThisMonth)}</Text>
+                {(daily.newlyMastered > 0 || daily.fixed > 0) && (
+                  <Text style={styles.stampGain}>
+                    {[
+                      daily.fixed > 0 ? s.fixedMistakes(daily.fixed) : null,
+                      daily.newlyMastered > 0 ? s.newlyMastered(daily.newlyMastered) : null,
+                    ].filter(Boolean).join(' · ')}
+                  </Text>
+                )}
               </View>
             </View>
           )}
@@ -623,14 +631,13 @@ const styles = StyleSheet.create({
     gap: 16,
     backgroundColor: '#34495E',
     borderRadius: 16,
-    borderWidth: 2,
-    borderColor: '#27AE60',
     paddingVertical: 14,
     paddingHorizontal: 18,
   },
   stampText: { flex: 1, gap: 4 },
   stampTitle: { fontSize: 16, fontWeight: '800', color: '#fff' },
   stampSub: { fontSize: 13, color: '#BDC3C7' },
+  stampGain: { fontSize: 13, color: '#2ECC71', fontWeight: '600' },
   hintCard: {
     flexDirection: 'row',
     alignItems: 'flex-start',
