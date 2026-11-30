@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { useIsFocused } from '@react-navigation/native';
 import { useFocusEffect, useRouter } from 'expo-router';
 
 import { INITIAL_PLAYER_DATA, type PlayerData } from '../../types';
@@ -28,8 +29,9 @@ export default function TodayScreen() {
   const banner = useRef(new Animated.Value(1)).current;
   const stamp = useRef(new Animated.Value(1)).current;
   const flame = useRef(new Animated.Value(0)).current;
-  const [focused, setFocused] = useState(0);
-  useFocusEffect(useCallback(() => { setFocused((n) => n + 1); }, []));
+  // Only while the Today tab is on screen: the tab stays mounted in the
+  // background, and missions finishing there must not use up today's play.
+  const focused = useIsFocused();
 
   useEffect(() => {
     if (!allDone || !focused) return;
