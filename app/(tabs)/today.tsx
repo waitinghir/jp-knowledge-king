@@ -65,7 +65,7 @@ export default function TodayScreen() {
 
   const startThemeBattle = async () => {
     const wordLevel = await loadWordLevel();
-    logEvent('theme_battle_start', { level: wordLevel, theme: d?.theme.key ?? '' });
+    logEvent('theme_battle_start', { level: wordLevel, theme: d?.theme.key ?? '', from: 'today' });
     router.push({ pathname: '/battle/matching', params: { wordLevel, theme: '1' } });
   };
 

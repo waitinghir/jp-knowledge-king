@@ -21,6 +21,7 @@ import WinCelebration, { type CloseHow } from '../../components/WinCelebration';
 import MissionStamp from '../../components/MissionStamp';
 import { playSound } from '../../utils/sound';
 import { getLang, useStrings } from '../../utils/i18n';
+import { useDaily } from '../../utils/useDaily';
 import { logBattleAnswers, logEvent, newId, reportQuestion, type ReportReason } from '../../utils/telemetry';
 import type { BattleResult, PlayerData, WordLevel } from '../../types';
 
@@ -38,6 +39,8 @@ export default function ResultScreen() {
   const lang = getLang();
   const params = useLocalSearchParams<{ result: string; wordLevel?: WordLevel; theme?: string }>();
   const [daily, setDaily] = useState<BattleSummary | null>(null);
+  // today's theme key, for the replay's theme_battle_start event
+  const today = useDaily();
   const [askReminder, setAskReminder] = useState(false);
   const [kanaHint, setKanaHint] = useState(false);
   const [updatedPlayer, setUpdatedPlayer] = useState<PlayerData | null>(null);
@@ -288,6 +291,7 @@ export default function ResultScreen() {
                   onPress={async () => {
                     logEvent('kana_hint_accept', { level: params.wordLevel ?? 'all' });
                     await saveWordLevel('hiragana');
+                    logEvent('battle_start', { level: 'hiragana', games: updatedPlayer?.gamesPlayed ?? 0, from: 'kana_hint' });
                     router.replace({ pathname: '/battle/matching', params: { wordLevel: 'hiragana', theme: '' } });
                   }}
                 >
@@ -390,9 +394,15 @@ export default function ResultScreen() {
                 </Pressable>
                 <Pressable
                   style={({ pressed }) => [styles.btnSecondary, pressed && styles.btnPressed]}
-                  onPress={() =>
-                    router.replace({ pathname: '/battle/matching', params: { wordLevel: params.wordLevel ?? 'all', theme: '1' } })
-                  }
+                  onPress={() => {
+                    // 1.8.6: replays were missing from the start events (only Home / Today logged them)
+                    logEvent('theme_battle_start', {
+                      level: params.wordLevel ?? 'all',
+                      theme: today?.theme.key ?? '',
+                      from: 'rematch',
+                    });
+                    router.replace({ pathname: '/battle/matching', params: { wordLevel: params.wordLevel ?? 'all', theme: '1' } });
+                  }}
                 >
                   <Text style={styles.btnSecondaryText}>{s.playAgain}</Text>
                 </Pressable>
@@ -401,12 +411,17 @@ export default function ResultScreen() {
               <>
                 <Pressable
                   style={({ pressed }) => [styles.btnPrimary, pressed && styles.btnPressed]}
-                  onPress={() =>
+                  onPress={() => {
+                    logEvent('battle_start', {
+                      level: params.wordLevel ?? 'all',
+                      games: updatedPlayer?.gamesPlayed ?? 0,
+                      from: 'rematch',
+                    });
                     router.replace({
                       pathname: '/battle/matching',
                       params: { wordLevel: params.wordLevel ?? 'all', theme: '' },
-                    })
-                  }
+                    });
+                  }}
                 >
                   <Text style={styles.btnPrimaryText}>{s.playAgain}</Text>
                 </Pressable>
