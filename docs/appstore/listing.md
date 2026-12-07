@@ -123,6 +123,20 @@ GREAT FOR
 
 ---
 
+## 1.8.5 版本更新說明
+
+**繁體中文**
+```
+・每日提醒改在打完第一場對戰後才詢問，開啟 App 就能直接開始
+・小幅改善與錯誤修正
+```
+
+**English**
+```
+- The daily reminder question now comes after your first battle, so you can start playing right away
+- Minor improvements and bug fixes
+```
+
 ## 1.8.4 版本更新說明
 
 **繁體中文**
