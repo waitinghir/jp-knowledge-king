@@ -118,14 +118,18 @@ export default function SettingsScreen() {
                 </View>
                 {picking && (
                   <View style={styles.pickerBox}>
-                    <DateTimePicker
-                      value={pickTime}
-                      mode="time"
-                      display="spinner"
-                      minuteInterval={5}
-                      themeVariant="dark"
-                      onChange={(_, d) => d && setPickTime(d)}
-                    />
+                    {/* the iOS wheel has a fixed native width (~320pt), wider than this card:
+                        center it and clip the overflow so the selection band stays inside */}
+                    <View style={styles.pickerClip}>
+                      <DateTimePicker
+                        value={pickTime}
+                        mode="time"
+                        display="spinner"
+                        minuteInterval={5}
+                        themeVariant="dark"
+                        onChange={(_, d) => d && setPickTime(d)}
+                      />
+                    </View>
                     <View style={styles.chips}>
                       {custom && (
                         <Pressable style={styles.chip} onPress={() => setCustom(null)}>
@@ -184,4 +188,5 @@ const styles = StyleSheet.create({
   chipText: { fontSize: 14, color: '#95A5A6', fontWeight: '600', textAlign: 'center' },
   chipTextOn: { color: '#fff' },
   pickerBox: { gap: 8 },
+  pickerClip: { alignItems: 'center', overflow: 'hidden', borderRadius: 10 },
 });

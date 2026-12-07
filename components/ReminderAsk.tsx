@@ -36,14 +36,18 @@ export default function ReminderAsk({ visible, onChoose, s }: Props) {
           <Text style={styles.sub}>{s.reminderAskSub}</Text>
           {picking ? (
             <>
-              <DateTimePicker
-                value={time}
-                mode="time"
-                display="spinner"
-                minuteInterval={5}
-                themeVariant="dark"
-                onChange={(_, d) => d && setTime(d)}
-              />
+              {/* the iOS wheel has a fixed native width (~320pt), wider than this card:
+                  center it and clip the overflow so the selection band stays inside */}
+              <View style={styles.pickerClip}>
+                <DateTimePicker
+                  value={time}
+                  mode="time"
+                  display="spinner"
+                  minuteInterval={5}
+                  themeVariant="dark"
+                  onChange={(_, d) => d && setTime(d)}
+                />
+              </View>
               <Pressable
                 style={styles.primary}
                 onPress={() => onChoose(formatTime(time.getHours(), time.getMinutes()))}
@@ -81,6 +85,7 @@ const styles = StyleSheet.create({
   icon: { fontSize: 40, textAlign: 'center' },
   title: { fontSize: 20, fontWeight: '900', color: '#fff', textAlign: 'center' },
   sub: { fontSize: 13, color: '#95A5A6', textAlign: 'center', marginBottom: 8 },
+  pickerClip: { alignItems: 'center', overflow: 'hidden', borderRadius: 10 },
   primary: { backgroundColor: '#C41E3A', borderRadius: 14, paddingVertical: 14, alignItems: 'center' },
   primaryText: { color: '#fff', fontSize: 16, fontWeight: '700' },
   other: { color: '#5DADE2', fontSize: 15, fontWeight: '600', textAlign: 'center', marginTop: 2 },
