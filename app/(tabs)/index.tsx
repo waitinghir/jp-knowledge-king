@@ -16,8 +16,6 @@ import type { PlayerData, WordLevel } from '../../types';
 import { getLang, useStrings } from '../../utils/i18n';
 import { themeName } from '../../utils/remoteData';
 import LevelPicker from '../../components/LevelPicker';
-import ReminderAsk from '../../components/ReminderAsk';
-import { answerProps, answerReminderAsk, loadReminderSettings } from '../../utils/reminders';
 import { logEvent } from '../../utils/telemetry';
 import FlameIcon from '../../components/FlameIcon';
 import { useDaily } from '../../utils/useDaily';
@@ -27,15 +25,9 @@ export default function HomeScreen() {
   const s = useStrings();
   const [player, setPlayer] = useState<PlayerData>(INITIAL_PLAYER_DATA);
   const [wordLevel, setWordLevel] = useState<WordLevel>(DEFAULT_WORD_LEVEL);
-  // First launch: our own reminder card (the iOS dialog follows only if a time is picked)
-  const [askReminder, setAskReminder] = useState(false);
+  // 1.8.5: the reminder ask moved to the first battle's result screen (app/battle/result.tsx)
   useEffect(() => {
     logEvent('home_view');
-    loadReminderSettings().then((r) => {
-      const ask = r.ask === 'never';
-      setAskReminder(ask);
-      if (ask) logEvent('reminder_ask_shown', { where: 'first_open' });
-    });
   }, []);
 
   const daily = useDaily();
@@ -151,16 +143,6 @@ export default function HomeScreen() {
         <Text style={styles.gearText}>⚙︎</Text>
       </Pressable>
 
-      <ReminderAsk
-        visible={askReminder}
-        onChoose={(choice) => {
-          setAskReminder(false);
-          // let the card fade out before the iOS dialog appears
-          logEvent('reminder_answer', { ...answerProps(choice), where: 'first_open' });
-          setTimeout(() => answerReminderAsk(choice, player.gamesPlayed), 350);
-        }}
-        s={s}
-      />
     </SafeAreaView>
   );
 }
