@@ -129,7 +129,7 @@ export default function HomeScreen() {
               pressed && styles.startButtonPressed,
             ]}
             onPress={() => {
-              logEvent('battle_start', { level: wordLevel, games: player.gamesPlayed });
+              logEvent('battle_start', { level: wordLevel, games: player.gamesPlayed, from: 'home' });
               router.push({ pathname: '/battle/matching', params: { wordLevel } });
             }}
           >
