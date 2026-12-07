@@ -93,7 +93,7 @@ export function answerProps(choice: ReminderTime | 'later'): Record<string, stri
   return choice === 'later' || isPreset(choice) ? { choice } : { choice: 'custom', time: choice };
 }
 
-/** The answer to the ask card (first launch, or again at the 2nd battle). */
+/** The answer to the ask card (first battle's result, or again two battles later). */
 export async function answerReminderAsk(choice: ReminderTime | 'later', gamesPlayed: number): Promise<void> {
   const cur = await loadReminderSettings();
   if (choice === 'later') {
@@ -109,10 +109,19 @@ export async function answerReminderAsk(choice: ReminderTime | 'later', gamesPla
   await saveReminderSettings({ enabled: granted, times: [choice], ask: 'answered' });
 }
 
-/** Second (and last) ask: on the result screen of the 2nd battle after "先不要". */
-export async function shouldAskAgain(gamesPlayed: number): Promise<boolean> {
+/**
+ * Which ask (if any) the result screen shows after a battle.
+ * 1.8.5: the first ask moved from first launch to the first battle's result —
+ * 1.8.2–1.8.3 new players allowed it 1/15 on first launch, and some left
+ * without playing right after the card.
+ * - 'first': never asked yet (new install, or an update from before 1.8.0)
+ * - 'again': second (and last) ask, two battles after "先不要"
+ */
+export async function reminderAskAfterBattle(gamesPlayed: number): Promise<'first' | 'again' | null> {
   const cur = await loadReminderSettings();
-  return cur.ask === 'declined' && gamesPlayed >= (cur.declinedAtGames ?? 0) + 2;
+  if (cur.ask === 'never') return 'first';
+  if (cur.ask === 'declined' && gamesPlayed >= (cur.declinedAtGames ?? 0) + 2) return 'again';
+  return null;
 }
 
 // ── Copy (data/push-copy.json, editable without an app update) ────────────

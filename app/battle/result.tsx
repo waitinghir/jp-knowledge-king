@@ -15,7 +15,7 @@ import { shouldShowKanaHint } from '../../utils/kanaHint';
 import { recordBattle, type BattleSummary } from '../../utils/progress';
 import { pushPlayerData } from '../../utils/cloudSync';
 import { maybeAskForReview } from '../../utils/reviewPrompt';
-import { answerProps, answerReminderAsk, shouldAskAgain } from '../../utils/reminders';
+import { answerProps, answerReminderAsk, reminderAskAfterBattle } from '../../utils/reminders';
 import ReminderAsk from '../../components/ReminderAsk';
 import WinCelebration, { type CloseHow } from '../../components/WinCelebration';
 import MissionStamp from '../../components/MissionStamp';
@@ -44,6 +44,8 @@ export default function ResultScreen() {
   // 1.8.4: full-screen moment after every win; prompts wait until it closes
   const [celebrating, setCelebrating] = useState(false);
   const afterCelebration = useRef<(() => void) | null>(null);
+  // which reminder ask is on screen: first one after the first battle, or the second one
+  const askWhere = useRef<'first_battle' | 'result'>('result');
   const battleId = useRef(newId()).current;
   // L5: "report this question" state, per question index
   const [reported, setReported] = useState<Record<number, boolean>>({});
@@ -147,14 +149,16 @@ export default function ResultScreen() {
           logEvent('kana_hint_shown', { level: params.wordLevel ?? 'all', games: d.gamesPlayed });
         }
       });
-      // "先不要" on first launch → ask once more two battles later; never together with the rating ask
+      // Reminder ask after the first battle; "先不要" → once more two battles later.
+      // Never together with the rating ask.
       const prompts = () =>
-        shouldAskAgain(d.gamesPlayed).then((again) => {
-          if (again) {
+        reminderAskAfterBattle(d.gamesPlayed).then((ask) => {
+          if (ask) {
+            askWhere.current = ask === 'first' ? 'first_battle' : 'result';
             setAskReminder(true);
-            logEvent('reminder_ask_shown', { where: 'result' });
+            logEvent('reminder_ask_shown', { where: askWhere.current });
           }
-          maybeAskForReview(result.outcome, d, summary.daysPracticed, again);
+          maybeAskForReview(result.outcome, d, summary.daysPracticed, ask !== null);
         });
       if (isWin) {
         afterCelebration.current = prompts;
@@ -468,7 +472,7 @@ export default function ResultScreen() {
         onChoose={(choice) => {
           setAskReminder(false);
           // let the card fade out before the iOS dialog appears
-          logEvent('reminder_answer', { ...answerProps(choice), where: 'result' });
+          logEvent('reminder_answer', { ...answerProps(choice), where: askWhere.current });
           setTimeout(() => answerReminderAsk(choice, updatedPlayer?.gamesPlayed ?? 0), 350);
         }}
         s={s}
