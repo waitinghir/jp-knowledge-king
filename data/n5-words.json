@@ -8278,5 +8278,2005 @@
       "the 7th, seven days",
       "the 20th, twenty days"
     ]
+  },
+  {
+    "id": "n5_415",
+    "kanji": "あっち",
+    "kana": "あっち",
+    "meaning_zh": "那邊（遠處、口語）",
+    "meaning_en": "over there (casual)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這邊",
+      "哪邊",
+      "上面"
+    ],
+    "distractors_en": [
+      "this way",
+      "which way",
+      "above"
+    ]
+  },
+  {
+    "id": "n5_416",
+    "kanji": "家庭",
+    "kana": "かてい",
+    "meaning_zh": "家庭",
+    "meaning_en": "household, home",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N5",
+    "distractors": [
+      "學校",
+      "公司",
+      "社會"
+    ],
+    "distractors_en": [
+      "school",
+      "company",
+      "society"
+    ]
+  },
+  {
+    "id": "n5_417",
+    "kanji": "ください",
+    "kana": "ください",
+    "meaning_zh": "請給我、請（做…）",
+    "meaning_en": "please (give me / do)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "謝謝",
+      "對不起",
+      "沒關係"
+    ],
+    "distractors_en": [
+      "thank you",
+      "sorry",
+      "never mind"
+    ]
+  },
+  {
+    "id": "n5_418",
+    "kanji": "九つ",
+    "kana": "ここのつ",
+    "meaning_zh": "九個",
+    "meaning_en": "nine (things)",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "四個",
+      "六個",
+      "八個"
+    ],
+    "distractors_en": [
+      "four (things)",
+      "six (things)",
+      "eight (things)"
+    ]
+  },
+  {
+    "id": "n5_419",
+    "kanji": "答える",
+    "kana": "こたえる",
+    "meaning_zh": "回答",
+    "meaning_en": "to answer",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N5",
+    "distractors": [
+      "提問",
+      "忘記",
+      "拒絕"
+    ],
+    "distractors_en": [
+      "to ask",
+      "to forget",
+      "to refuse"
+    ]
+  },
+  {
+    "id": "n5_420",
+    "kanji": "こちら",
+    "kana": "こちら",
+    "meaning_zh": "這邊、這位（禮貌說法）",
+    "meaning_en": "this way, this person (polite)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "那邊",
+      "哪邊",
+      "外面"
+    ],
+    "distractors_en": [
+      "that way",
+      "which way",
+      "outside"
+    ]
+  },
+  {
+    "id": "n5_421",
+    "kanji": "こっち",
+    "kana": "こっち",
+    "meaning_zh": "這邊（口語）",
+    "meaning_en": "this way (casual)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "那邊",
+      "哪邊",
+      "下面"
+    ],
+    "distractors_en": [
+      "that way",
+      "which way",
+      "below"
+    ]
+  },
+  {
+    "id": "n5_422",
+    "kanji": "この",
+    "kana": "この",
+    "meaning_zh": "這個（後接名詞）",
+    "meaning_en": "this (+ noun)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "那個",
+      "哪個",
+      "每個"
+    ],
+    "distractors_en": [
+      "that",
+      "which",
+      "every"
+    ]
+  },
+  {
+    "id": "n5_423",
+    "kanji": "これ",
+    "kana": "これ",
+    "meaning_zh": "這個",
+    "meaning_en": "this (one)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "那個",
+      "哪個",
+      "什麼"
+    ],
+    "distractors_en": [
+      "that (one)",
+      "which (one)",
+      "what"
+    ]
+  },
+  {
+    "id": "n5_424",
+    "kanji": "今月",
+    "kana": "こんげつ",
+    "meaning_zh": "這個月",
+    "meaning_en": "this month",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "上個月",
+      "下個月",
+      "今年"
+    ],
+    "distractors_en": [
+      "last month",
+      "next month",
+      "this year"
+    ]
+  },
+  {
+    "id": "n5_425",
+    "kanji": "こんな",
+    "kana": "こんな",
+    "meaning_zh": "這樣的",
+    "meaning_en": "this kind of",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "那樣的",
+      "怎樣的",
+      "別的"
+    ],
+    "distractors_en": [
+      "that kind of",
+      "what kind of",
+      "other"
+    ]
+  },
+  {
+    "id": "n5_426",
+    "kanji": "先",
+    "kana": "さき",
+    "meaning_zh": "前方、先、之前",
+    "meaning_en": "ahead, first, previous",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "旁邊",
+      "中間",
+      "底下"
+    ],
+    "distractors_en": [
+      "beside",
+      "middle",
+      "bottom"
+    ]
+  },
+  {
+    "id": "n5_427",
+    "kanji": "差す",
+    "kana": "さす",
+    "meaning_zh": "撐（傘）",
+    "meaning_en": "to put up (an umbrella)",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "修理",
+      "借",
+      "丟掉"
+    ],
+    "distractors_en": [
+      "to repair",
+      "to borrow",
+      "to throw away"
+    ]
+  },
+  {
+    "id": "n5_428",
+    "kanji": "再来年",
+    "kana": "さらいねん",
+    "meaning_zh": "後年",
+    "meaning_en": "the year after next",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "去年",
+      "前年",
+      "今年"
+    ],
+    "distractors_en": [
+      "last year",
+      "the year before last",
+      "this year"
+    ]
+  },
+  {
+    "id": "n5_429",
+    "kanji": "三",
+    "kana": "さん",
+    "meaning_zh": "三",
+    "meaning_en": "three",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "一",
+      "六",
+      "九"
+    ],
+    "distractors_en": [
+      "one",
+      "six",
+      "nine"
+    ]
+  },
+  {
+    "id": "n5_430",
+    "kanji": "四",
+    "kana": "よん",
+    "meaning_zh": "四",
+    "meaning_en": "four",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "一",
+      "五",
+      "八"
+    ],
+    "distractors_en": [
+      "one",
+      "five",
+      "eight"
+    ]
+  },
+  {
+    "id": "n5_431",
+    "kanji": "しかし",
+    "kana": "しかし",
+    "meaning_zh": "但是",
+    "meaning_en": "however",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "所以",
+      "而且",
+      "然後"
+    ],
+    "distractors_en": [
+      "therefore",
+      "moreover",
+      "and then"
+    ]
+  },
+  {
+    "id": "n5_432",
+    "kanji": "下",
+    "kana": "した",
+    "meaning_zh": "下面",
+    "meaning_en": "below, under",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "上面",
+      "旁邊",
+      "後面"
+    ],
+    "distractors_en": [
+      "above",
+      "beside",
+      "behind"
+    ]
+  },
+  {
+    "id": "n5_433",
+    "kanji": "七",
+    "kana": "なな",
+    "meaning_zh": "七",
+    "meaning_en": "seven",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "二",
+      "三",
+      "十"
+    ],
+    "distractors_en": [
+      "two",
+      "three",
+      "ten"
+    ]
+  },
+  {
+    "id": "n5_434",
+    "kanji": "自動車",
+    "kana": "じどうしゃ",
+    "meaning_zh": "汽車",
+    "meaning_en": "car, automobile",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel",
+    "level": "N5",
+    "distractors": [
+      "腳踏車",
+      "電車",
+      "飛機"
+    ],
+    "distractors_en": [
+      "bicycle",
+      "train",
+      "airplane"
+    ]
+  },
+  {
+    "id": "n5_435",
+    "kanji": "字引",
+    "kana": "じびき",
+    "meaning_zh": "字典",
+    "meaning_en": "dictionary",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N5",
+    "distractors": [
+      "課本",
+      "筆記本",
+      "報紙"
+    ],
+    "distractors_en": [
+      "textbook",
+      "notebook",
+      "newspaper"
+    ]
+  },
+  {
+    "id": "n5_436",
+    "kanji": "自分",
+    "kana": "じぶん",
+    "meaning_zh": "自己",
+    "meaning_en": "oneself",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N5",
+    "distractors": [
+      "別人",
+      "大家",
+      "朋友"
+    ],
+    "distractors_en": [
+      "others",
+      "everyone",
+      "friend"
+    ]
+  },
+  {
+    "id": "n5_437",
+    "kanji": "閉まる",
+    "kana": "しまる",
+    "meaning_zh": "（門、店）關著、關上",
+    "meaning_en": "to close (by itself)",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "打開",
+      "壞掉",
+      "搬走"
+    ],
+    "distractors_en": [
+      "to open",
+      "to break",
+      "to move away"
+    ]
+  },
+  {
+    "id": "n5_438",
+    "kanji": "締める",
+    "kana": "しめる",
+    "meaning_zh": "繫緊（領帶、安全帶）",
+    "meaning_en": "to tie, to fasten",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "解開",
+      "洗",
+      "買"
+    ],
+    "distractors_en": [
+      "to untie",
+      "to wash",
+      "to buy"
+    ]
+  },
+  {
+    "id": "n5_439",
+    "kanji": "十",
+    "kana": "じゅう",
+    "meaning_zh": "十",
+    "meaning_en": "ten",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "四",
+      "六",
+      "九"
+    ],
+    "distractors_en": [
+      "four",
+      "six",
+      "nine"
+    ]
+  },
+  {
+    "id": "n5_440",
+    "kanji": "しょうゆ",
+    "kana": "しょうゆ",
+    "meaning_zh": "醬油",
+    "meaning_en": "soy sauce",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N5",
+    "distractors": [
+      "醋",
+      "鹽",
+      "砂糖"
+    ],
+    "distractors_en": [
+      "vinegar",
+      "salt",
+      "sugar"
+    ]
+  },
+  {
+    "id": "n5_441",
+    "kanji": "食堂",
+    "kana": "しょくどう",
+    "meaning_zh": "食堂、餐廳",
+    "meaning_en": "dining hall, cafeteria",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N5",
+    "distractors": [
+      "教室",
+      "圖書館",
+      "宿舍"
+    ],
+    "distractors_en": [
+      "classroom",
+      "library",
+      "dormitory"
+    ]
+  },
+  {
+    "id": "n5_442",
+    "kanji": "知る",
+    "kana": "しる",
+    "meaning_zh": "知道",
+    "meaning_en": "to know",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "忘記",
+      "懷疑",
+      "教"
+    ],
+    "distractors_en": [
+      "to forget",
+      "to doubt",
+      "to teach"
+    ]
+  },
+  {
+    "id": "n5_443",
+    "kanji": "白",
+    "kana": "しろ",
+    "meaning_zh": "白色",
+    "meaning_en": "white",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons",
+    "level": "N5",
+    "distractors": [
+      "黑色",
+      "藍色",
+      "紅色"
+    ],
+    "distractors_en": [
+      "black",
+      "blue",
+      "red"
+    ]
+  },
+  {
+    "id": "n5_444",
+    "kanji": "吸う",
+    "kana": "すう",
+    "meaning_zh": "吸（菸、氣）",
+    "meaning_en": "to inhale, to smoke",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "吐出",
+      "吹",
+      "咬"
+    ],
+    "distractors_en": [
+      "to breathe out",
+      "to blow",
+      "to bite"
+    ]
+  },
+  {
+    "id": "n5_445",
+    "kanji": "少ない",
+    "kana": "すくない",
+    "meaning_zh": "少的",
+    "meaning_en": "few, little",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "多的",
+      "大的",
+      "長的"
+    ],
+    "distractors_en": [
+      "many",
+      "big",
+      "long"
+    ]
+  },
+  {
+    "id": "n5_446",
+    "kanji": "すぐに",
+    "kana": "すぐに",
+    "meaning_zh": "馬上",
+    "meaning_en": "immediately",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "慢慢地",
+      "偶爾",
+      "很久以後"
+    ],
+    "distractors_en": [
+      "slowly",
+      "occasionally",
+      "much later"
+    ]
+  },
+  {
+    "id": "n5_447",
+    "kanji": "住む",
+    "kana": "すむ",
+    "meaning_zh": "住",
+    "meaning_en": "to live (in a place)",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "搬走",
+      "旅行",
+      "工作"
+    ],
+    "distractors_en": [
+      "to move out",
+      "to travel",
+      "to work"
+    ]
+  },
+  {
+    "id": "n5_448",
+    "kanji": "する",
+    "kana": "する",
+    "meaning_zh": "做",
+    "meaning_en": "to do",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "休息",
+      "看",
+      "說"
+    ],
+    "distractors_en": [
+      "to rest",
+      "to see",
+      "to say"
+    ]
+  },
+  {
+    "id": "n5_449",
+    "kanji": "背",
+    "kana": "せ",
+    "meaning_zh": "身高、背",
+    "meaning_en": "height, back",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N5",
+    "distractors": [
+      "體重",
+      "頭髮",
+      "臉"
+    ],
+    "distractors_en": [
+      "weight",
+      "hair",
+      "face"
+    ]
+  },
+  {
+    "id": "n5_450",
+    "kanji": "背広",
+    "kana": "せびろ",
+    "meaning_zh": "西裝",
+    "meaning_en": "business suit",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N5",
+    "distractors": [
+      "襯衫",
+      "裙子",
+      "睡衣"
+    ],
+    "distractors_en": [
+      "shirt",
+      "skirt",
+      "pajamas"
+    ]
+  },
+  {
+    "id": "n5_451",
+    "kanji": "千",
+    "kana": "せん",
+    "meaning_zh": "千",
+    "meaning_en": "thousand",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "百",
+      "萬",
+      "十"
+    ],
+    "distractors_en": [
+      "hundred",
+      "ten thousand",
+      "ten"
+    ]
+  },
+  {
+    "id": "n5_452",
+    "kanji": "先週",
+    "kana": "せんしゅう",
+    "meaning_zh": "上週",
+    "meaning_en": "last week",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "下週",
+      "這週",
+      "上個月"
+    ],
+    "distractors_en": [
+      "next week",
+      "this week",
+      "last month"
+    ]
+  },
+  {
+    "id": "n5_453",
+    "kanji": "先生",
+    "kana": "せんせい",
+    "meaning_zh": "老師、醫生",
+    "meaning_en": "teacher, doctor",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N5",
+    "distractors": [
+      "學生",
+      "司機",
+      "店員"
+    ],
+    "distractors_en": [
+      "student",
+      "driver",
+      "shop clerk"
+    ]
+  },
+  {
+    "id": "n5_454",
+    "kanji": "そして",
+    "kana": "そして",
+    "meaning_zh": "然後、而且",
+    "meaning_en": "and, and then",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "但是",
+      "因為",
+      "如果"
+    ],
+    "distractors_en": [
+      "but",
+      "because",
+      "if"
+    ]
+  },
+  {
+    "id": "n5_455",
+    "kanji": "そこ",
+    "kana": "そこ",
+    "meaning_zh": "那裡（離對方近）",
+    "meaning_en": "there (near you)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這裡",
+      "哪裡",
+      "上面"
+    ],
+    "distractors_en": [
+      "here",
+      "where",
+      "above"
+    ]
+  },
+  {
+    "id": "n5_456",
+    "kanji": "そちら",
+    "kana": "そちら",
+    "meaning_zh": "那邊、您那邊（禮貌說法）",
+    "meaning_en": "that way, your side (polite)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這邊",
+      "哪邊",
+      "後面"
+    ],
+    "distractors_en": [
+      "this way",
+      "which way",
+      "behind"
+    ]
+  },
+  {
+    "id": "n5_457",
+    "kanji": "そっち",
+    "kana": "そっち",
+    "meaning_zh": "那邊（離對方近、口語）",
+    "meaning_en": "that way (near you, casual)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這邊",
+      "哪邊",
+      "下面"
+    ],
+    "distractors_en": [
+      "this way",
+      "which way",
+      "below"
+    ]
+  },
+  {
+    "id": "n5_458",
+    "kanji": "その",
+    "kana": "その",
+    "meaning_zh": "那個（後接名詞）",
+    "meaning_en": "that (+ noun)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這個",
+      "哪個",
+      "每個"
+    ],
+    "distractors_en": [
+      "this",
+      "which",
+      "every"
+    ]
+  },
+  {
+    "id": "n5_459",
+    "kanji": "側",
+    "kana": "そば",
+    "meaning_zh": "旁邊",
+    "meaning_en": "beside, near",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "遠方",
+      "對面",
+      "裡面"
+    ],
+    "distractors_en": [
+      "far away",
+      "opposite",
+      "inside"
+    ]
+  },
+  {
+    "id": "n5_460",
+    "kanji": "それ",
+    "kana": "それ",
+    "meaning_zh": "那個",
+    "meaning_en": "that (one)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這個",
+      "哪個",
+      "什麼"
+    ],
+    "distractors_en": [
+      "this (one)",
+      "which (one)",
+      "what"
+    ]
+  },
+  {
+    "id": "n5_461",
+    "kanji": "それから",
+    "kana": "それから",
+    "meaning_zh": "然後、之後",
+    "meaning_en": "and then, after that",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "之前",
+      "但是",
+      "如果"
+    ],
+    "distractors_en": [
+      "before",
+      "but",
+      "if"
+    ]
+  },
+  {
+    "id": "n5_462",
+    "kanji": "それでは",
+    "kana": "それでは",
+    "meaning_zh": "那麼",
+    "meaning_en": "well then",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "但是",
+      "因為",
+      "而且"
+    ],
+    "distractors_en": [
+      "but",
+      "because",
+      "moreover"
+    ]
+  },
+  {
+    "id": "n5_463",
+    "kanji": "大好き",
+    "kana": "だいすき",
+    "meaning_zh": "非常喜歡",
+    "meaning_en": "to love, really like",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "討厭",
+      "害怕",
+      "不在乎"
+    ],
+    "distractors_en": [
+      "to hate",
+      "to be afraid of",
+      "to not care"
+    ]
+  },
+  {
+    "id": "n5_464",
+    "kanji": "大変",
+    "kana": "たいへん",
+    "meaning_zh": "非常、辛苦的",
+    "meaning_en": "very, tough",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "輕鬆的",
+      "普通的",
+      "安全的"
+    ],
+    "distractors_en": [
+      "easy",
+      "ordinary",
+      "safe"
+    ]
+  },
+  {
+    "id": "n5_465",
+    "kanji": "たくさん",
+    "kana": "たくさん",
+    "meaning_zh": "很多",
+    "meaning_en": "many, a lot",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "一點點",
+      "一個",
+      "沒有"
+    ],
+    "distractors_en": [
+      "a little",
+      "one",
+      "none"
+    ]
+  },
+  {
+    "id": "n5_466",
+    "kanji": "立つ",
+    "kana": "たつ",
+    "meaning_zh": "站",
+    "meaning_en": "to stand",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "坐",
+      "躺",
+      "跑"
+    ],
+    "distractors_en": [
+      "to sit",
+      "to lie down",
+      "to run"
+    ]
+  },
+  {
+    "id": "n5_467",
+    "kanji": "縦",
+    "kana": "たて",
+    "meaning_zh": "直的、縱向長度",
+    "meaning_en": "vertical, length",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "橫的",
+      "斜的",
+      "圓的"
+    ],
+    "distractors_en": [
+      "horizontal",
+      "diagonal",
+      "round"
+    ]
+  },
+  {
+    "id": "n5_468",
+    "kanji": "建物",
+    "kana": "たてもの",
+    "meaning_zh": "建築物",
+    "meaning_en": "building",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "公園",
+      "馬路",
+      "田地"
+    ],
+    "distractors_en": [
+      "park",
+      "road",
+      "field"
+    ]
+  },
+  {
+    "id": "n5_469",
+    "kanji": "たばこ",
+    "kana": "たばこ",
+    "meaning_zh": "香菸",
+    "meaning_en": "cigarette, tobacco",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "酒",
+      "茶",
+      "糖果"
+    ],
+    "distractors_en": [
+      "alcohol",
+      "tea",
+      "candy"
+    ]
+  },
+  {
+    "id": "n5_470",
+    "kanji": "誰",
+    "kana": "だれ",
+    "meaning_zh": "誰",
+    "meaning_en": "who",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N5",
+    "distractors": [
+      "哪裡",
+      "什麼時候",
+      "為什麼"
+    ],
+    "distractors_en": [
+      "where",
+      "when",
+      "why"
+    ]
+  },
+  {
+    "id": "n5_471",
+    "kanji": "誰か",
+    "kana": "だれか",
+    "meaning_zh": "某人",
+    "meaning_en": "somebody",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N5",
+    "distractors": [
+      "大家",
+      "沒有人",
+      "自己"
+    ],
+    "distractors_en": [
+      "everyone",
+      "nobody",
+      "oneself"
+    ]
+  },
+  {
+    "id": "n5_472",
+    "kanji": "だんだん",
+    "kana": "だんだん",
+    "meaning_zh": "漸漸地",
+    "meaning_en": "gradually",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "突然",
+      "偶爾",
+      "再次"
+    ],
+    "distractors_en": [
+      "suddenly",
+      "occasionally",
+      "again"
+    ]
+  },
+  {
+    "id": "n5_473",
+    "kanji": "小さな",
+    "kana": "ちいさな",
+    "meaning_zh": "小的",
+    "meaning_en": "small",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "大的",
+      "長的",
+      "重的"
+    ],
+    "distractors_en": [
+      "big",
+      "long",
+      "heavy"
+    ]
+  },
+  {
+    "id": "n5_474",
+    "kanji": "近く",
+    "kana": "ちかく",
+    "meaning_zh": "附近",
+    "meaning_en": "nearby",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "遠處",
+      "海外",
+      "山上"
+    ],
+    "distractors_en": [
+      "far away",
+      "overseas",
+      "in the mountains"
+    ]
+  },
+  {
+    "id": "n5_475",
+    "kanji": "茶碗",
+    "kana": "ちゃわん",
+    "meaning_zh": "飯碗",
+    "meaning_en": "rice bowl",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N5",
+    "distractors": [
+      "筷子",
+      "盤子",
+      "湯匙"
+    ],
+    "distractors_en": [
+      "chopsticks",
+      "plate",
+      "spoon"
+    ]
+  },
+  {
+    "id": "n5_476",
+    "kanji": "ちょうど",
+    "kana": "ちょうど",
+    "meaning_zh": "剛好",
+    "meaning_en": "exactly, just",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "偶爾",
+      "已經",
+      "也許"
+    ],
+    "distractors_en": [
+      "sometimes",
+      "already",
+      "maybe"
+    ]
+  },
+  {
+    "id": "n5_477",
+    "kanji": "ちょっと",
+    "kana": "ちょっと",
+    "meaning_zh": "一點、稍微",
+    "meaning_en": "a little",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "很多",
+      "非常",
+      "完全"
+    ],
+    "distractors_en": [
+      "a lot",
+      "very",
+      "completely"
+    ]
+  },
+  {
+    "id": "n5_478",
+    "kanji": "次",
+    "kana": "つぎ",
+    "meaning_zh": "下一個",
+    "meaning_en": "next",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "上一個",
+      "最後",
+      "第一"
+    ],
+    "distractors_en": [
+      "previous",
+      "last",
+      "first"
+    ]
+  },
+  {
+    "id": "n5_479",
+    "kanji": "着く",
+    "kana": "つく",
+    "meaning_zh": "到達",
+    "meaning_en": "to arrive",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel",
+    "level": "N5",
+    "distractors": [
+      "等待",
+      "離開",
+      "迷路"
+    ],
+    "distractors_en": [
+      "to wait",
+      "to leave",
+      "to get lost"
+    ]
+  },
+  {
+    "id": "n5_480",
+    "kanji": "作る",
+    "kana": "つくる",
+    "meaning_zh": "做、製作",
+    "meaning_en": "to make",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "弄壞",
+      "丟掉",
+      "買"
+    ],
+    "distractors_en": [
+      "to break",
+      "to throw away",
+      "to buy"
+    ]
+  },
+  {
+    "id": "n5_481",
+    "kanji": "付ける",
+    "kana": "つける",
+    "meaning_zh": "打開（電燈）、加上",
+    "meaning_en": "to turn on, to attach",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "關掉",
+      "拿掉",
+      "弄壞"
+    ],
+    "distractors_en": [
+      "to turn off",
+      "to remove",
+      "to break"
+    ]
+  },
+  {
+    "id": "n5_482",
+    "kanji": "勤める",
+    "kana": "つとめる",
+    "meaning_zh": "任職、上班",
+    "meaning_en": "to work for",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N5",
+    "distractors": [
+      "辭職",
+      "休假",
+      "退休"
+    ],
+    "distractors_en": [
+      "to quit",
+      "to take a vacation",
+      "to retire"
+    ]
+  },
+  {
+    "id": "n5_483",
+    "kanji": "つまらない",
+    "kana": "つまらない",
+    "meaning_zh": "無聊的",
+    "meaning_en": "boring",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "有趣的",
+      "可怕的",
+      "好吃的"
+    ],
+    "distractors_en": [
+      "interesting",
+      "scary",
+      "tasty"
+    ]
+  },
+  {
+    "id": "n5_484",
+    "kanji": "出かける",
+    "kana": "でかける",
+    "meaning_zh": "出門",
+    "meaning_en": "to go out",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "回家",
+      "待在家",
+      "睡覺"
+    ],
+    "distractors_en": [
+      "to come home",
+      "to stay home",
+      "to sleep"
+    ]
+  },
+  {
+    "id": "n5_485",
+    "kanji": "できる",
+    "kana": "できる",
+    "meaning_zh": "會、能夠、完成",
+    "meaning_en": "to be able to, to be done",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "不會",
+      "忘記",
+      "放棄"
+    ],
+    "distractors_en": [
+      "cannot",
+      "to forget",
+      "to give up"
+    ]
+  },
+  {
+    "id": "n5_486",
+    "kanji": "でも",
+    "kana": "でも",
+    "meaning_zh": "但是",
+    "meaning_en": "but",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "所以",
+      "然後",
+      "因為"
+    ],
+    "distractors_en": [
+      "so",
+      "and then",
+      "because"
+    ]
+  },
+  {
+    "id": "n5_487",
+    "kanji": "電気",
+    "kana": "でんき",
+    "meaning_zh": "電、電燈",
+    "meaning_en": "electricity, light",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "瓦斯",
+      "水",
+      "風"
+    ],
+    "distractors_en": [
+      "gas",
+      "water",
+      "wind"
+    ]
+  },
+  {
+    "id": "n5_488",
+    "kanji": "戸",
+    "kana": "と",
+    "meaning_zh": "門",
+    "meaning_en": "door",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "窗戶",
+      "牆壁",
+      "地板"
+    ],
+    "distractors_en": [
+      "window",
+      "wall",
+      "floor"
+    ]
+  },
+  {
+    "id": "n5_489",
+    "kanji": "どう",
+    "kana": "どう",
+    "meaning_zh": "怎麼樣、如何",
+    "meaning_en": "how",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "哪裡",
+      "誰",
+      "哪個"
+    ],
+    "distractors_en": [
+      "where",
+      "who",
+      "which"
+    ]
+  },
+  {
+    "id": "n5_490",
+    "kanji": "どうして",
+    "kana": "どうして",
+    "meaning_zh": "為什麼",
+    "meaning_en": "why",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "什麼時候",
+      "哪裡",
+      "誰"
+    ],
+    "distractors_en": [
+      "when",
+      "where",
+      "who"
+    ]
+  },
+  {
+    "id": "n5_491",
+    "kanji": "どうぞ",
+    "kana": "どうぞ",
+    "meaning_zh": "請（用）、請便",
+    "meaning_en": "please (go ahead)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "謝謝",
+      "對不起",
+      "再見"
+    ],
+    "distractors_en": [
+      "thank you",
+      "sorry",
+      "goodbye"
+    ]
+  },
+  {
+    "id": "n5_492",
+    "kanji": "どうも",
+    "kana": "どうも",
+    "meaning_zh": "謝謝、非常",
+    "meaning_en": "thanks, very",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "再見",
+      "晚安",
+      "小心"
+    ],
+    "distractors_en": [
+      "goodbye",
+      "good night",
+      "be careful"
+    ]
+  },
+  {
+    "id": "n5_493",
+    "kanji": "十日",
+    "kana": "とおか",
+    "meaning_zh": "十號、十天",
+    "meaning_en": "the 10th, ten days",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "四號、四天",
+      "六號、六天",
+      "二十號、二十天"
+    ],
+    "distractors_en": [
+      "the 4th, four days",
+      "the 6th, six days",
+      "the 20th, twenty days"
+    ]
+  },
+  {
+    "id": "n5_494",
+    "kanji": "どこ",
+    "kana": "どこ",
+    "meaning_zh": "哪裡",
+    "meaning_en": "where",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這裡",
+      "那裡",
+      "什麼時候"
+    ],
+    "distractors_en": [
+      "here",
+      "there",
+      "when"
+    ]
+  },
+  {
+    "id": "n5_495",
+    "kanji": "所",
+    "kana": "ところ",
+    "meaning_zh": "地方",
+    "meaning_en": "place",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "東西",
+      "聲音",
+      "人"
+    ],
+    "distractors_en": [
+      "thing",
+      "sound",
+      "person"
+    ]
+  },
+  {
+    "id": "n5_496",
+    "kanji": "年",
+    "kana": "とし",
+    "meaning_zh": "年、年紀",
+    "meaning_en": "year, age",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "月",
+      "日",
+      "星期"
+    ],
+    "distractors_en": [
+      "month",
+      "day",
+      "week"
+    ]
+  },
+  {
+    "id": "n5_497",
+    "kanji": "どちら",
+    "kana": "どちら",
+    "meaning_zh": "哪邊、哪一個（禮貌說法）",
+    "meaning_en": "which way, which one (polite)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這邊",
+      "那邊",
+      "為什麼"
+    ],
+    "distractors_en": [
+      "this way",
+      "that way",
+      "why"
+    ]
+  },
+  {
+    "id": "n5_498",
+    "kanji": "どっち",
+    "kana": "どっち",
+    "meaning_zh": "哪邊、哪個（口語）",
+    "meaning_en": "which (casual)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這邊",
+      "那邊",
+      "誰"
+    ],
+    "distractors_en": [
+      "this way",
+      "that way",
+      "who"
+    ]
+  },
+  {
+    "id": "n5_499",
+    "kanji": "とても",
+    "kana": "とても",
+    "meaning_zh": "非常",
+    "meaning_en": "very",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N5",
+    "distractors": [
+      "一點點",
+      "不太",
+      "偶爾"
+    ],
+    "distractors_en": [
+      "a little",
+      "not very",
+      "occasionally"
+    ]
+  },
+  {
+    "id": "n5_500",
+    "kanji": "どなた",
+    "kana": "どなた",
+    "meaning_zh": "哪位（禮貌說法）",
+    "meaning_en": "who (polite)",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N5",
+    "distractors": [
+      "哪裡",
+      "什麼",
+      "為什麼"
+    ],
+    "distractors_en": [
+      "where",
+      "what",
+      "why"
+    ]
+  },
+  {
+    "id": "n5_501",
+    "kanji": "どの",
+    "kana": "どの",
+    "meaning_zh": "哪個（後接名詞）",
+    "meaning_en": "which (+ noun)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這個",
+      "那個",
+      "每個"
+    ],
+    "distractors_en": [
+      "this",
+      "that",
+      "every"
+    ]
+  },
+  {
+    "id": "n5_502",
+    "kanji": "飛ぶ",
+    "kana": "とぶ",
+    "meaning_zh": "飛",
+    "meaning_en": "to fly",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "游泳",
+      "走路",
+      "掉下"
+    ],
+    "distractors_en": [
+      "to swim",
+      "to walk",
+      "to fall"
+    ]
+  },
+  {
+    "id": "n5_503",
+    "kanji": "止まる",
+    "kana": "とまる",
+    "meaning_zh": "停下",
+    "meaning_en": "to stop",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel",
+    "level": "N5",
+    "distractors": [
+      "出發",
+      "轉彎",
+      "加速"
+    ],
+    "distractors_en": [
+      "to depart",
+      "to turn",
+      "to speed up"
+    ]
+  },
+  {
+    "id": "n5_504",
+    "kanji": "鶏肉",
+    "kana": "とりにく",
+    "meaning_zh": "雞肉",
+    "meaning_en": "chicken (meat)",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N5",
+    "distractors": [
+      "豬肉",
+      "牛肉",
+      "魚肉"
+    ],
+    "distractors_en": [
+      "pork",
+      "beef",
+      "fish"
+    ]
+  },
+  {
+    "id": "n5_505",
+    "kanji": "取る",
+    "kana": "とる",
+    "meaning_zh": "拿、取",
+    "meaning_en": "to take",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "放下",
+      "丟掉",
+      "給"
+    ],
+    "distractors_en": [
+      "to put down",
+      "to throw away",
+      "to give"
+    ]
+  },
+  {
+    "id": "n5_506",
+    "kanji": "撮る",
+    "kana": "とる",
+    "meaning_zh": "拍（照片）",
+    "meaning_en": "to take (a photo)",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "唱",
+      "寫",
+      "寄"
+    ],
+    "distractors_en": [
+      "to sing",
+      "to write",
+      "to send"
+    ]
+  },
+  {
+    "id": "n5_507",
+    "kanji": "どれ",
+    "kana": "どれ",
+    "meaning_zh": "哪一個",
+    "meaning_en": "which one",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "這個",
+      "那個",
+      "什麼"
+    ],
+    "distractors_en": [
+      "this one",
+      "that one",
+      "what"
+    ]
+  },
+  {
+    "id": "n5_508",
+    "kanji": "中",
+    "kana": "なか",
+    "meaning_zh": "裡面、中間",
+    "meaning_en": "inside, middle",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "外面",
+      "上面",
+      "旁邊"
+    ],
+    "distractors_en": [
+      "outside",
+      "above",
+      "beside"
+    ]
+  },
+  {
+    "id": "n5_509",
+    "kanji": "無くす",
+    "kana": "なくす",
+    "meaning_zh": "弄丟",
+    "meaning_en": "to lose (something)",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "撿到",
+      "買到",
+      "借到"
+    ],
+    "distractors_en": [
+      "to find",
+      "to buy",
+      "to borrow"
+    ]
+  },
+  {
+    "id": "n5_510",
+    "kanji": "なぜ",
+    "kana": "なぜ",
+    "meaning_zh": "為什麼",
+    "meaning_en": "why",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N5",
+    "distractors": [
+      "什麼時候",
+      "哪裡",
+      "怎麼樣"
+    ],
+    "distractors_en": [
+      "when",
+      "where",
+      "how"
+    ]
+  },
+  {
+    "id": "n5_511",
+    "kanji": "七つ",
+    "kana": "ななつ",
+    "meaning_zh": "七個",
+    "meaning_en": "seven (things)",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "兩個",
+      "五個",
+      "十個"
+    ],
+    "distractors_en": [
+      "two (things)",
+      "five (things)",
+      "ten (things)"
+    ]
+  },
+  {
+    "id": "n5_512",
+    "kanji": "七日",
+    "kana": "なのか",
+    "meaning_zh": "七號、七天",
+    "meaning_en": "the 7th, seven days",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N5",
+    "distractors": [
+      "三號、三天",
+      "五號、五天",
+      "九號、九天"
+    ],
+    "distractors_en": [
+      "the 3rd, three days",
+      "the 5th, five days",
+      "the 9th, nine days"
+    ]
+  },
+  {
+    "id": "n5_513",
+    "kanji": "習う",
+    "kana": "ならう",
+    "meaning_zh": "學習（向人學）",
+    "meaning_en": "to learn (from someone)",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N5",
+    "distractors": [
+      "教",
+      "忘記",
+      "休息"
+    ],
+    "distractors_en": [
+      "to teach",
+      "to forget",
+      "to rest"
+    ]
+  },
+  {
+    "id": "n5_514",
+    "kanji": "なる",
+    "kana": "なる",
+    "meaning_zh": "變成、成為",
+    "meaning_en": "to become",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N5",
+    "distractors": [
+      "停止",
+      "開始",
+      "消失"
+    ],
+    "distractors_en": [
+      "to stop",
+      "to begin",
+      "to disappear"
+    ]
   }
 ]
