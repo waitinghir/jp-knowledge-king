@@ -7763,19 +7763,19 @@
     "id": "n5_389",
     "kanji": "方",
     "kana": "かた",
-    "meaning_zh": "位（敬稱）、方法",
+    "meaning_zh": "人（禮貌說法）、做法",
     "meaning_en": "person (polite), way of doing",
     "category": "人間關係",
     "category_en": "Relationships",
     "level": "N5",
     "distractors": [
       "東西",
-      "地方",
+      "理由",
       "時間"
     ],
     "distractors_en": [
       "thing",
-      "place",
+      "reason",
       "time"
     ]
   },
