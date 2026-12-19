@@ -158,7 +158,7 @@ function pickLine(copy: PushCopy, dayOffset: number, slot: number, d: Daily): Pu
 // never open the app again never report, so open rates read a bit high.
 
 const PLAN_KEY = 'jp_king_reminder_plan';
-type Planned = { at: number; copy: string };
+type Planned = { at: number; copy: string; quiet?: boolean };
 
 async function reportDelivered(granted: boolean) {
   try {
@@ -166,7 +166,7 @@ async function reportDelivered(granted: boolean) {
     const plan: Planned[] = raw ? JSON.parse(raw) : [];
     const now = Date.now();
     if (granted) {
-      plan.filter((p) => p.at <= now).forEach((p) => logEvent('push_delivered', { copy: p.copy }));
+      plan.filter((p) => p.at <= now).forEach((p) => logEvent('push_delivered', { copy: p.copy, quiet: !!p.quiet }));
     }
     await AsyncStorage.setItem(PLAN_KEY, JSON.stringify([]));
   } catch {
@@ -185,13 +185,47 @@ export function rescheduleReminders(): Promise<void> {
   return next;
 }
 
+// ── Quiet (provisional) reminders, 1.8.6 ───────────────────────────────────
+// Almost no new player allows reminders (1/24 since 1.8.2), and players who
+// stop mostly leave after a win with nothing to bring them back. iOS lets an
+// app deliver quietly to Notification Center without asking (provisional
+// authorization); the player can keep or turn them off from the notification.
+// Only for players who played at least once and never said yes to the ask
+// card (no answer yet, or "先不要"): not once reminders were set up via the card
+// or Settings (ask 'answered'), never after a denied system dialog (iOS doesn't
+// allow it then). Sent at the time of day of their last battle.
+
+const { NOT_DETERMINED, PROVISIONAL } = Notifications.IosAuthorizationStatus;
+
+async function allowQuiet(): Promise<boolean> {
+  try {
+    const res = await Notifications.requestPermissionsAsync({
+      ios: { allowAlert: true, allowSound: true, allowBadge: false, allowProvisional: true },
+    });
+    const ok = res.ios?.status === PROVISIONAL;
+    logEvent('reminder_quiet', { granted: ok });
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
+/** Last battle's time of day, rounded to 5 minutes, as "HH:MM". */
+function quietTime(lastPlayedAt: number): ReminderTime {
+  if (!lastPlayedAt) return 'night';
+  const d = new Date(lastPlayedAt);
+  const mins = Math.round((d.getHours() * 60 + d.getMinutes()) / 5) * 5 % (24 * 60);
+  return formatTime(Math.floor(mins / 60), mins % 60);
+}
+
 async function planReminders(): Promise<void> {
   try {
-    const granted = (await Notifications.getPermissionsAsync()).granted;
-    await reportDelivered(granted);
+    const perm = await Notifications.getPermissionsAsync();
+    const granted = perm.granted;
+    let provisional = perm.ios?.status === PROVISIONAL;
+    await reportDelivered(granted || provisional);
     await Notifications.cancelAllScheduledNotificationsAsync();
     const settings = await loadReminderSettings();
-    if (!settings.enabled || settings.times.length === 0 || !granted) return;
 
     const lang = getLang();
     const [daily, copy, themes] = await Promise.all([
@@ -199,13 +233,26 @@ async function planReminders(): Promise<void> {
       loadPushCopy(),
       loadThemes(),
     ]);
+
+    let times = settings.times;
+    let quiet = false;
+    if (!(settings.enabled && granted)) {
+      // never said yes (no answer yet, or "先不要") and has played at least once
+      const eligible = settings.ask !== 'answered' && daily.daysPracticed > 0 && !granted;
+      if (!eligible) return;
+      if (!provisional && perm.ios?.status === NOT_DETERMINED) provisional = await allowQuiet();
+      if (!provisional) return;
+      times = [quietTime(daily.lastPlayedAt)];
+      quiet = true;
+    }
+    if (times.length === 0) return;
     const now = new Date();
     const plan: Planned[] = [];
     const jobs: Promise<unknown>[] = [];
     for (let offset = 0; offset < DAYS_AHEAD; offset++) {
       // Already practised today: skip the rest of today's reminders.
       if (offset === 0 && daily.playedToday) continue;
-      settings.times.forEach((t, slot) => {
+      times.forEach((t, slot) => {
         const hm = timeOf(t);
         if (!hm) return;
         const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, hm.hour, hm.minute);
@@ -213,13 +260,13 @@ async function planReminders(): Promise<void> {
         // A future day's reminder names that day's theme.
         const theme = themeFor(localDate(at), themes);
         const line = pickLine(copy, offset, slot, daily);
-        plan.push({ at: at.getTime(), copy: line.id });
+        plan.push({ at: at.getTime(), copy: line.id, quiet });
         jobs.push(
           Notifications.scheduleNotificationAsync({
             content: {
               title: strings[lang].appName,
               body: fill(line[lang], daily, theme, lang),
-              data: { copy: line.id },
+              data: { copy: line.id, quiet },
             },
             trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at },
           }).catch(() => {}),

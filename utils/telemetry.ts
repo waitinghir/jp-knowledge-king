@@ -108,6 +108,7 @@ export type AppEvent =
   | 'reminder_ask_shown'
   | 'reminder_answer'
   | 'reminder_permission'
+  | 'reminder_quiet'
   | 'open_from_push'
   | 'push_delivered'
   | 'missions_completed'

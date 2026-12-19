@@ -70,6 +70,8 @@ export interface DailySummary {
   reviewWaiting: number;
   /** day-of-month numbers stamped in the current month */
   stampedDaysThisMonth: number[];
+  /** when the last answer was given (ms), 0 if never — quiet reminders go out at this time of day (1.8.6) */
+  lastPlayedAt: number;
 }
 
 export interface BattleSummary {
@@ -306,6 +308,7 @@ export async function loadDaily(level: WordLevel): Promise<DailySummary> {
     stampedDaysThisMonth: state.stamps
       .filter((s) => s.startsWith(monthPrefix))
       .map((s) => Number(s.slice(8))),
+    lastPlayedAt: words.reduce((m, w) => Math.max(m, w.lastAt ?? 0), 0),
   };
 }
 
