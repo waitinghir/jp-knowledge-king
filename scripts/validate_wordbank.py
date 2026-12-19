@@ -88,7 +88,7 @@ READING_EXCEPTIONS |= {('土産', 'みやげ'), ('迷子', 'まいご'), ('微�
                        ('噛む', 'かむ'), ('髭', 'ひげ')}
 # 2026-12 N5 expansion: special readings (風邪, 昨日) and 飴 (missing from kanji_readings.json)
 READING_EXCEPTIONS |= {('風邪', 'かぜ'), ('昨日', 'きのう'), ('飴', 'あめ')}
-READING_EXCEPTIONS |= {('明日', 'あす'), ('二十歳', 'はたち'), ('二十日', 'はつか'), ('二日', 'ふつか'), ('昨夜', 'ゆうべ')}
+READING_EXCEPTIONS |= {('木綿', 'もめん'), ('明日', 'あす'), ('二十歳', 'はたち'), ('二十日', 'はつか'), ('二日', 'ふつか'), ('昨夜', 'ゆうべ')}
 
 
 def hira(s):
