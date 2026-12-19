@@ -86,6 +86,8 @@ READING_EXCEPTIONS |= {('小包', 'こづつみ'), ('田舎', 'いなか'), ('�
 # missing from kanji_readings.json (噛, 髭)
 READING_EXCEPTIONS |= {('土産', 'みやげ'), ('迷子', 'まいご'), ('微笑む', 'ほほえむ'), ('息子', 'むすこ'),
                        ('噛む', 'かむ'), ('髭', 'ひげ')}
+# 2026-12 N5 expansion: special readings (風邪, 昨日) and 飴 (missing from kanji_readings.json)
+READING_EXCEPTIONS |= {('風邪', 'かぜ'), ('昨日', 'きのう'), ('飴', 'あめ')}
 
 
 def hira(s):
