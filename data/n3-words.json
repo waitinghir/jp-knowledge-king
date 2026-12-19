@@ -16678,5 +16678,2005 @@
       "student",
       "boss"
     ]
+  },
+  {
+    "id": "n3_800",
+    "kanji": "主要",
+    "kana": "しゅよう",
+    "meaning_zh": "主要",
+    "meaning_en": "main, principal",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "次要",
+      "偶然",
+      "多餘"
+    ],
+    "distractors_en": [
+      "secondary",
+      "accidental",
+      "unnecessary"
+    ]
+  },
+  {
+    "id": "n3_801",
+    "kanji": "種類",
+    "kana": "しゅるい",
+    "meaning_zh": "種類",
+    "meaning_en": "kind, type",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "數量",
+      "價格",
+      "順序"
+    ],
+    "distractors_en": [
+      "quantity",
+      "price",
+      "order"
+    ]
+  },
+  {
+    "id": "n3_802",
+    "kanji": "順",
+    "kana": "じゅん",
+    "meaning_zh": "順序",
+    "meaning_en": "order, turn",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "理由",
+      "價格",
+      "名字"
+    ],
+    "distractors_en": [
+      "reason",
+      "price",
+      "name"
+    ]
+  },
+  {
+    "id": "n3_803",
+    "kanji": "瞬間",
+    "kana": "しゅんかん",
+    "meaning_zh": "瞬間",
+    "meaning_en": "moment, instant",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N3",
+    "distractors": [
+      "永遠",
+      "整年",
+      "長期"
+    ],
+    "distractors_en": [
+      "forever",
+      "a whole year",
+      "long term"
+    ]
+  },
+  {
+    "id": "n3_804",
+    "kanji": "順調",
+    "kana": "じゅんちょう",
+    "meaning_zh": "順利",
+    "meaning_en": "going well, smooth",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "失敗",
+      "停滯",
+      "混亂"
+    ],
+    "distractors_en": [
+      "failure",
+      "stagnation",
+      "confusion"
+    ]
+  },
+  {
+    "id": "n3_805",
+    "kanji": "順番",
+    "kana": "じゅんばん",
+    "meaning_zh": "順序、輪流",
+    "meaning_en": "turn, order",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "理由",
+      "價格",
+      "數量"
+    ],
+    "distractors_en": [
+      "reason",
+      "price",
+      "quantity"
+    ]
+  },
+  {
+    "id": "n3_806",
+    "kanji": "使用",
+    "kana": "しよう",
+    "meaning_zh": "使用",
+    "meaning_en": "use",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "修理",
+      "丟棄",
+      "收藏"
+    ],
+    "distractors_en": [
+      "repair",
+      "disposal",
+      "collection"
+    ]
+  },
+  {
+    "id": "n3_807",
+    "kanji": "章",
+    "kana": "しょう",
+    "meaning_zh": "章（節）",
+    "meaning_en": "chapter",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "封面",
+      "作者",
+      "價格"
+    ],
+    "distractors_en": [
+      "cover",
+      "author",
+      "price"
+    ]
+  },
+  {
+    "id": "n3_808",
+    "kanji": "賞",
+    "kana": "しょう",
+    "meaning_zh": "獎",
+    "meaning_en": "prize, award",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "罰",
+      "稅",
+      "債"
+    ],
+    "distractors_en": [
+      "punishment",
+      "tax",
+      "debt"
+    ]
+  },
+  {
+    "id": "n3_809",
+    "kanji": "障害",
+    "kana": "しょうがい",
+    "meaning_zh": "障礙",
+    "meaning_en": "obstacle, disability",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "幫助",
+      "捷徑",
+      "獎勵"
+    ],
+    "distractors_en": [
+      "help",
+      "shortcut",
+      "reward"
+    ]
+  },
+  {
+    "id": "n3_810",
+    "kanji": "上京",
+    "kana": "じょうきょう",
+    "meaning_zh": "前往東京（首都）",
+    "meaning_en": "going to Tokyo (the capital)",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel",
+    "level": "N3",
+    "distractors": [
+      "出國",
+      "回鄉",
+      "退休"
+    ],
+    "distractors_en": [
+      "going abroad",
+      "returning home",
+      "retiring"
+    ]
+  },
+  {
+    "id": "n3_811",
+    "kanji": "正午",
+    "kana": "しょうご",
+    "meaning_zh": "正午",
+    "meaning_en": "noon",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N3",
+    "distractors": [
+      "半夜",
+      "清晨",
+      "傍晚"
+    ],
+    "distractors_en": [
+      "midnight",
+      "early morning",
+      "evening"
+    ]
+  },
+  {
+    "id": "n3_812",
+    "kanji": "正直",
+    "kana": "しょうじき",
+    "meaning_zh": "誠實",
+    "meaning_en": "honest",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "說謊",
+      "狡猾",
+      "膽小"
+    ],
+    "distractors_en": [
+      "lying",
+      "cunning",
+      "timid"
+    ]
+  },
+  {
+    "id": "n3_813",
+    "kanji": "常識",
+    "kana": "じょうしき",
+    "meaning_zh": "常識",
+    "meaning_en": "common sense",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "迷信",
+      "謠言",
+      "秘密"
+    ],
+    "distractors_en": [
+      "superstition",
+      "rumor",
+      "secret"
+    ]
+  },
+  {
+    "id": "n3_814",
+    "kanji": "少女",
+    "kana": "しょうじょ",
+    "meaning_zh": "少女",
+    "meaning_en": "girl",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "少年",
+      "老婆婆",
+      "嬰兒"
+    ],
+    "distractors_en": [
+      "boy",
+      "old woman",
+      "baby"
+    ]
+  },
+  {
+    "id": "n3_815",
+    "kanji": "少々",
+    "kana": "しょうしょう",
+    "meaning_zh": "稍微、一點點",
+    "meaning_en": "a little",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "大量",
+      "全部",
+      "非常"
+    ],
+    "distractors_en": [
+      "a lot",
+      "all",
+      "very"
+    ]
+  },
+  {
+    "id": "n3_816",
+    "kanji": "状態",
+    "kana": "じょうたい",
+    "meaning_zh": "狀態",
+    "meaning_en": "condition, state",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "原因",
+      "名字",
+      "地點"
+    ],
+    "distractors_en": [
+      "cause",
+      "name",
+      "place"
+    ]
+  },
+  {
+    "id": "n3_817",
+    "kanji": "上達",
+    "kana": "じょうたつ",
+    "meaning_zh": "進步",
+    "meaning_en": "improvement",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "退步",
+      "放棄",
+      "停滯"
+    ],
+    "distractors_en": [
+      "decline",
+      "giving up",
+      "stagnation"
+    ]
+  },
+  {
+    "id": "n3_818",
+    "kanji": "冗談",
+    "kana": "じょうだん",
+    "meaning_zh": "玩笑",
+    "meaning_en": "joke",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "真話",
+      "命令",
+      "道歉"
+    ],
+    "distractors_en": [
+      "truth",
+      "order",
+      "apology"
+    ]
+  },
+  {
+    "id": "n3_819",
+    "kanji": "上等",
+    "kana": "じょうとう",
+    "meaning_zh": "上等、高級",
+    "meaning_en": "first-class, superior",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "劣等",
+      "普通",
+      "便宜"
+    ],
+    "distractors_en": [
+      "inferior",
+      "ordinary",
+      "cheap"
+    ]
+  },
+  {
+    "id": "n3_820",
+    "kanji": "衝突",
+    "kana": "しょうとつ",
+    "meaning_zh": "衝突、相撞",
+    "meaning_en": "collision, conflict",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel",
+    "level": "N3",
+    "distractors": [
+      "合作",
+      "和好",
+      "避開"
+    ],
+    "distractors_en": [
+      "cooperation",
+      "reconciliation",
+      "avoidance"
+    ]
+  },
+  {
+    "id": "n3_821",
+    "kanji": "商人",
+    "kana": "しょうにん",
+    "meaning_zh": "商人",
+    "meaning_en": "merchant",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "農夫",
+      "士兵",
+      "學者"
+    ],
+    "distractors_en": [
+      "farmer",
+      "soldier",
+      "scholar"
+    ]
+  },
+  {
+    "id": "n3_822",
+    "kanji": "少年",
+    "kana": "しょうねん",
+    "meaning_zh": "少年",
+    "meaning_en": "boy",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "少女",
+      "老人",
+      "嬰兒"
+    ],
+    "distractors_en": [
+      "girl",
+      "old person",
+      "baby"
+    ]
+  },
+  {
+    "id": "n3_823",
+    "kanji": "商売",
+    "kana": "しょうばい",
+    "meaning_zh": "生意、買賣",
+    "meaning_en": "business, trade",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "興趣",
+      "學業",
+      "戰爭"
+    ],
+    "distractors_en": [
+      "hobby",
+      "studies",
+      "war"
+    ]
+  },
+  {
+    "id": "n3_824",
+    "kanji": "消費",
+    "kana": "しょうひ",
+    "meaning_zh": "消費",
+    "meaning_en": "consumption",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N3",
+    "distractors": [
+      "生產",
+      "儲蓄",
+      "收入"
+    ],
+    "distractors_en": [
+      "production",
+      "savings",
+      "income"
+    ]
+  },
+  {
+    "id": "n3_825",
+    "kanji": "消防",
+    "kana": "しょうぼう",
+    "meaning_zh": "消防",
+    "meaning_en": "firefighting",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "警察",
+      "醫療",
+      "郵政"
+    ],
+    "distractors_en": [
+      "police",
+      "medical care",
+      "postal service"
+    ]
+  },
+  {
+    "id": "n3_826",
+    "kanji": "女王",
+    "kana": "じょおう",
+    "meaning_zh": "女王",
+    "meaning_en": "queen",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "國王",
+      "公主",
+      "王子"
+    ],
+    "distractors_en": [
+      "king",
+      "princess",
+      "prince"
+    ]
+  },
+  {
+    "id": "n3_827",
+    "kanji": "職",
+    "kana": "しょく",
+    "meaning_zh": "職業、工作",
+    "meaning_en": "job, occupation",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "興趣",
+      "假期",
+      "住處"
+    ],
+    "distractors_en": [
+      "hobby",
+      "vacation",
+      "residence"
+    ]
+  },
+  {
+    "id": "n3_828",
+    "kanji": "食物",
+    "kana": "しょくもつ",
+    "meaning_zh": "食物",
+    "meaning_en": "food",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N3",
+    "distractors": [
+      "衣服",
+      "房屋",
+      "工具"
+    ],
+    "distractors_en": [
+      "clothes",
+      "house",
+      "tool"
+    ]
+  },
+  {
+    "id": "n3_829",
+    "kanji": "食料",
+    "kana": "しょくりょう",
+    "meaning_zh": "食品、食物",
+    "meaning_en": "food, foodstuffs",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N3",
+    "distractors": [
+      "燃料",
+      "藥品",
+      "武器"
+    ],
+    "distractors_en": [
+      "fuel",
+      "medicine",
+      "weapon"
+    ]
+  },
+  {
+    "id": "n3_830",
+    "kanji": "食糧",
+    "kana": "しょくりょう",
+    "meaning_zh": "糧食",
+    "meaning_en": "food supply, provisions",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N3",
+    "distractors": [
+      "燃料",
+      "武器",
+      "藥品"
+    ],
+    "distractors_en": [
+      "fuel",
+      "weapon",
+      "medicine"
+    ]
+  },
+  {
+    "id": "n3_831",
+    "kanji": "書斎",
+    "kana": "しょさい",
+    "meaning_zh": "書房",
+    "meaning_en": "study (room)",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "廚房",
+      "浴室",
+      "車庫"
+    ],
+    "distractors_en": [
+      "kitchen",
+      "bathroom",
+      "garage"
+    ]
+  },
+  {
+    "id": "n3_832",
+    "kanji": "女子",
+    "kana": "じょし",
+    "meaning_zh": "女子、女生",
+    "meaning_en": "girl, woman",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "男子",
+      "老人",
+      "嬰兒"
+    ],
+    "distractors_en": [
+      "boy",
+      "old person",
+      "baby"
+    ]
+  },
+  {
+    "id": "n3_833",
+    "kanji": "助手",
+    "kana": "じょしゅ",
+    "meaning_zh": "助手",
+    "meaning_en": "assistant",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "老闆",
+      "客人",
+      "對手"
+    ],
+    "distractors_en": [
+      "boss",
+      "guest",
+      "rival"
+    ]
+  },
+  {
+    "id": "n3_834",
+    "kanji": "署名",
+    "kana": "しょめい",
+    "meaning_zh": "簽名",
+    "meaning_en": "signature",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "地址",
+      "日期",
+      "照片"
+    ],
+    "distractors_en": [
+      "address",
+      "date",
+      "photo"
+    ]
+  },
+  {
+    "id": "n3_835",
+    "kanji": "書物",
+    "kana": "しょもつ",
+    "meaning_zh": "書籍",
+    "meaning_en": "books",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "衣物",
+      "食物",
+      "家具"
+    ],
+    "distractors_en": [
+      "clothing",
+      "food",
+      "furniture"
+    ]
+  },
+  {
+    "id": "n3_836",
+    "kanji": "女優",
+    "kana": "じょゆう",
+    "meaning_zh": "女演員",
+    "meaning_en": "actress",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "歌手",
+      "導演",
+      "觀眾"
+    ],
+    "distractors_en": [
+      "singer",
+      "director",
+      "audience"
+    ]
+  },
+  {
+    "id": "n3_837",
+    "kanji": "処理",
+    "kana": "しょり",
+    "meaning_zh": "處理",
+    "meaning_en": "processing, handling",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "放置",
+      "忽略",
+      "拖延"
+    ],
+    "distractors_en": [
+      "leaving as is",
+      "ignoring",
+      "delaying"
+    ]
+  },
+  {
+    "id": "n3_838",
+    "kanji": "知らせ",
+    "kana": "しらせ",
+    "meaning_zh": "通知、消息",
+    "meaning_en": "notice, news",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "秘密",
+      "問題",
+      "命令"
+    ],
+    "distractors_en": [
+      "secret",
+      "question",
+      "order"
+    ]
+  },
+  {
+    "id": "n3_839",
+    "kanji": "尻",
+    "kana": "しり",
+    "meaning_zh": "屁股",
+    "meaning_en": "buttocks",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "背",
+      "肚子",
+      "胸"
+    ],
+    "distractors_en": [
+      "back",
+      "belly",
+      "chest"
+    ]
+  },
+  {
+    "id": "n3_840",
+    "kanji": "印",
+    "kana": "しるし",
+    "meaning_zh": "記號、標記",
+    "meaning_en": "mark, sign",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "聲音",
+      "味道",
+      "溫度"
+    ],
+    "distractors_en": [
+      "sound",
+      "taste",
+      "temperature"
+    ]
+  },
+  {
+    "id": "n3_841",
+    "kanji": "城",
+    "kana": "しろ",
+    "meaning_zh": "城堡",
+    "meaning_en": "castle",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel",
+    "level": "N3",
+    "distractors": [
+      "寺廟",
+      "橋",
+      "港口"
+    ],
+    "distractors_en": [
+      "temple",
+      "bridge",
+      "port"
+    ]
+  },
+  {
+    "id": "n3_842",
+    "kanji": "神経",
+    "kana": "しんけい",
+    "meaning_zh": "神經",
+    "meaning_en": "nerve",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "骨頭",
+      "肌肉",
+      "血液"
+    ],
+    "distractors_en": [
+      "bone",
+      "muscle",
+      "blood"
+    ]
+  },
+  {
+    "id": "n3_843",
+    "kanji": "真剣",
+    "kana": "しんけん",
+    "meaning_zh": "認真",
+    "meaning_en": "serious, earnest",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "隨便",
+      "開玩笑",
+      "懶散"
+    ],
+    "distractors_en": [
+      "careless",
+      "joking",
+      "lazy"
+    ]
+  },
+  {
+    "id": "n3_844",
+    "kanji": "信仰",
+    "kana": "しんこう",
+    "meaning_zh": "信仰",
+    "meaning_en": "faith, belief",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "懷疑",
+      "科學",
+      "政治"
+    ],
+    "distractors_en": [
+      "doubt",
+      "science",
+      "politics"
+    ]
+  },
+  {
+    "id": "n3_845",
+    "kanji": "人工",
+    "kana": "じんこう",
+    "meaning_zh": "人工",
+    "meaning_en": "artificial",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "自然",
+      "野生",
+      "原始"
+    ],
+    "distractors_en": [
+      "natural",
+      "wild",
+      "primitive"
+    ]
+  },
+  {
+    "id": "n3_846",
+    "kanji": "人種",
+    "kana": "じんしゅ",
+    "meaning_zh": "人種",
+    "meaning_en": "race (of people)",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "宗教",
+      "職業",
+      "年齡"
+    ],
+    "distractors_en": [
+      "religion",
+      "occupation",
+      "age"
+    ]
+  },
+  {
+    "id": "n3_847",
+    "kanji": "人生",
+    "kana": "じんせい",
+    "meaning_zh": "人生",
+    "meaning_en": "life (one's life)",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "死亡",
+      "夢",
+      "工作"
+    ],
+    "distractors_en": [
+      "death",
+      "dream",
+      "work"
+    ]
+  },
+  {
+    "id": "n3_848",
+    "kanji": "身体",
+    "kana": "しんたい",
+    "meaning_zh": "身體",
+    "meaning_en": "body",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "心靈",
+      "財產",
+      "名字"
+    ],
+    "distractors_en": [
+      "mind",
+      "property",
+      "name"
+    ]
+  },
+  {
+    "id": "n3_849",
+    "kanji": "身長",
+    "kana": "しんちょう",
+    "meaning_zh": "身高",
+    "meaning_en": "height (of a person)",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "體重",
+      "年齡",
+      "視力"
+    ],
+    "distractors_en": [
+      "weight",
+      "age",
+      "eyesight"
+    ]
+  },
+  {
+    "id": "n3_850",
+    "kanji": "慎重",
+    "kana": "しんちょう",
+    "meaning_zh": "慎重、小心",
+    "meaning_en": "careful, cautious",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "輕率",
+      "大膽",
+      "粗心"
+    ],
+    "distractors_en": [
+      "rash",
+      "bold",
+      "careless"
+    ]
+  },
+  {
+    "id": "n3_851",
+    "kanji": "審判",
+    "kana": "しんぱん",
+    "meaning_zh": "裁判、審判",
+    "meaning_en": "referee, judgment",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "選手",
+      "觀眾",
+      "教練"
+    ],
+    "distractors_en": [
+      "player",
+      "spectator",
+      "coach"
+    ]
+  },
+  {
+    "id": "n3_852",
+    "kanji": "人物",
+    "kana": "じんぶつ",
+    "meaning_zh": "人物",
+    "meaning_en": "person, character",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "動物",
+      "建築",
+      "事件"
+    ],
+    "distractors_en": [
+      "animal",
+      "building",
+      "incident"
+    ]
+  },
+  {
+    "id": "n3_853",
+    "kanji": "進歩",
+    "kana": "しんぽ",
+    "meaning_zh": "進步",
+    "meaning_en": "progress",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "退步",
+      "停滯",
+      "失敗"
+    ],
+    "distractors_en": [
+      "decline",
+      "stagnation",
+      "failure"
+    ]
+  },
+  {
+    "id": "n3_854",
+    "kanji": "信用",
+    "kana": "しんよう",
+    "meaning_zh": "信用、信任",
+    "meaning_en": "trust, credit",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "懷疑",
+      "欺騙",
+      "背叛"
+    ],
+    "distractors_en": [
+      "doubt",
+      "deception",
+      "betrayal"
+    ]
+  },
+  {
+    "id": "n3_855",
+    "kanji": "心理",
+    "kana": "しんり",
+    "meaning_zh": "心理",
+    "meaning_en": "psychology, mentality",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "身體",
+      "地理",
+      "物理"
+    ],
+    "distractors_en": [
+      "body",
+      "geography",
+      "physics"
+    ]
+  },
+  {
+    "id": "n3_856",
+    "kanji": "人類",
+    "kana": "じんるい",
+    "meaning_zh": "人類",
+    "meaning_en": "mankind",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "動物",
+      "植物",
+      "機器"
+    ],
+    "distractors_en": [
+      "animals",
+      "plants",
+      "machines"
+    ]
+  },
+  {
+    "id": "n3_857",
+    "kanji": "巣",
+    "kana": "す",
+    "meaning_zh": "巢",
+    "meaning_en": "nest",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons",
+    "level": "N3",
+    "distractors": [
+      "蛋",
+      "翅膀",
+      "爪子"
+    ],
+    "distractors_en": [
+      "egg",
+      "wing",
+      "claw"
+    ]
+  },
+  {
+    "id": "n3_858",
+    "kanji": "図",
+    "kana": "ず",
+    "meaning_zh": "圖、圖表",
+    "meaning_en": "figure, diagram",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "文字",
+      "聲音",
+      "數字"
+    ],
+    "distractors_en": [
+      "text",
+      "sound",
+      "number"
+    ]
+  },
+  {
+    "id": "n3_859",
+    "kanji": "水準",
+    "kana": "すいじゅん",
+    "meaning_zh": "水準",
+    "meaning_en": "level, standard",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "方向",
+      "顏色",
+      "名字"
+    ],
+    "distractors_en": [
+      "direction",
+      "color",
+      "name"
+    ]
+  },
+  {
+    "id": "n3_860",
+    "kanji": "推薦",
+    "kana": "すいせん",
+    "meaning_zh": "推薦",
+    "meaning_en": "recommendation",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "反對",
+      "批評",
+      "拒絕"
+    ],
+    "distractors_en": [
+      "opposition",
+      "criticism",
+      "refusal"
+    ]
+  },
+  {
+    "id": "n3_861",
+    "kanji": "数字",
+    "kana": "すうじ",
+    "meaning_zh": "數字",
+    "meaning_en": "numeral, figure",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "文字",
+      "圖畫",
+      "顏色"
+    ],
+    "distractors_en": [
+      "letter",
+      "picture",
+      "color"
+    ]
+  },
+  {
+    "id": "n3_862",
+    "kanji": "末",
+    "kana": "すえ",
+    "meaning_zh": "末尾、最後",
+    "meaning_en": "the end",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N3",
+    "distractors": [
+      "開頭",
+      "中間",
+      "頂端"
+    ],
+    "distractors_en": [
+      "beginning",
+      "middle",
+      "top"
+    ]
+  },
+  {
+    "id": "n3_863",
+    "kanji": "姿",
+    "kana": "すがた",
+    "meaning_zh": "身影、樣子",
+    "meaning_en": "figure, appearance",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "聲音",
+      "氣味",
+      "名字"
+    ],
+    "distractors_en": [
+      "voice",
+      "smell",
+      "name"
+    ]
+  },
+  {
+    "id": "n3_864",
+    "kanji": "救う",
+    "kana": "すくう",
+    "meaning_zh": "拯救",
+    "meaning_en": "to rescue",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "傷害",
+      "拋棄",
+      "攻擊"
+    ],
+    "distractors_en": [
+      "to hurt",
+      "to abandon",
+      "to attack"
+    ]
+  },
+  {
+    "id": "n3_865",
+    "kanji": "優れる",
+    "kana": "すぐれる",
+    "meaning_zh": "優秀、出色",
+    "meaning_en": "to excel",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "落後",
+      "平凡",
+      "失敗"
+    ],
+    "distractors_en": [
+      "to fall behind",
+      "to be ordinary",
+      "to fail"
+    ]
+  },
+  {
+    "id": "n3_866",
+    "kanji": "少しも",
+    "kana": "すこしも",
+    "meaning_zh": "一點也（不）",
+    "meaning_en": "(not) at all",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "非常",
+      "全部",
+      "常常"
+    ],
+    "distractors_en": [
+      "very",
+      "all",
+      "often"
+    ]
+  },
+  {
+    "id": "n3_867",
+    "kanji": "過ごす",
+    "kana": "すごす",
+    "meaning_zh": "度過",
+    "meaning_en": "to spend (time)",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N3",
+    "distractors": [
+      "開始",
+      "預約",
+      "取消"
+    ],
+    "distractors_en": [
+      "to begin",
+      "to reserve",
+      "to cancel"
+    ]
+  },
+  {
+    "id": "n3_868",
+    "kanji": "筋",
+    "kana": "すじ",
+    "meaning_zh": "筋、條理；情節",
+    "meaning_en": "muscle, line; plot",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "骨頭",
+      "皮膚",
+      "毛髮"
+    ],
+    "distractors_en": [
+      "bone",
+      "skin",
+      "hair"
+    ]
+  },
+  {
+    "id": "n3_869",
+    "kanji": "進める",
+    "kana": "すすめる",
+    "meaning_zh": "推進、進行",
+    "meaning_en": "to advance, to proceed with",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "停止",
+      "後退",
+      "取消"
+    ],
+    "distractors_en": [
+      "to stop",
+      "to retreat",
+      "to cancel"
+    ]
+  },
+  {
+    "id": "n3_870",
+    "kanji": "勧める",
+    "kana": "すすめる",
+    "meaning_zh": "推薦、勸",
+    "meaning_en": "to recommend, to advise",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "禁止",
+      "反對",
+      "阻止"
+    ],
+    "distractors_en": [
+      "to forbid",
+      "to oppose",
+      "to prevent"
+    ]
+  },
+  {
+    "id": "n3_871",
+    "kanji": "ずっと",
+    "kana": "ずっと",
+    "meaning_zh": "一直；…得多",
+    "meaning_en": "all the time; by far",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "偶爾",
+      "稍微",
+      "一下子"
+    ],
+    "distractors_en": [
+      "occasionally",
+      "slightly",
+      "for a moment"
+    ]
+  },
+  {
+    "id": "n3_872",
+    "kanji": "すてき",
+    "kana": "すてき",
+    "meaning_zh": "很棒的、漂亮的",
+    "meaning_en": "lovely, wonderful",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "醜的",
+      "無聊的",
+      "討厭的"
+    ],
+    "distractors_en": [
+      "ugly",
+      "boring",
+      "annoying"
+    ]
+  },
+  {
+    "id": "n3_873",
+    "kanji": "既に",
+    "kana": "すでに",
+    "meaning_zh": "已經",
+    "meaning_en": "already",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N3",
+    "distractors": [
+      "還沒",
+      "將來",
+      "剛要"
+    ],
+    "distractors_en": [
+      "not yet",
+      "in the future",
+      "about to"
+    ]
+  },
+  {
+    "id": "n3_874",
+    "kanji": "すなわち",
+    "kana": "すなわち",
+    "meaning_zh": "即、也就是",
+    "meaning_en": "that is, namely",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "但是",
+      "如果",
+      "或者"
+    ],
+    "distractors_en": [
+      "but",
+      "if",
+      "or"
+    ]
+  },
+  {
+    "id": "n3_875",
+    "kanji": "全て",
+    "kana": "すべて",
+    "meaning_zh": "全部",
+    "meaning_en": "all, everything",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "一部分",
+      "一點點",
+      "一個"
+    ],
+    "distractors_en": [
+      "a part",
+      "a little",
+      "one"
+    ]
+  },
+  {
+    "id": "n3_876",
+    "kanji": "済ませる",
+    "kana": "すませる",
+    "meaning_zh": "辦完、解決",
+    "meaning_en": "to finish, to settle",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N3",
+    "distractors": [
+      "開始",
+      "延期",
+      "放棄"
+    ],
+    "distractors_en": [
+      "to begin",
+      "to postpone",
+      "to give up"
+    ]
+  },
+  {
+    "id": "n3_877",
+    "kanji": "すみません",
+    "kana": "すみません",
+    "meaning_zh": "對不起、不好意思",
+    "meaning_en": "excuse me, sorry",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "你好",
+      "再見",
+      "晚安"
+    ],
+    "distractors_en": [
+      "hello",
+      "goodbye",
+      "good night"
+    ]
+  },
+  {
+    "id": "n3_878",
+    "kanji": "鋭い",
+    "kana": "するどい",
+    "meaning_zh": "尖銳、敏銳",
+    "meaning_en": "sharp",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "鈍的",
+      "圓的",
+      "軟的"
+    ],
+    "distractors_en": [
+      "dull",
+      "round",
+      "soft"
+    ]
+  },
+  {
+    "id": "n3_879",
+    "kanji": "性",
+    "kana": "せい",
+    "meaning_zh": "性別；性質",
+    "meaning_en": "sex, gender; nature",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "年齡",
+      "職業",
+      "住址"
+    ],
+    "distractors_en": [
+      "age",
+      "occupation",
+      "address"
+    ]
+  },
+  {
+    "id": "n3_880",
+    "kanji": "せい",
+    "kana": "せい",
+    "meaning_zh": "緣故、怪（某人）",
+    "meaning_en": "fault, because of",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "功勞",
+      "機會",
+      "計畫"
+    ],
+    "distractors_en": [
+      "credit",
+      "chance",
+      "plan"
+    ]
+  },
+  {
+    "id": "n3_881",
+    "kanji": "税",
+    "kana": "ぜい",
+    "meaning_zh": "稅",
+    "meaning_en": "tax",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N3",
+    "distractors": [
+      "薪水",
+      "利息",
+      "獎金"
+    ],
+    "distractors_en": [
+      "salary",
+      "interest",
+      "bonus"
+    ]
+  },
+  {
+    "id": "n3_882",
+    "kanji": "世紀",
+    "kana": "せいき",
+    "meaning_zh": "世紀",
+    "meaning_en": "century",
+    "category": "時間",
+    "category_en": "Time",
+    "level": "N3",
+    "distractors": [
+      "季節",
+      "星期",
+      "秒"
+    ],
+    "distractors_en": [
+      "season",
+      "week",
+      "second"
+    ]
+  },
+  {
+    "id": "n3_883",
+    "kanji": "請求",
+    "kana": "せいきゅう",
+    "meaning_zh": "請求、要求（付款）",
+    "meaning_en": "claim, demand (payment)",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N3",
+    "distractors": [
+      "拒絕",
+      "贈送",
+      "道歉"
+    ],
+    "distractors_en": [
+      "refusal",
+      "gift",
+      "apology"
+    ]
+  },
+  {
+    "id": "n3_884",
+    "kanji": "清潔",
+    "kana": "せいけつ",
+    "meaning_zh": "清潔、乾淨",
+    "meaning_en": "clean",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "骯髒",
+      "混亂",
+      "吵雜"
+    ],
+    "distractors_en": [
+      "dirty",
+      "messy",
+      "noisy"
+    ]
+  },
+  {
+    "id": "n3_885",
+    "kanji": "正式",
+    "kana": "せいしき",
+    "meaning_zh": "正式",
+    "meaning_en": "formal, official",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "非正式",
+      "臨時",
+      "私人"
+    ],
+    "distractors_en": [
+      "informal",
+      "temporary",
+      "private"
+    ]
+  },
+  {
+    "id": "n3_886",
+    "kanji": "精神",
+    "kana": "せいしん",
+    "meaning_zh": "精神",
+    "meaning_en": "spirit, mind",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "身體",
+      "財產",
+      "外表"
+    ],
+    "distractors_en": [
+      "body",
+      "property",
+      "appearance"
+    ]
+  },
+  {
+    "id": "n3_887",
+    "kanji": "成人",
+    "kana": "せいじん",
+    "meaning_zh": "成人",
+    "meaning_en": "adult",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "兒童",
+      "嬰兒",
+      "青少年"
+    ],
+    "distractors_en": [
+      "child",
+      "baby",
+      "teenager"
+    ]
+  },
+  {
+    "id": "n3_888",
+    "kanji": "精々",
+    "kana": "せいぜい",
+    "meaning_zh": "頂多、盡量",
+    "meaning_en": "at most, as much as possible",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "完全不",
+      "絕對",
+      "偶爾"
+    ],
+    "distractors_en": [
+      "not at all",
+      "absolutely",
+      "occasionally"
+    ]
+  },
+  {
+    "id": "n3_889",
+    "kanji": "製造",
+    "kana": "せいぞう",
+    "meaning_zh": "製造",
+    "meaning_en": "manufacture",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "消費",
+      "販賣",
+      "破壞"
+    ],
+    "distractors_en": [
+      "consumption",
+      "sales",
+      "destruction"
+    ]
+  },
+  {
+    "id": "n3_890",
+    "kanji": "贅沢",
+    "kana": "ぜいたく",
+    "meaning_zh": "奢侈",
+    "meaning_en": "luxury",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N3",
+    "distractors": [
+      "節儉",
+      "貧窮",
+      "簡單"
+    ],
+    "distractors_en": [
+      "thrift",
+      "poverty",
+      "simplicity"
+    ]
+  },
+  {
+    "id": "n3_891",
+    "kanji": "成長",
+    "kana": "せいちょう",
+    "meaning_zh": "成長",
+    "meaning_en": "growth",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "衰退",
+      "停止",
+      "死亡"
+    ],
+    "distractors_en": [
+      "decline",
+      "stopping",
+      "death"
+    ]
+  },
+  {
+    "id": "n3_892",
+    "kanji": "青年",
+    "kana": "せいねん",
+    "meaning_zh": "青年",
+    "meaning_en": "young person",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "老人",
+      "兒童",
+      "嬰兒"
+    ],
+    "distractors_en": [
+      "old person",
+      "child",
+      "baby"
+    ]
+  },
+  {
+    "id": "n3_893",
+    "kanji": "製品",
+    "kana": "せいひん",
+    "meaning_zh": "產品",
+    "meaning_en": "product",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "原料",
+      "工具",
+      "廢料"
+    ],
+    "distractors_en": [
+      "raw material",
+      "tool",
+      "waste"
+    ]
+  },
+  {
+    "id": "n3_894",
+    "kanji": "生命",
+    "kana": "せいめい",
+    "meaning_zh": "生命",
+    "meaning_en": "life",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "死亡",
+      "財產",
+      "名譽"
+    ],
+    "distractors_en": [
+      "death",
+      "property",
+      "honor"
+    ]
+  },
+  {
+    "id": "n3_895",
+    "kanji": "整理",
+    "kana": "せいり",
+    "meaning_zh": "整理",
+    "meaning_en": "putting in order",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N3",
+    "distractors": [
+      "弄亂",
+      "購買",
+      "破壞"
+    ],
+    "distractors_en": [
+      "messing up",
+      "buying",
+      "destroying"
+    ]
+  },
+  {
+    "id": "n3_896",
+    "kanji": "咳",
+    "kana": "せき",
+    "meaning_zh": "咳嗽",
+    "meaning_en": "cough",
+    "category": "健康",
+    "category_en": "Health",
+    "level": "N3",
+    "distractors": [
+      "發燒",
+      "頭痛",
+      "腹痛"
+    ],
+    "distractors_en": [
+      "fever",
+      "headache",
+      "stomachache"
+    ]
+  },
+  {
+    "id": "n3_897",
+    "kanji": "石炭",
+    "kana": "せきたん",
+    "meaning_zh": "煤炭",
+    "meaning_en": "coal",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons",
+    "level": "N3",
+    "distractors": [
+      "木材",
+      "鐵",
+      "鹽"
+    ],
+    "distractors_en": [
+      "timber",
+      "iron",
+      "salt"
+    ]
+  },
+  {
+    "id": "n3_898",
+    "kanji": "世間",
+    "kana": "せけん",
+    "meaning_zh": "社會、世人",
+    "meaning_en": "the world, society",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N3",
+    "distractors": [
+      "家庭",
+      "自己",
+      "內心"
+    ],
+    "distractors_en": [
+      "family",
+      "oneself",
+      "inner heart"
+    ]
+  },
+  {
+    "id": "n3_899",
+    "kanji": "説",
+    "kana": "せつ",
+    "meaning_zh": "學說、說法",
+    "meaning_en": "theory, opinion",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N3",
+    "distractors": [
+      "證據",
+      "數字",
+      "圖片"
+    ],
+    "distractors_en": [
+      "evidence",
+      "number",
+      "picture"
+    ]
   }
 ]
