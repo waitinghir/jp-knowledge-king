@@ -32311,12 +32311,12 @@
     "distractors": [
       "剪刀",
       "膠水",
-      "秤"
+      "鉛筆"
     ],
     "distractors_en": [
       "scissors",
       "glue",
-      "scale"
+      "pencil"
     ]
   },
   {
@@ -33450,13 +33450,13 @@
     "level": "N2",
     "distractors": [
       "拿走",
-      "寄出",
-      "藏起"
+      "藏起",
+      "吃掉"
     ],
     "distractors_en": [
       "to take away",
-      "to send out",
-      "to hide"
+      "to hide",
+      "to eat up"
     ]
   },
   {
@@ -33490,13 +33490,13 @@
     "level": "N2",
     "distractors": [
       "推開",
-      "移走",
-      "散開"
+      "散開",
+      "燒掉"
     ],
     "distractors_en": [
       "to push away",
-      "to move away",
-      "to scatter"
+      "to scatter",
+      "to burn"
     ]
   },
   {
@@ -34037,6 +34037,246 @@
       "wooden board",
       "glass",
       "iron plate"
+    ]
+  },
+  {
+    "id": "n2_1701",
+    "kanji": "連合",
+    "kana": "れんごう",
+    "meaning_zh": "聯合",
+    "meaning_en": "union, alliance",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N2",
+    "distractors": [
+      "分裂",
+      "獨立",
+      "對立"
+    ],
+    "distractors_en": [
+      "split",
+      "independence",
+      "confrontation"
+    ]
+  },
+  {
+    "id": "n2_1702",
+    "kanji": "ろうそく",
+    "kana": "ろうそく",
+    "meaning_zh": "蠟燭",
+    "meaning_en": "candle",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N2",
+    "distractors": [
+      "燈泡",
+      "手電筒",
+      "火柴"
+    ],
+    "distractors_en": [
+      "light bulb",
+      "flashlight",
+      "match"
+    ]
+  },
+  {
+    "id": "n2_1703",
+    "kanji": "録音",
+    "kana": "ろくおん",
+    "meaning_zh": "錄音",
+    "meaning_en": "audio recording",
+    "category": "日常生活",
+    "category_en": "Daily Life",
+    "level": "N2",
+    "distractors": [
+      "唱歌",
+      "攝影",
+      "繪畫"
+    ],
+    "distractors_en": [
+      "singing",
+      "photography",
+      "painting"
+    ]
+  },
+  {
+    "id": "n2_1704",
+    "kanji": "和英",
+    "kana": "わえい",
+    "meaning_zh": "日英（辭典）",
+    "meaning_en": "Japanese-English (dictionary)",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N2",
+    "distractors": [
+      "中英",
+      "德日",
+      "法日"
+    ],
+    "distractors_en": [
+      "Chinese-English",
+      "German-Japanese",
+      "French-Japanese"
+    ]
+  },
+  {
+    "id": "n2_1705",
+    "kanji": "分かれる",
+    "kana": "わかれる",
+    "meaning_zh": "分開、分歧",
+    "meaning_en": "to branch off, to split",
+    "category": "基本動詞",
+    "category_en": "Verbs",
+    "level": "N2",
+    "distractors": [
+      "合併",
+      "集合",
+      "統一"
+    ],
+    "distractors_en": [
+      "to merge",
+      "to gather",
+      "to unify"
+    ]
+  },
+  {
+    "id": "n2_1706",
+    "kanji": "若々しい",
+    "kana": "わかわかしい",
+    "meaning_zh": "年輕有活力",
+    "meaning_en": "youthful",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N2",
+    "distractors": [
+      "衰老",
+      "疲憊",
+      "沉悶"
+    ],
+    "distractors_en": [
+      "aged",
+      "exhausted",
+      "dull"
+    ]
+  },
+  {
+    "id": "n2_1707",
+    "kanji": "湧く",
+    "kana": "わく",
+    "meaning_zh": "湧出；產生（興趣等）",
+    "meaning_en": "to gush; to arise",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons",
+    "level": "N2",
+    "distractors": [
+      "乾涸",
+      "消失",
+      "凍結"
+    ],
+    "distractors_en": [
+      "to dry up",
+      "to disappear",
+      "to freeze"
+    ]
+  },
+  {
+    "id": "n2_1708",
+    "kanji": "詫びる",
+    "kana": "わびる",
+    "meaning_zh": "道歉",
+    "meaning_en": "to apologize",
+    "category": "人間關係",
+    "category_en": "Relationships",
+    "level": "N2",
+    "distractors": [
+      "責怪",
+      "讚美",
+      "感謝"
+    ],
+    "distractors_en": [
+      "to blame",
+      "to praise",
+      "to thank"
+    ]
+  },
+  {
+    "id": "n2_1709",
+    "kanji": "和服",
+    "kana": "わふく",
+    "meaning_zh": "和服",
+    "meaning_en": "Japanese clothing",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N2",
+    "distractors": [
+      "西裝",
+      "制服",
+      "泳衣"
+    ],
+    "distractors_en": [
+      "suit",
+      "uniform",
+      "swimsuit"
+    ]
+  },
+  {
+    "id": "n2_1710",
+    "kanji": "割り算",
+    "kana": "わりざん",
+    "meaning_zh": "除法",
+    "meaning_en": "division (math)",
+    "category": "職場學校",
+    "category_en": "Work & School",
+    "level": "N2",
+    "distractors": [
+      "加法",
+      "減法",
+      "乘法"
+    ],
+    "distractors_en": [
+      "addition",
+      "subtraction",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "n2_1711",
+    "kanji": "割と",
+    "kana": "わりと",
+    "meaning_zh": "比較、相對地",
+    "meaning_en": "relatively",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives",
+    "level": "N2",
+    "distractors": [
+      "絕對地",
+      "完全",
+      "一點也不"
+    ],
+    "distractors_en": [
+      "absolutely",
+      "completely",
+      "not at all"
+    ]
+  },
+  {
+    "id": "n2_1712",
+    "kanji": "碗",
+    "kana": "わん",
+    "meaning_zh": "碗",
+    "meaning_en": "bowl",
+    "category": "買物食事",
+    "category_en": "Shopping & Food",
+    "level": "N2",
+    "distractors": [
+      "筷子",
+      "盤子",
+      "湯匙"
+    ],
+    "distractors_en": [
+      "chopsticks",
+      "plate",
+      "spoon"
     ]
   }
 ]
