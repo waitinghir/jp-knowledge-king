@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { Animated, Easing, StyleSheet, Text, View } from 'react-native';
+import { Animated, Easing, StyleSheet, View } from 'react-native';
+import { Text } from './Text';
 
 interface Props {
   /** first line, e.g. "11 / 30" */
@@ -68,11 +69,11 @@ const styles = StyleSheet.create({
   circle: {
     position: 'absolute',
     borderWidth: 3,
-    borderColor: '#E74C3C',
+    borderColor: '#BC002D',
     alignItems: 'center',
     justifyContent: 'center',
     paddingHorizontal: 8,
   },
-  date: { color: '#E74C3C', fontWeight: '700' },
-  label: { color: '#E74C3C', fontWeight: '900' },
+  date: { color: '#BC002D', fontWeight: '700' },
+  label: { color: '#BC002D', fontWeight: '900' },
 });

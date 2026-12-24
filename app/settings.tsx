@@ -9,7 +9,6 @@ import {
   ScrollView,
   StyleSheet,
   Switch,
-  Text,
   View,
 } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -26,7 +25,9 @@ import {
   type ReminderSettings,
   type ReminderTime,
 } from '../utils/reminders';
+import { BORDER, C } from '../utils/theme';
 import DateTimePicker from '@react-native-community/datetimepicker';
+import { Text } from '../components/Text';
 
 export default function SettingsScreen() {
   const router = useRouter();
@@ -94,7 +95,7 @@ export default function SettingsScreen() {
           <View style={styles.card}>
             <View style={styles.row}>
               <Text style={styles.label}>{s.settingsReminder}</Text>
-              <Switch value={reminder} onValueChange={setReminder} trackColor={{ true: '#C41E3A' }} />
+              <Switch value={reminder} onValueChange={setReminder} trackColor={{ true: C.red }} />
             </View>
             {reminder && (
               <View style={styles.rowColumn}>
@@ -126,7 +127,7 @@ export default function SettingsScreen() {
                         mode="time"
                         display="spinner"
                         minuteInterval={5}
-                        themeVariant="dark"
+                        themeVariant="light"
                         onChange={(_, d) => d && setPickTime(d)}
                       />
                     </View>
@@ -162,31 +163,24 @@ export default function SettingsScreen() {
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#2C3E50' },
-  container: { padding: 24, gap: 16 },
-  headerRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 },
-  title: { fontSize: 24, fontWeight: '900', color: '#fff' },
-  close: { fontSize: 15, color: '#95A5A6' },
-  card: { backgroundColor: '#34495E', borderRadius: 16, padding: 18, gap: 14 },
+  safe: { flex: 1, backgroundColor: C.white },
+  container: { padding: 20, gap: 16 },
+  headerRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 },
+  title: { fontSize: 30, fontWeight: '900', color: C.ink },
+  close: { fontSize: 16, fontWeight: '700', color: C.mute },
+  card: { backgroundColor: C.white, borderWidth: BORDER, borderColor: C.ink, borderRadius: 24, padding: 16, gap: 14 },
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   rowColumn: { gap: 10 },
-  label: { fontSize: 16, color: '#fff' },
-  subLabel: { fontSize: 13, color: '#95A5A6' },
-  note: { fontSize: 12, color: '#7F8C8D' },
-  chips: { flexDirection: 'row', gap: 10 },
+  label: { fontSize: 17, fontWeight: '900', color: C.ink },
+  subLabel: { fontSize: 13, color: C.mute },
+  chips: { flexDirection: 'row', gap: 8 },
   chip: {
-    flex: 1,
-    paddingVertical: 10,
-    paddingHorizontal: 6,
-    borderRadius: 10,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 1,
-    borderColor: '#4A6278',
+    flex: 1, paddingVertical: 10, paddingHorizontal: 6, borderRadius: 14, borderWidth: 3, borderColor: C.ink,
+    alignItems: 'center', justifyContent: 'center',
   },
-  chipOn: { backgroundColor: '#C41E3A', borderColor: '#C41E3A' },
-  chipText: { fontSize: 14, color: '#95A5A6', fontWeight: '600', textAlign: 'center' },
-  chipTextOn: { color: '#fff' },
+  chipOn: { backgroundColor: C.red },
+  chipText: { fontSize: 14, color: C.ink, fontWeight: '700', textAlign: 'center' },
+  chipTextOn: { color: C.white },
   pickerBox: { gap: 8 },
   pickerClip: { alignItems: 'center', overflow: 'hidden', borderRadius: 10 },
 });

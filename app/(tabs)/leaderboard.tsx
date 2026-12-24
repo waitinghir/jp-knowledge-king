@@ -4,14 +4,16 @@ import {
   SafeAreaView,
   ScrollView,
   StyleSheet,
-  Text,
   View,
 } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { loadPlayerData } from '../../utils/storage';
 import { getWeekId, getOrCreateLeaderboardState, buildLeaderboard } from '../../utils/leaderboard';
 import { useStrings } from '../../utils/i18n';
+import { BORDER, C } from '../../utils/theme';
+import Oni from '../../components/Oni';
 import type { LeaderboardEntry } from '../../types';
+import { Text } from '../../components/Text';
 
 const MEDAL = ['🥇', '🥈', '🥉'];
 
@@ -58,7 +60,7 @@ export default function LeaderboardScreen() {
     return (
       <SafeAreaView style={styles.safe}>
         <View style={styles.center}>
-          <ActivityIndicator color="#C41E3A" size="large" />
+          <ActivityIndicator color={C.red} size="large" />
         </View>
       </SafeAreaView>
     );
@@ -72,7 +74,7 @@ export default function LeaderboardScreen() {
           <Text style={styles.subtitle}>{s.leaderboardSubtitle}</Text>
         </View>
         <View style={styles.center}>
-          <Text style={styles.calcIcon}>⏳</Text>
+          <Oni size={150} mood="think" arms="hip" />
           <Text style={styles.calcTitle}>{s.leaderboardCalculating}</Text>
           <Text style={styles.calcHint}>{s.leaderboardCalculatingHint}</Text>
         </View>
@@ -162,84 +164,63 @@ export default function LeaderboardScreen() {
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#2C3E50' },
+  safe: { flex: 1, backgroundColor: C.white },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 12, padding: 32 },
 
   // Header
-  header: { alignItems: 'center', paddingTop: 16, paddingBottom: 8, gap: 4 },
-  title: { fontSize: 22, fontWeight: '900', color: '#fff', letterSpacing: 1 },
-  subtitle: { fontSize: 12, color: '#7F8C8D' },
+  header: { alignItems: 'center', paddingTop: 12, paddingBottom: 8, gap: 2 },
+  title: { fontSize: 30, fontWeight: '900', color: C.ink },
+  subtitle: { fontSize: 14, color: C.mute },
 
   // Calculating state
-  calcIcon: { fontSize: 48 },
-  calcTitle: { fontSize: 20, fontWeight: '700', color: '#fff' },
-  calcHint: { fontSize: 13, color: '#7F8C8D', textAlign: 'center', lineHeight: 20 },
+  calcTitle: { fontSize: 22, fontWeight: '900', color: C.ink, marginTop: 8 },
+  calcHint: { fontSize: 15, color: C.mute, textAlign: 'center', lineHeight: 22 },
 
   // Podium
-  podium: {
-    flexDirection: 'row',
-    alignItems: 'flex-end',
-    justifyContent: 'center',
-    paddingHorizontal: 16,
-    paddingTop: 8,
-    gap: 8,
-  },
+  podium: { flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'center', paddingTop: 8, gap: 8 },
   podiumItem: { alignItems: 'center', flex: 1, gap: 4 },
   p1: { marginBottom: 0 },
   p2: { marginBottom: 0 },
   p3: { marginBottom: 0 },
-
-  crown: { fontSize: 20 },
-
+  crown: { fontSize: 24 },
   podiumAvatar: {
-    width: 44, height: 44, borderRadius: 22,
+    width: 50, height: 50, borderRadius: 25, borderWidth: BORDER, borderColor: C.ink,
     alignItems: 'center', justifyContent: 'center',
   },
-  podiumAvatarLarge: { width: 56, height: 56, borderRadius: 28 },
-  podiumAvatarText: { fontSize: 18, fontWeight: 'bold', color: '#fff' },
-  podiumAvatarTextLarge: { fontSize: 22 },
-
-  podiumName: { fontSize: 11, color: '#BDC3C7', textAlign: 'center' },
-  podiumNameLarge: { fontSize: 13, color: '#fff', fontWeight: '700' },
-  podiumScore: { fontSize: 13, fontWeight: 'bold', color: '#F39C12' },
-  podiumScoreLarge: { fontSize: 16 },
-
+  podiumAvatarLarge: { width: 66, height: 66, borderRadius: 33 },
+  podiumAvatarText: { fontSize: 18, fontWeight: '900', color: C.white },
+  podiumAvatarTextLarge: { fontSize: 25 },
+  podiumName: { fontSize: 13, fontWeight: '700', color: C.ink, textAlign: 'center' },
+  podiumNameLarge: { fontSize: 15, fontWeight: '900' },
+  podiumScore: { fontSize: 15, fontWeight: '900', color: C.ink },
+  podiumScoreLarge: { fontSize: 19 },
   podiumBlock: {
-    width: '100%', borderRadius: 6,
-    alignItems: 'center', justifyContent: 'center', paddingVertical: 6,
+    width: '100%', borderWidth: BORDER, borderColor: C.ink, borderTopLeftRadius: 16, borderTopRightRadius: 16,
+    alignItems: 'center', justifyContent: 'center',
   },
-  podiumBlock1: { height: 56, backgroundColor: '#F39C12' },
-  podiumBlock2: { height: 44, backgroundColor: '#95A5A6' },
-  podiumBlock3: { height: 34, backgroundColor: '#CD7F32' },
-  podiumMedal: { fontSize: 20 },
+  podiumBlock1: { height: 74, backgroundColor: C.yellow },
+  podiumBlock2: { height: 56, backgroundColor: '#D9DCE3' },
+  podiumBlock3: { height: 44, backgroundColor: '#E9A66B' },
+  podiumMedal: { fontSize: 24 },
 
   // List
-  body: { paddingHorizontal: 16, paddingBottom: 24, gap: 16 },
-  list: { gap: 6 },
-
+  body: { paddingHorizontal: 20, paddingBottom: 24, gap: 16 },
+  list: { gap: 8 },
   row: {
-    flexDirection: 'row', alignItems: 'center', gap: 10,
-    backgroundColor: '#34495E', borderRadius: 12,
-    paddingVertical: 10, paddingHorizontal: 14,
+    flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: C.white,
+    borderWidth: 3, borderColor: C.ink, borderRadius: 18, paddingVertical: 8, paddingHorizontal: 14,
   },
-  rowPlayer: {
-    backgroundColor: '#4A1020',
-    borderWidth: 1, borderColor: '#C41E3A',
-  },
-
-  rank: { fontSize: 13, fontWeight: 'bold', color: '#7F8C8D', width: 20, textAlign: 'center' },
-  rankPlayer: { color: '#C41E3A' },
-
+  rowPlayer: { backgroundColor: C.red },
+  rank: { fontSize: 15, fontWeight: '900', color: C.ink, width: 22, textAlign: 'center' },
+  rankPlayer: { color: C.white },
   avatar: {
-    width: 32, height: 32, borderRadius: 16,
+    width: 34, height: 34, borderRadius: 17, borderWidth: 3, borderColor: C.ink,
     alignItems: 'center', justifyContent: 'center',
   },
-  avatarText: { fontSize: 13, fontWeight: 'bold', color: '#fff' },
-
-  name: { flex: 1, fontSize: 14, color: '#fff' },
-  namePlayer: { fontWeight: '700' },
-  meBadge: { fontSize: 10, color: '#C41E3A', fontWeight: '900' },
-
-  score: { fontSize: 14, fontWeight: 'bold', color: '#F39C12' },
-  scorePlayer: { color: '#C41E3A' },
+  avatarText: { fontSize: 13, fontWeight: '900', color: C.white },
+  name: { flex: 1, fontSize: 16, fontWeight: '700', color: C.ink },
+  namePlayer: { fontWeight: '900', color: C.white },
+  meBadge: { fontSize: 11, color: C.yellow, fontWeight: '900' },
+  score: { fontSize: 17, fontWeight: '900', color: C.ink },
+  scorePlayer: { color: C.white },
 });

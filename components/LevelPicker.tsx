@@ -5,13 +5,15 @@ import {
   Pressable,
   ScrollView,
   StyleSheet,
-  Text,
   View,
 } from 'react-native';
 
 import type { WordLevel } from '../types';
 import type { Strings } from '../utils/i18n';
+import { BORDER, C } from '../utils/theme';
+import { MaterialIcons } from '@expo/vector-icons';
 import { markLevelHintSeen, shouldShowLevelHint } from '../utils/storage';
+import { Text } from './Text';
 
 // One ladder from easiest to hardest: kana first, then JLPT levels.
 export const LEVELS: WordLevel[] = ['hiragana', 'katakana', 'N5', 'N4', 'N3', 'N2', '生活', 'all'];
@@ -112,7 +114,9 @@ export default function LevelPicker({ value, onChange, s }: Props) {
           disabled={index === 0}
           hitSlop={12}
         >
-          <Text style={[styles.arrowText, index === 0 && styles.arrowDisabled]}>‹</Text>
+          <View style={[styles.arrowFace, index === 0 && styles.arrowDisabled]}>
+            <MaterialIcons name="chevron-left" size={32} color={C.ink} />
+          </View>
         </Pressable>
         <Pressable
           style={[styles.arrow, styles.arrowRight]}
@@ -120,7 +124,9 @@ export default function LevelPicker({ value, onChange, s }: Props) {
           disabled={index === LEVELS.length - 1}
           hitSlop={12}
         >
-          <Text style={[styles.arrowText, index === LEVELS.length - 1 && styles.arrowDisabled]}>›</Text>
+          <View style={[styles.arrowFace, index === LEVELS.length - 1 && styles.arrowDisabled]}>
+            <MaterialIcons name="chevron-right" size={32} color={C.ink} />
+          </View>
         </Pressable>
       </View>
 
@@ -136,18 +142,21 @@ export default function LevelPicker({ value, onChange, s }: Props) {
 }
 
 const styles = StyleSheet.create({
-  wrap: { alignSelf: 'stretch', alignItems: 'center', gap: 12 },
-  pager: { alignSelf: 'stretch', height: 84 },
-  page: { alignItems: 'center', justifyContent: 'center', gap: 4 },
-  label: { fontSize: 40, fontWeight: '800', color: '#fff', letterSpacing: 1 },
-  labelKana: { fontSize: 44 },
-  caption: { fontSize: 13, color: '#95A5A6' },
-  arrow: { position: 'absolute', top: 0, bottom: 0, justifyContent: 'center', paddingHorizontal: 8 },
+  wrap: { alignSelf: 'stretch', alignItems: 'center', gap: 8 },
+  pager: { alignSelf: 'stretch', height: 78 },
+  page: { alignItems: 'center', justifyContent: 'center' },
+  label: { fontSize: 46, lineHeight: 54, fontWeight: '900', color: C.ink },
+  labelKana: { fontSize: 42 },
+  caption: { fontSize: 14, fontWeight: '700', color: C.ink },
+  arrow: { position: 'absolute', top: 0, bottom: 0, justifyContent: 'center' },
   arrowLeft: { left: 0 },
   arrowRight: { right: 0 },
-  arrowText: { fontSize: 36, color: '#95A5A6', fontWeight: '300' },
+  arrowFace: {
+    width: 50, height: 50, borderRadius: 18, borderWidth: BORDER, borderBottomWidth: 8, borderColor: C.ink,
+    backgroundColor: C.white, alignItems: 'center', justifyContent: 'center',
+  },
   arrowDisabled: { opacity: 0.2 },
   dots: { flexDirection: 'row', gap: 8, alignItems: 'center' },
-  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: '#4A6278' },
-  dotActive: { width: 18, backgroundColor: '#C41E3A' },
+  dot: { width: 7, height: 7, borderRadius: 4, backgroundColor: '#C9C9CE' },
+  dotActive: { width: 20, backgroundColor: C.red },
 });

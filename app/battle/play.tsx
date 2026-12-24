@@ -2,17 +2,19 @@ import { useEffect, useRef, useState } from 'react';
 import {
   Animated,
   AppState,
-  SafeAreaView,
-  ScrollView,
   StyleSheet,
-  Text,
   View,
+  useWindowDimensions,
 } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import Timer from '../../components/Timer';
 import OptionButton from '../../components/OptionButton';
-import ScoreBoard from '../../components/ScoreBoard';
+import BattleStage from '../../components/BattleStage';
+import { Rays } from '../../components/Pop';
+import { BORDER, C } from '../../utils/theme';
 import { questionsFor } from '../../utils/question';
 import { composeBattle, loadComposeInput, loadThemeFor, themePool } from '../../utils/progress';
 import { themeName, type Theme } from '../../utils/remoteData';
@@ -27,6 +29,7 @@ import { logEvent } from '../../utils/telemetry';
 
 import type { Word, Question, Answer, AIOpponent, BattleResult, WordLevel } from '../../types';
 import type { OptionState } from '../../components/OptionButton';
+import { Text } from '../../components/Text';
 
 const TOTAL_QUESTIONS = 5;
 const QUESTION_DURATION = 10; // seconds
@@ -37,6 +40,8 @@ type QuestionPhase = 'answering' | 'feedback';
 export default function PlayScreen() {
   const router = useRouter();
   const s = useStrings();
+  const insets = useSafeAreaInsets();
+  const { width, height } = useWindowDimensions();
   const params = useLocalSearchParams<{
     opponentName: string;
     opponentLevel: string;
@@ -291,174 +296,133 @@ export default function PlayScreen() {
   // ── Render ────────────────────────────────────────────────────────────────
   if (!currentQuestion) {
     return (
-      <SafeAreaView style={styles.safe}>
-        <View style={styles.loading}>
-          <Text style={styles.loadingText}>{s.loading}</Text>
-        </View>
-      </SafeAreaView>
+      <View style={[styles.screen, styles.loading]}>
+        <StatusBar style="light" />
+        <Text style={styles.loadingText}>{s.loading}</Text>
+      </View>
     );
   }
 
+  // The answer to the current question, while it is being shown
+  const shown = phase === 'feedback' && playerAnswers.length === qIndex + 1;
+  const mine = shown ? playerAnswers[qIndex] : null;
+  const theirs = shown ? aiAnswers[qIndex] : null;
+  const option = (i: number) => (
+    <OptionButton label={currentQuestion.options[i]} onPress={() => handleAnswer(i)} state={optionStates[i]} />
+  );
+
   return (
-    <SafeAreaView style={styles.safe}>
-      {/* Score board */}
-      <ScoreBoard
+    <View style={styles.screen}>
+      <StatusBar style="light" />
+      <Rays width={width} height={height} cx={width / 2} cy={height * 0.5} color={C.redLight} />
+      <BattleStage
         playerScore={playerScore}
         playerLevel={playerLevel}
         opponentScore={aiScore}
-        opponent={opponent}
-        currentQuestion={qIndex + 1}
-        totalQuestions={TOTAL_QUESTIONS}
-      />
-
-      <ScrollView contentContainerStyle={styles.body} bounces={false}>
-
-        {/* Japanese word */}
-        <Animated.View
-          style={[styles.wordCard, { opacity: wordFade, transform: [{ translateY: wordSlide }] }]}
-        >
-          <Text style={styles.kana}>{currentQuestion.word.kana}</Text>
-          <View style={styles.tagRow}>
-            {currentQuestion.missed && <Text style={styles.missedTag}>{s.lastMissed}</Text>}
-            <Text style={styles.category}>
-              {isThemeBattle && theme
-                ? s.themeBattle(themeName(theme, getLang()))
-                : getLang() === 'en'
-                  ? currentQuestion.word.category_en
-                  : currentQuestion.word.category}
-            </Text>
-          </View>
-        </Animated.View>
-
-        {/* Timer */}
+        opponentName={opponent.name}
+        hurry={elapsed >= QUESTION_DURATION / 2}
+        feedback={mine && theirs ? { player: mine.isCorrect, opponent: theirs.isCorrect } : null}
+      >
         <Timer
           duration={QUESTION_DURATION}
           elapsed={elapsed}
           isRunning={phase === 'answering'}
+          verdict={mine ? (mine.isCorrect ? 'right' : 'wrong') : null}
         />
+      </BattleStage>
 
-        {/* AI indicator */}
-        {aiChoiceIndex !== null && (
-          <View style={styles.aiIndicator}>
-            <Text style={styles.aiIndicatorText}>
-              {s.aiIndicator(
-                opponent.name,
-                !!aiAnswers[aiAnswers.length - 1]?.isCorrect,
-                aiAnswers[aiAnswers.length - 1]?.timeUsed.toFixed(1) ?? '0'
-              )}
+      <View style={[styles.body, { paddingBottom: Math.max(insets.bottom, 12) }]}>
+        {/* Japanese word */}
+        <Animated.View style={[styles.wordEdge, { opacity: wordFade, transform: [{ translateY: wordSlide }] }]}>
+          <View style={styles.wordCard}>
+            <View
+              style={styles.pips}
+              accessible
+              accessibilityLabel={s.questionOf(qIndex + 1, TOTAL_QUESTIONS)}
+            >
+              {Array.from({ length: TOTAL_QUESTIONS }, (_, i) => (
+                <View
+                  key={i}
+                  style={[
+                    styles.pip,
+                    playerAnswers[i]
+                      ? { backgroundColor: playerAnswers[i].isCorrect ? C.green : C.ink }
+                      : i === qIndex && { backgroundColor: C.yellow },
+                  ]}
+                />
+              ))}
+            </View>
+            <Text style={styles.kana} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.4}>
+              {currentQuestion.word.kana}
             </Text>
+            {mine ? (
+              <Text style={[styles.verdict, mine.isCorrect ? styles.right : styles.wrong]} numberOfLines={1} adjustsFontSizeToFit>
+                {mine.isCorrect
+                  ? s.correctGain(mine.score)
+                  : s.correctAnswer(currentQuestion.options[currentQuestion.correctIndex])}
+              </Text>
+            ) : (
+              <View style={styles.tagRow}>
+                {currentQuestion.missed && <Text style={styles.missedTag}>{s.lastMissed}</Text>}
+                <Text style={styles.category}>
+                  {isThemeBattle && theme
+                    ? s.themeBattle(themeName(theme, getLang()))
+                    : getLang() === 'en'
+                      ? currentQuestion.word.category_en
+                      : currentQuestion.word.category}
+                </Text>
+              </View>
+            )}
           </View>
-        )}
+        </Animated.View>
 
         {/* Options 2×2 grid */}
-        <View style={styles.optionsGrid}>
-          <View style={styles.optionRow}>
-            <OptionButton
-              label={currentQuestion.options[0]}
-              onPress={() => handleAnswer(0)}
-              state={optionStates[0]}
-            />
-            <OptionButton
-              label={currentQuestion.options[1]}
-              onPress={() => handleAnswer(1)}
-              state={optionStates[1]}
-            />
-          </View>
-          <View style={styles.optionRow}>
-            <OptionButton
-              label={currentQuestion.options[2]}
-              onPress={() => handleAnswer(2)}
-              state={optionStates[2]}
-            />
-            <OptionButton
-              label={currentQuestion.options[3]}
-              onPress={() => handleAnswer(3)}
-              state={optionStates[3]}
-            />
-          </View>
+        <View style={styles.options}>
+          <View style={styles.optionRow}>{option(0)}{option(1)}</View>
+          <View style={styles.optionRow}>{option(2)}{option(3)}</View>
         </View>
 
-        {/* AI choice overlay on options (shown in feedback) */}
-        {aiChoiceIndex !== null && (
-          <Text style={styles.aiChoice}>
-            {getLang() === 'en'
-              ? `${opponent.name} chose "${currentQuestion.options[aiChoiceIndex]}"`
-              : `${opponent.name} 選了「${currentQuestion.options[aiChoiceIndex]}」`}
-          </Text>
-        )}
-      </ScrollView>
-    </SafeAreaView>
+        {/* What the opponent picked (the line keeps its height so nothing jumps) */}
+        <Text style={styles.aiChoice} numberOfLines={1} adjustsFontSizeToFit>
+          {theirs && aiChoiceIndex !== null
+            ? s.opponentChose(opponent.name, currentQuestion.options[aiChoiceIndex], theirs.timeUsed.toFixed(1))
+            : ' '}
+        </Text>
+      </View>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#2C3E50' },
-  loading: { flex: 1, alignItems: 'center', justifyContent: 'center' },
-  loadingText: { color: '#fff', fontSize: 18 },
-
-  body: {
-    alignItems: 'center',
-    paddingHorizontal: 16,
-    paddingBottom: 24,
-    gap: 20,
-  },
+  screen: { flex: 1, backgroundColor: C.red },
+  loading: { alignItems: 'center', justifyContent: 'center' },
+  loadingText: { color: C.white, fontSize: 18, fontWeight: '700' },
+  body: { flex: 1, paddingHorizontal: 20, paddingTop: 18, gap: 18 },
 
   // Word card
+  wordEdge: { flex: 1, maxHeight: 230, backgroundColor: C.ink, borderRadius: 28, paddingBottom: 7 },
   wordCard: {
-    marginTop: 20,
-    alignItems: 'center',
-    backgroundColor: '#34495E',
-    borderRadius: 20,
-    width: '100%',
-    paddingVertical: 28,
-    paddingHorizontal: 20,
-    gap: 8,
+    flex: 1, alignItems: 'center', justifyContent: 'center', gap: 6,
+    backgroundColor: C.white, borderWidth: BORDER, borderColor: C.ink, borderRadius: 28, paddingHorizontal: 16,
   },
-  kana: {
-    fontSize: 48,
-    fontWeight: '700',
-    color: '#fff',
-    textAlign: 'center',
-    letterSpacing: 2,
+  pips: { flexDirection: 'row', gap: 6 },
+  pip: { width: 22, height: 12, borderRadius: 6, borderWidth: 3, borderColor: C.ink, backgroundColor: C.white },
+  kana: { fontSize: 54, fontWeight: '900', color: C.ink, textAlign: 'center' },
+  tagRow: { flexDirection: 'row', alignItems: 'center', gap: 8, height: 28 },
+  category: { fontSize: 15, fontWeight: '700', color: C.mute },
+  missedTag: {
+    fontSize: 13, fontWeight: '900', color: C.ink, backgroundColor: C.yellow,
+    borderRadius: 10, overflow: 'hidden', paddingHorizontal: 10, paddingVertical: 3,
   },
-  category: {
-    fontSize: 12,
-    color: '#7F8C8D',
-    backgroundColor: '#2C3E50',
-    paddingHorizontal: 10,
-    paddingVertical: 3,
-    borderRadius: 10,
-    marginTop: 4,
+  verdict: {
+    height: 28, lineHeight: 28, fontSize: 17, fontWeight: '900',
+    borderRadius: 14, overflow: 'hidden', paddingHorizontal: 16,
   },
-
-  // AI indicator (shown after answer)
-  aiIndicator: {
-    backgroundColor: '#34495E',
-    borderRadius: 10,
-    paddingHorizontal: 16,
-    paddingVertical: 8,
-  },
-  aiIndicatorText: { color: '#BDC3C7', fontSize: 14, textAlign: 'center' },
+  right: { color: C.ink, backgroundColor: C.green },
+  wrong: { color: C.white, backgroundColor: C.ink },
 
   // Options
-  optionsGrid: { width: '100%', gap: 0 },
-  optionRow: { flexDirection: 'row', width: '100%' },
-
-  // AI choice label
-  aiChoice: {
-    fontSize: 13,
-    color: '#95A5A6',
-    textAlign: 'center',
-    marginTop: -8,
-  },
-  tagRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  missedTag: {
-    fontSize: 12,
-    color: '#fff',
-    backgroundColor: '#C0392B',
-    borderRadius: 8,
-    overflow: 'hidden',
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-  },
+  options: { flex: 1.25, maxHeight: 300, gap: 14 },
+  optionRow: { flex: 1, flexDirection: 'row', gap: 14 },
+  aiChoice: { fontSize: 14, fontWeight: '700', color: C.white, textAlign: 'center', marginTop: -6 },
 });

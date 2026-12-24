@@ -26,7 +26,7 @@ export const strings = {
     score: '總分',
     wins: '勝場',
     toNextLevel: (n: number) => `升級還差 ${n} 分`,
-    startBattle: '⚔️ 開始對戰',
+    startBattle: '開始對戰',
     battleStats: (games: number, rate: number) => `已對戰 ${games} 場 · 勝率 ${rate}%`,
 
     // Word level selector
@@ -67,6 +67,7 @@ export const strings = {
     todayTab: '今日',
     statDays: '練習天數',
     statMastered: '已掌握',
+    daysShort: (n: number) => `${n} 天`,
     daysPracticed: (n: number) => `練習 ${n} 天`,
     streakDays: (n: number) => `連續 ${n} 天`,
     wordsMastered: (n: number) => `已掌握 ${n} 個字`,
@@ -129,12 +130,19 @@ export const strings = {
 
     // Play screen
     loading: '載入中...',
-    aiCorrect: '✓ 答對',
-    aiWrong: '✗ 答錯',
-    aiIndicator: (name: string, correct: boolean, time: string) =>
-      `${name}：${correct ? '✓ 答對' : '✗ 答錯'} (${time}s)`,
+
+    correctGain: (n: number) => `答對！+${n} 分`,
+    correctAnswer: (t: string) => `正確答案：${t}`,
+    opponentChose: (name: string, t: string, time: string) => `${name} 選了「${t}」· ${time} 秒`,
+    questionOf: (n: number, total: number) => `第 ${n} 題，共 ${total} 題`,
 
     // Result screen
+    chipMastered: '新掌握',
+    chipFixed: '收服錯字',
+    chipMissions: '今日任務',
+    chipWords: (n: number) => `${n} 個字`,
+    seconds: (t: string) => `${t} 秒`,
+    youChose: (t: string) => `你選了「${t}」`,
     timeout: '超時',
     questionDetails: '各題詳情',
     reportA11y: '回報這題',
@@ -155,9 +163,9 @@ export const strings = {
     drawSub: '勢均力敵，再分勝負！',
     thisRound: (n: number) => `本場 +${n} 分`,
     cumulative: (total: number, lv: number) => `累計 ${total} 分 · Lv.${lv}`,
-    playAgain: '⚔️ 再戰一場',
-    goHome: '🏠 回首頁',
-    backToToday: '🔥 回今日任務',
+    playAgain: '再戰一場',
+    goHome: '回首頁',
+    backToToday: '回今日任務',
     kanaHintTitle: '想先練練平假名嗎？',
     kanaHintBody: '題目都是用假名寫的，先把平假名練熟，單字會更好上手。',
     kanaHintButton: '來一場平假名 ›',
@@ -176,7 +184,7 @@ export const strings = {
     score: 'Score',
     wins: 'Wins',
     toNextLevel: (n: number) => `${n} pts to level up`,
-    startBattle: '⚔️ Start Battle',
+    startBattle: 'Start Battle',
     battleStats: (games: number, rate: number) => `${games} battles · Win rate ${rate}%`,
 
     // Word level selector
@@ -217,6 +225,7 @@ export const strings = {
     todayTab: 'Today',
     statDays: 'Days',
     statMastered: 'Mastered',
+    daysShort: (n: number) => `${n}d`,
     daysPracticed: (n: number) => `${n} ${n === 1 ? 'day' : 'days'} practiced`,
     streakDays: (n: number) => `${n}-day streak`,
     wordsMastered: (n: number) => `${n} ${n === 1 ? 'word' : 'words'} mastered`,
@@ -279,12 +288,19 @@ export const strings = {
 
     // Play screen
     loading: 'Loading...',
-    aiCorrect: '✓ Correct',
-    aiWrong: '✗ Wrong',
-    aiIndicator: (name: string, correct: boolean, time: string) =>
-      `${name}: ${correct ? '✓ Correct' : '✗ Wrong'} (${time}s)`,
+
+    correctGain: (n: number) => `Correct! +${n}`,
+    correctAnswer: (t: string) => `Answer: ${t}`,
+    opponentChose: (name: string, t: string, time: string) => `${name} chose "${t}" · ${time}s`,
+    questionOf: (n: number, total: number) => `Question ${n} of ${total}`,
 
     // Result screen
+    chipMastered: 'Mastered',
+    chipFixed: 'Fixed',
+    chipMissions: 'Missions',
+    chipWords: (n: number) => `${n} ${n === 1 ? 'word' : 'words'}`,
+    seconds: (t: string) => `${t}s`,
+    youChose: (t: string) => `You chose "${t}"`,
     timeout: 'Timeout',
     questionDetails: 'QUESTION DETAILS',
     reportA11y: 'Report this question',
@@ -305,9 +321,9 @@ export const strings = {
     drawSub: 'Evenly matched, battle again!',
     thisRound: (n: number) => `+${n} pts this round`,
     cumulative: (total: number, lv: number) => `Total ${total} pts · Lv.${lv}`,
-    playAgain: '⚔️ Play Again',
-    goHome: '🏠 Home',
-    backToToday: '🔥 Back to Today',
+    playAgain: 'Play Again',
+    goHome: 'Home',
+    backToToday: 'Back to Today',
     kanaHintTitle: 'Warm up with hiragana?',
     kanaHintBody: 'Questions are written in kana. Getting comfortable with hiragana makes the words easier.',
     kanaHintButton: 'Play a hiragana round ›',

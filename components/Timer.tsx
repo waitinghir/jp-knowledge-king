@@ -1,10 +1,14 @@
 import { useEffect, useRef } from 'react';
-import { Animated, Easing, StyleSheet, Text, View } from 'react-native';
+import { Animated, Easing, StyleSheet, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
+import { MaterialIcons } from '@expo/vector-icons';
 
-const SIZE = 88;
-const STROKE = 7;
-const RADIUS = (SIZE - STROKE) / 2;
+import { C } from '../utils/theme';
+import { Text } from './Text';
+
+const SIZE = 78;
+const STROKE = 6;
+const RADIUS = SIZE / 2 - 7; // the time ring runs inside the black rim
 const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
 const DANGER_SECONDS = 3;
 
@@ -12,11 +16,13 @@ interface TimerProps {
   duration?: number;
   elapsed: number;      // seconds elapsed so far (driven by parent)
   isRunning?: boolean;
+  /** shown instead of the seconds once the question is answered */
+  verdict?: 'right' | 'wrong' | null;
 }
 
 const AnimatedCircle = Animated.createAnimatedComponent(Circle);
 
-export default function Timer({ duration = 10, elapsed, isRunning = true }: TimerProps) {
+export default function Timer({ duration = 10, elapsed, isRunning = true, verdict = null }: TimerProps) {
   const remaining = Math.max(0, duration - elapsed);
   const displaySeconds = Math.ceil(remaining);
   const isDanger = displaySeconds <= DANGER_SECONDS;
@@ -56,38 +62,35 @@ export default function Timer({ duration = 10, elapsed, isRunning = true }: Time
     return () => anim.stop();
   }, [isDanger, isRunning, pulse]);
 
-  const ringColor = isDanger ? '#E74C3C' : '#C41E3A';
-  const textColor = isDanger ? '#E74C3C' : '#fff';
+  const face = verdict === 'right' ? C.green : verdict === 'wrong' ? C.ink : isDanger ? C.red : C.yellow;
 
   return (
     <Animated.View style={[styles.wrapper, { transform: [{ scale: pulse }] }]}>
       <Svg width={SIZE} height={SIZE}>
-        {/* Background ring */}
-        <Circle
-          cx={SIZE / 2}
-          cy={SIZE / 2}
-          r={RADIUS}
-          stroke="#4A6278"
-          strokeWidth={STROKE}
-          fill="none"
-        />
-        {/* Progress ring */}
-        <AnimatedCircle
-          cx={SIZE / 2}
-          cy={SIZE / 2}
-          r={RADIUS}
-          stroke={ringColor}
-          strokeWidth={STROKE}
-          fill="none"
-          strokeDasharray={`${CIRCUMFERENCE} ${CIRCUMFERENCE}`}
-          strokeDashoffset={strokeDashoffset}
-          strokeLinecap="round"
-          rotation="-90"
-          origin={`${SIZE / 2}, ${SIZE / 2}`}
-        />
+        <Circle cx={SIZE / 2} cy={SIZE / 2} r={SIZE / 2} fill={C.ink} />
+        <Circle cx={SIZE / 2} cy={SIZE / 2} r={RADIUS - STROKE / 2 - 2} fill={face} />
+        {!verdict && (
+          <AnimatedCircle
+            cx={SIZE / 2}
+            cy={SIZE / 2}
+            r={RADIUS}
+            stroke={face}
+            strokeWidth={STROKE}
+            fill="none"
+            strokeDasharray={`${CIRCUMFERENCE} ${CIRCUMFERENCE}`}
+            strokeDashoffset={strokeDashoffset}
+            strokeLinecap="round"
+            rotation="-90"
+            origin={`${SIZE / 2}, ${SIZE / 2}`}
+          />
+        )}
       </Svg>
       <View style={styles.labelContainer} pointerEvents="none">
-        <Text style={[styles.label, { color: textColor }]}>{displaySeconds}</Text>
+        {verdict ? (
+          <MaterialIcons name={verdict === 'right' ? 'check' : 'close'} size={44} color={verdict === 'right' ? C.ink : C.white} />
+        ) : (
+          <Text style={[styles.label, { color: isDanger ? C.white : C.ink }]}>{displaySeconds}</Text>
+        )}
       </View>
     </Animated.View>
   );
@@ -106,7 +109,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   label: {
-    fontSize: 28,
-    fontWeight: 'bold',
+    fontSize: 30,
+    fontWeight: '900',
   },
 });

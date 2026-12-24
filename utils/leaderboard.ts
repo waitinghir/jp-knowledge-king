@@ -190,7 +190,7 @@ export function buildLeaderboard(
   entries.push({
     id: 'player',
     name: playerName,
-    avatarColor: '#C41E3A',
+    avatarColor: '#BC002D',
     score: weeklyScore,
     isPlayer: true,
   });

@@ -1,8 +1,10 @@
 import { useState } from 'react';
-import { Alert, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Pressable, StyleSheet, View } from 'react-native';
 
 import { supabase } from '../utils/supabase';
+import { BORDER, C } from '../utils/theme';
 import type { Strings } from '../utils/i18n';
+import { Text, TextInput } from './Text';
 
 /** Feedback form shown inline on the settings screen. */
 export default function FeedbackForm({ s }: { s: Strings }) {
@@ -50,7 +52,7 @@ export default function FeedbackForm({ s }: { s: Strings }) {
         value={message}
         onChangeText={setMessage}
         placeholder={s.feedbackPlaceholder}
-        placeholderTextColor="#7F8C8D"
+        placeholderTextColor="#76767E"
         multiline
         maxLength={2000}
         textAlignVertical="top"
@@ -61,7 +63,7 @@ export default function FeedbackForm({ s }: { s: Strings }) {
         value={contact}
         onChangeText={setContact}
         placeholder={s.feedbackContactPlaceholder}
-        placeholderTextColor="#7F8C8D"
+        placeholderTextColor="#76767E"
         maxLength={200}
         autoCapitalize="none"
       />
@@ -79,31 +81,25 @@ export default function FeedbackForm({ s }: { s: Strings }) {
 
 const styles = StyleSheet.create({
   form: { gap: 10 },
-  subtitle: { fontSize: 12, color: '#7F8C8D' },
+  subtitle: { fontSize: 13, color: C.mute },
   messageInput: {
-    backgroundColor: '#2C3E50',
-    borderRadius: 12,
-    padding: 12,
-    height: 110,
-    color: '#fff',
-    fontSize: 15,
-    lineHeight: 21,
+    borderWidth: 3, borderColor: C.ink, borderRadius: 16, padding: 12, height: 110,
+    color: C.ink, fontSize: 15, lineHeight: 21,
   },
-  contactLabel: { fontSize: 12, color: '#7F8C8D', marginTop: 4 },
+  contactLabel: { fontSize: 13, color: C.mute, marginTop: 4 },
   contactInput: {
-    backgroundColor: '#2C3E50',
-    borderRadius: 12,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    color: '#fff',
-    fontSize: 14,
+    borderWidth: 3, borderColor: C.ink, borderRadius: 16, paddingHorizontal: 12, paddingVertical: 10,
+    color: C.ink, fontSize: 14,
   },
-  submitBtn: { backgroundColor: '#C41E3A', borderRadius: 50, paddingVertical: 12, alignItems: 'center' },
+  submitBtn: {
+    backgroundColor: C.red, borderWidth: BORDER, borderBottomWidth: 8, borderColor: C.ink,
+    borderRadius: 18, paddingVertical: 10, alignItems: 'center',
+  },
   submitBtnDisabled: { opacity: 0.4 },
-  submitBtnText: { fontSize: 15, fontWeight: '700', color: '#fff' },
-  privacyHint: { fontSize: 11, color: '#566573', textAlign: 'center' },
+  submitBtnText: { fontSize: 17, fontWeight: '900', color: C.white },
+  privacyHint: { fontSize: 12, color: C.mute, textAlign: 'center' },
   thanks: { alignItems: 'center', gap: 6, paddingVertical: 8 },
-  thanksTitle: { fontSize: 16, fontWeight: '700', color: '#2ECC71' },
-  thanksSub: { fontSize: 12, color: '#7F8C8D' },
-  again: { fontSize: 13, color: '#95A5A6', textDecorationLine: 'underline', marginTop: 4 },
+  thanksTitle: { fontSize: 17, fontWeight: '900', color: C.greenText },
+  thanksSub: { fontSize: 13, color: C.mute },
+  again: { fontSize: 14, color: C.ink, textDecorationLine: 'underline', marginTop: 4 },
 });

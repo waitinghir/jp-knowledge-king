@@ -3,22 +3,27 @@ import {
   Animated,
   Easing,
   Pressable,
-  SafeAreaView,
   StyleSheet,
-  Text,
   View,
+  useWindowDimensions,
 } from 'react-native';
 import { useFocusEffect, useRouter } from 'expo-router';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { DEFAULT_WORD_LEVEL, loadPlayerData, loadWordLevel, saveWordLevel } from '../../utils/storage';
 import { onPlayerDataRestored } from '../../utils/cloudSync';
-import { INITIAL_PLAYER_DATA } from '../../types';
+import { INITIAL_PLAYER_DATA, SCORE_PER_LEVEL } from '../../types';
 import type { PlayerData, WordLevel } from '../../types';
 import { getLang, useStrings } from '../../utils/i18n';
 import { themeName } from '../../utils/remoteData';
 import LevelPicker from '../../components/LevelPicker';
 import { logEvent } from '../../utils/telemetry';
+import { MaterialIcons } from '@expo/vector-icons';
 import FlameIcon from '../../components/FlameIcon';
+import Oni from '../../components/Oni';
+import { PopButton, Stage } from '../../components/Pop';
 import { useDaily } from '../../utils/useDaily';
+import { BORDER, C } from '../../utils/theme';
+import { Text } from '../../components/Text';
 
 export default function HomeScreen() {
   const router = useRouter();
@@ -32,16 +37,6 @@ export default function HomeScreen() {
 
   const daily = useDaily();
 
-  // Three segments = today's three missions; label reads "任務 1/3 ›"
-  const missionDots = daily && (
-    <View style={styles.dotsRow}>
-      {daily.missions.map((m, i) => (
-        <View key={i} style={[styles.segment, m.done && styles.segmentDone]} />
-      ))}
-      <Text style={styles.dotsLabel}>{s.missionsProgress(daily.missionsDone, daily.missions.length)} ›</Text>
-    </View>
-  );
-
   // Reload player data every time the screen comes into focus (e.g. after battle)
   useFocusEffect(
     useCallback(() => {
@@ -54,62 +49,78 @@ export default function HomeScreen() {
   useEffect(() => onPlayerDataRestored(setPlayer), []);
 
 
-  // Pulsing animation for the start button
-  const pulse = useRef(new Animated.Value(1)).current;
+  // The oni bobs gently on its stage
+  const bob = useRef(new Animated.Value(0)).current;
   useEffect(() => {
-    const anim = Animated.loop(
-      Animated.sequence([
-        Animated.timing(pulse, {
-          toValue: 1.04,
-          duration: 900,
-          easing: Easing.inOut(Easing.ease),
-          useNativeDriver: true,
-        }),
-        Animated.timing(pulse, {
-          toValue: 1,
-          duration: 900,
-          easing: Easing.inOut(Easing.ease),
-          useNativeDriver: true,
-        }),
-      ])
-    );
+    const step = (toValue: number) =>
+      Animated.timing(bob, { toValue, duration: 900, easing: Easing.inOut(Easing.ease), useNativeDriver: true });
+    const anim = Animated.loop(Animated.sequence([step(1), step(0)]));
     anim.start();
     return () => anim.stop();
-  }, [pulse]);
+  }, [bob]);
+
+  const insets = useSafeAreaInsets();
+  const { width, height } = useWindowDimensions();
+  // Small phones (iPhone SE) get a smaller oni so everything still fits.
+  const oni = height < 740 ? 116 : Math.min(190, height * 0.21);
+  const stageW = oni * 1.55;
+  const circle = oni * 1.7;
+  const xp = (player.totalScore % SCORE_PER_LEVEL) / SCORE_PER_LEVEL;
 
   return (
-    <SafeAreaView style={styles.safe}>
-      <View style={styles.container}>
-
-        {/* Header */}
-        <View style={styles.header}>
-          <Text style={styles.flag}>🇯🇵</Text>
-          <Text style={styles.appName}>{s.appName}</Text>
-          <Text style={styles.tagline}>{s.appTagline}</Text>
+    <View style={[styles.screen, { paddingTop: insets.top + 8 }]}>
+      <View style={styles.topRow}>
+        <View style={styles.pill} accessible accessibilityLabel={`Lv.${player.level}`}>
+          <View style={styles.lvBadge}><Text style={styles.lvText}>Lv.{player.level}</Text></View>
+          <View style={styles.xpTrack}>
+            <View style={[styles.xpFill, { width: `${Math.round(xp * 100)}%` }]} />
+          </View>
         </View>
-
-        {/* Today card: days, today's theme and missions (1.8.0 mock data) */}
-        {daily && (
-          <Pressable style={styles.todayCard} onPress={() => router.push('/today')}>
-            <View style={styles.todayLeft}>
+        <View style={styles.topRight}>
+          {daily && (
+            <Pressable
+              style={[styles.pill, styles.daysPill]}
+              onPress={() => router.push('/today')}
+              accessibilityRole="button"
+              accessibilityLabel={s.daysPracticed(daily.daysPracticed)}
+            >
               {/* 🌱 never practised · grey flame = not yet today · orange flame = done today */}
               {daily.daysPracticed === 0
-                ? <Text style={styles.todayFlame}>🌱</Text>
-                : <FlameIcon lit={daily.playedToday} />}
-              <Text style={styles.todayDays}>{daily.daysPracticed}</Text>
-              <Text style={styles.todayDaysLabel}>{s.statDays}</Text>
-            </View>
-            <View style={styles.todayRight}>
-              <Text style={styles.todayTheme}>{s.themeBattle(themeName(daily.theme, getLang()))} ›</Text>
-              {missionDots}
-              <Text style={styles.todayMeta}>
-                Lv.{player.level} · {s.wordsMastered(daily.wordsMastered)}
-              </Text>
-            </View>
+                ? <Text style={styles.sprout}>🌱</Text>
+                : <FlameIcon lit={daily.playedToday} size={22} />}
+              <Text style={styles.daysText}>{s.daysShort(daily.daysPracticed)}</Text>
+            </Pressable>
+          )}
+          <Pressable
+            style={[styles.pill, styles.gear]}
+            onPress={() => router.push('/settings')}
+            hitSlop={8}
+            accessibilityRole="button"
+            accessibilityLabel={s.settingsTitle}
+          >
+            <MaterialIcons name="settings" size={22} color={C.ink} />
           </Pressable>
-        )}
+        </View>
+      </View>
 
+      <Text style={styles.appName} numberOfLines={1} adjustsFontSizeToFit>{s.appName.replace('\n', ' ')}</Text>
 
+      {/* The logo's red half circle, with the oni in front of it */}
+      <View style={styles.hero}>
+        <View
+          style={[styles.sun, { width: circle, height: circle, borderRadius: circle / 2, left: -circle / 2, marginTop: -circle / 2 }]}
+        />
+        <View style={{ width: stageW, height: oni * 1.125 + stageW * 0.27, alignItems: 'center' }}>
+          <View style={styles.stage}><Stage width={stageW} /></View>
+          <Animated.View
+            style={{ transform: [{ translateY: bob.interpolate({ inputRange: [0, 1], outputRange: [0, -6] }) }] }}
+          >
+            <Oni size={oni} club sticker />
+          </Animated.View>
+        </View>
+      </View>
+
+      <View style={styles.bottom}>
         {/* Level picker: swipe along あ → ア → N5 … N2 → 生活 → 全部 */}
         <LevelPicker
           value={wordLevel}
@@ -121,136 +132,74 @@ export default function HomeScreen() {
           s={s}
         />
 
-        {/* Start button */}
-        <Animated.View style={{ transform: [{ scale: pulse }] }}>
+        <PopButton
+          label={s.startBattle}
+          height={height < 740 ? 60 : 70}
+          onPress={() => {
+            logEvent('battle_start', { level: wordLevel, games: player.gamesPlayed, from: 'home' });
+            router.push({ pathname: '/battle/matching', params: { wordLevel } });
+          }}
+        />
+
+        {/* Today card: today's theme, words mastered, one segment per mission */}
+        {daily && (
           <Pressable
-            style={({ pressed }) => [
-              styles.startButton,
-              pressed && styles.startButtonPressed,
-            ]}
-            onPress={() => {
-              logEvent('battle_start', { level: wordLevel, games: player.gamesPlayed, from: 'home' });
-              router.push({ pathname: '/battle/matching', params: { wordLevel } });
-            }}
+            style={({ pressed }) => [styles.todayCard, pressed && { opacity: 0.75 }]}
+            onPress={() => router.push('/today')}
+            accessibilityRole="button"
           >
-            <Text style={styles.startButtonText}>{s.startBattle}</Text>
+            <View style={styles.todayRow}>
+              <Text style={styles.todayTheme} numberOfLines={1} adjustsFontSizeToFit>
+                {s.themeBattle(themeName(daily.theme, getLang()))}
+              </Text>
+              <Text style={styles.todayMeta}>{s.wordsMastered(daily.wordsMastered)}</Text>
+            </View>
+            <View style={styles.todayRow}>
+              {daily.missions.map((m) => (
+                <View key={m.key} style={[styles.segment, m.done && styles.segmentDone]} />
+              ))}
+              <Text style={styles.todayMissions}>{s.missionsProgress(daily.missionsDone, daily.missions.length)} ›</Text>
+            </View>
           </Pressable>
-        </Animated.View>
+        )}
       </View>
-
-      {/* Settings (feedback moved in there) */}
-      <Pressable style={styles.gear} onPress={() => router.push('/settings')} hitSlop={12}>
-        <Text style={styles.gearText}>⚙︎</Text>
-      </Pressable>
-
-    </SafeAreaView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  safe: {
-    flex: 1,
-    backgroundColor: '#2C3E50',
-  },
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingHorizontal: 28,
-    gap: 32,
-  },
+  screen: { flex: 1, backgroundColor: C.white, paddingHorizontal: 20, paddingBottom: 14 },
 
-  // Header
-  header: { alignItems: 'center', gap: 6 },
-  flag: { fontSize: 56 },
-  appName: {
-    fontSize: 36,
-    fontWeight: '900',
-    color: '#fff',
-    letterSpacing: 2,
-    textAlign: 'center',
+  topRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  topRight: { flexDirection: 'row', gap: 8 },
+  pill: {
+    height: 42, borderRadius: 21, borderWidth: BORDER, borderColor: C.ink, backgroundColor: C.white,
+    flexDirection: 'row', alignItems: 'center', gap: 8, paddingLeft: 3, paddingRight: 12,
   },
-  tagline: { fontSize: 14, color: '#95A5A6' },
+  lvBadge: { height: 28, borderRadius: 14, backgroundColor: C.red, justifyContent: 'center', paddingHorizontal: 10 },
+  lvText: { color: C.white, fontSize: 15, fontWeight: '900' },
+  xpTrack: { width: 72, height: 11, borderRadius: 6, backgroundColor: '#E3E3E8', overflow: 'hidden' },
+  xpFill: { height: '100%', borderRadius: 6, backgroundColor: C.red },
+  daysPill: { gap: 3, paddingLeft: 8 },
+  sprout: { fontSize: 17 },
+  daysText: { fontSize: 16, fontWeight: '900', color: C.ink },
+  gear: { width: 42, paddingLeft: 0, paddingRight: 0, justifyContent: 'center' },
 
-  // Stats card
-  card: {
-    width: '100%',
-    backgroundColor: '#34495E',
-    borderRadius: 16,
-    padding: 20,
-    gap: 14,
-  },
-  statRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-around',
-    alignItems: 'center',
-  },
-  stat: { alignItems: 'center', gap: 4 },
-  statLabel: { fontSize: 12, color: '#95A5A6' },
-  statValue: { fontSize: 26, fontWeight: 'bold', color: '#fff' },
-  statDivider: { width: 1, height: 36, backgroundColor: '#4A6278' },
+  appName: { marginTop: 12, fontSize: 46, fontWeight: '900', color: C.ink, textAlign: 'center' },
 
-  // Progress bar
-  progressBg: {
-    height: 8,
-    backgroundColor: '#4A6278',
-    borderRadius: 4,
-    overflow: 'hidden',
-  },
-  progressFill: {
-    height: '100%',
-    backgroundColor: '#C41E3A',
-    borderRadius: 4,
-  },
-  progressLabel: { fontSize: 11, color: '#7F8C8D', textAlign: 'center' },
+  hero: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  sun: { position: 'absolute', top: '50%', marginLeft: -20, backgroundColor: C.red },
+  stage: { position: 'absolute', bottom: 0 },
 
-
-  // Start button
-  startButton: {
-    backgroundColor: '#C41E3A',
-    paddingHorizontal: 52,
-    paddingVertical: 20,
-    borderRadius: 50,
-    elevation: 6,
-    shadowColor: '#C41E3A',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.5,
-    shadowRadius: 12,
-  },
-  startButtonPressed: { opacity: 0.85 },
-  startButtonText: {
-    fontSize: 24,
-    fontWeight: '900',
-    color: '#fff',
-    letterSpacing: 1,
-  },
-
-  // Footer
-  footer: { fontSize: 13, color: '#7F8C8D' },
-
-  // Today's progress (mock variants)
-  dotsRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  segment: { width: 28, height: 6, borderRadius: 3, backgroundColor: '#4A6278' },
-  segmentDone: { backgroundColor: '#F1C40F' },
-  dotsLabel: { fontSize: 12, color: '#95A5A6', marginLeft: 6 },
+  bottom: { gap: 14 },
   todayCard: {
-    width: '100%',
-    flexDirection: 'row',
-    backgroundColor: '#34495E',
-    borderRadius: 16,
-    padding: 20,
-    gap: 20,
-    alignItems: 'center',
+    borderWidth: BORDER, borderColor: C.ink, borderRadius: 24, backgroundColor: C.white,
+    paddingVertical: 12, paddingHorizontal: 16, gap: 10,
   },
-  todayLeft: { alignItems: 'center', width: 72 },
-  todayFlame: { fontSize: 28 },
-  todayDays: { fontSize: 30, fontWeight: '900', color: '#fff' },
-  todayDaysLabel: { fontSize: 11, color: '#95A5A6' },
-  todayRight: { flex: 1, gap: 10 },
-  todayTheme: { fontSize: 15, fontWeight: '700', color: '#F1C40F' },
-  todayMeta: { fontSize: 12, color: '#95A5A6' },
-
-  // Settings
-  gear: { position: 'absolute', top: 60, right: 24 },
-  gearText: { fontSize: 26, color: '#95A5A6' },
+  todayRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  todayTheme: { flex: 1, fontSize: 17, fontWeight: '900', color: C.ink },
+  todayMeta: { fontSize: 13, color: C.ink },
+  segment: { flex: 1, height: 15, borderRadius: 8, borderWidth: 3, borderColor: C.ink, backgroundColor: C.white },
+  segmentDone: { backgroundColor: C.yellow },
+  todayMissions: { fontSize: 14, fontWeight: '900', color: C.ink, marginLeft: 4 },
 });

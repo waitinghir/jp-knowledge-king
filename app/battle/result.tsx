@@ -3,12 +3,14 @@ import {
   Animated,
   Modal,
   Pressable,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
-  Text,
   View,
+  useWindowDimensions,
 } from 'react-native';
+import { MaterialIcons } from '@expo/vector-icons';
+import { StatusBar } from 'expo-status-bar';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { addBattleResult, saveWordLevel } from '../../utils/storage';
 import { shouldShowKanaHint } from '../../utils/kanaHint';
@@ -23,13 +25,18 @@ import { playSound } from '../../utils/sound';
 import { getLang, useStrings } from '../../utils/i18n';
 import { useDaily } from '../../utils/useDaily';
 import { logBattleAnswers, logEvent, newId, reportQuestion, type ReportReason } from '../../utils/telemetry';
-import type { BattleResult, PlayerData, WordLevel } from '../../types';
+import Oni from '../../components/Oni';
+import { Card, OutlineText, PopButton, Rays, Stage } from '../../components/Pop';
+import { BORDER, C } from '../../utils/theme';
+import { SCORE_PER_LEVEL, type BattleResult, type PlayerData, type WordLevel } from '../../types';
+import { Text } from '../../components/Text';
 
+/** Red when you win, the opponent's blue when you lose, half and half for a draw. */
 function getOutcomeConfig(s: ReturnType<typeof useStrings>) {
   return {
-    win:  { emoji: '🏆', label: s.winTitle,  color: '#F1C40F', sub: s.winSub  },
-    lose: { emoji: '😤', label: s.loseTitle, color: '#E74C3C', sub: s.loseSub },
-    draw: { emoji: '🤝', label: s.drawTitle, color: '#3498DB', sub: s.drawSub },
+    win:  { label: s.winTitle,  color: C.yellow, sub: s.winSub,  bg: C.red,  rays: C.redLight },
+    lose: { label: s.loseTitle, color: C.white,  sub: s.loseSub, bg: C.blue, rays: C.blueLight },
+    draw: { label: s.drawTitle, color: C.yellow, sub: s.drawSub, bg: C.red,  rays: C.redLight },
   };
 }
 
@@ -188,47 +195,108 @@ export default function ResultScreen() {
     if (!isWin) reveal();
   }, []);
 
-  return (
-    <SafeAreaView style={styles.safe}>
-      <ScrollView contentContainerStyle={styles.container} bounces={false}>
+  const insets = useSafeAreaInsets();
+  const { width: W, height: H } = useWindowDimensions();
+  const oni = Math.min(158, W * 0.4);
+  const stageW = Math.min(W - 80, 300);
+  const heroH = oni * 1.125 + stageW * 0.22;
+  const againParams = { wordLevel: params.wordLevel ?? 'all' };
+  const isTheme = params.theme === '1';
 
+  const playAgain = () => {
+    // 1.8.6: replays were missing from the start events (only Home / Today logged them)
+    if (isTheme) {
+      logEvent('theme_battle_start', { level: againParams.wordLevel, theme: today?.theme.key ?? '', from: 'rematch' });
+    } else {
+      logEvent('battle_start', { level: againParams.wordLevel, games: updatedPlayer?.gamesPlayed ?? 0, from: 'rematch' });
+    }
+    router.replace({ pathname: '/battle/matching', params: { ...againParams, theme: isTheme ? '1' : '' } });
+  };
+
+  const xp = updatedPlayer ? (updatedPlayer.totalScore % SCORE_PER_LEVEL) / SCORE_PER_LEVEL : 0;
+
+  return (
+    <View style={[styles.screen, { backgroundColor: config.bg }]}>
+      <StatusBar style="light" />
+      {result.outcome === 'draw' && <View style={styles.drawHalf} />}
+      <Rays width={W} height={H} cx={W / 2} cy={insets.top + 200} color={result.outcome === 'draw' ? '#FFFFFF1F' : config.rays} />
+
+      <ScrollView
+        contentContainerStyle={[styles.container, { paddingTop: insets.top + 8 }]}
+        bounces={false}
+        showsVerticalScrollIndicator={false}
+      >
         {/* Outcome header */}
-        <Animated.View
-          style={[
-            styles.outcomeCard,
-            { borderColor: config.color, opacity: headerOpacity, transform: [{ scale: headerScale }] },
-          ]}
-        >
-          <Text style={styles.outcomeEmoji}>{config.emoji}</Text>
-          <Text style={[styles.outcomeLabel, { color: config.color }]}>{config.label}</Text>
+        <Animated.View style={[styles.hero, { opacity: headerOpacity, transform: [{ scale: headerScale }] }]}>
+          <OutlineText text={config.label} size={56} width={W - 40} color={config.color} outline={12} />
           <Text style={styles.outcomeSub}>{config.sub}</Text>
+          <View style={{ width: W, height: heroH }}>
+            {isWin && (
+              <View style={[styles.moon, { width: oni * 1.3, height: oni * 1.3, borderRadius: oni, left: (W - oni * 1.3) / 2 }]} />
+            )}
+            <View style={{ position: 'absolute', bottom: -stageW * 0.12, left: (W - stageW) / 2 + (result.outcome === 'lose' ? W * 0.1 : 0) }}>
+              <Stage width={stageW} />
+            </View>
+            {isWin && <Oni size={oni} mood="joy" club style={{ marginLeft: (W - oni) / 2 }} />}
+            {result.outcome === 'lose' && (
+              <>
+                <Oni size={oni * 0.92} kind="blue" mood="joy" sticker style={{ position: 'absolute', top: oni * 0.06, left: W * 0.44 }} />
+                <Oni size={oni * 0.85} mood="sad" arms="down" sticker style={{ position: 'absolute', bottom: 0, left: W * 0.08 }} />
+              </>
+            )}
+            {result.outcome === 'draw' && (
+              <>
+                <Oni size={oni * 0.85} sticker style={{ position: 'absolute', top: oni * 0.14, left: W * 0.5 - oni * 0.88 }} />
+                <Oni size={oni * 0.85} kind="blue" mood="calm" arms="down" sticker style={{ position: 'absolute', top: oni * 0.14, left: W * 0.5 + oni * 0.03 }} />
+              </>
+            )}
+          </View>
         </Animated.View>
 
         <Animated.View style={[styles.body, { opacity: bodyOpacity }]}>
 
+          {/* Score comparison + level progress */}
+          <Card style={styles.scoreCard}>
+            <View style={styles.scoreRow}>
+              <View style={styles.scoreSide}>
+                <Text style={styles.scoreName}>{s.you}</Text>
+                <Text style={[styles.scoreNum, { color: C.red }]}>{result.playerTotalScore}</Text>
+              </View>
+              <Text style={styles.scoreVs}>VS</Text>
+              <View style={[styles.scoreSide, styles.scoreSideRight]}>
+                <Text style={[styles.scoreNum, { color: C.blue }]}>{result.aiTotalScore}</Text>
+                <Text style={[styles.scoreName, styles.scoreNameShrink]} numberOfLines={1}>{result.opponent.name}</Text>
+              </View>
+            </View>
+            <View style={styles.levelRow}>
+              <Text style={styles.levelText}>Lv.{updatedPlayer?.level ?? 1}</Text>
+              <View style={styles.xpTrack}>
+                <View style={[styles.xpFill, { width: `${Math.round(xp * 100)}%` }]} />
+              </View>
+              <Text style={styles.levelText}>+{result.playerTotalScore}</Text>
+            </View>
+          </Card>
+
           {/* Daily loop: what this battle did for today's missions and mastery */}
           {daily && !daily.completedToday && (
-            <View style={styles.dailyCard}>
-              {(daily.newlyMastered > 0 || daily.fixed > 0) && (
-                <Text style={styles.dailyLine}>
-                  {[
-                    daily.newlyMastered > 0 ? s.newlyMastered(daily.newlyMastered) : null,
-                    daily.fixed > 0 ? s.fixedMistakes(daily.fixed) : null,
-                  ].filter(Boolean).join(' · ')}
-                </Text>
-              )}
-              {!daily.completedToday && (
-                <Text style={styles.dailyMissions}>
-                  {s.missionsProgress(daily.missionsAfter, daily.missionsTotal)}
-                </Text>
-              )}
+            <View style={styles.chips}>
+              {[
+                [s.chipMastered, s.chipWords(daily.newlyMastered)],
+                [s.chipFixed, s.chipWords(daily.fixed)],
+                [s.chipMissions, `${daily.missionsAfter}/${daily.missionsTotal}`],
+              ].map(([name, value], i) => (
+                <View key={name} style={[styles.chip, i === 2 && { backgroundColor: C.yellow }]}>
+                  <Text style={styles.chipName} numberOfLines={1} adjustsFontSizeToFit>{name}</Text>
+                  <Text style={styles.chipValue} numberOfLines={1} adjustsFontSizeToFit>{value}</Text>
+                </View>
+              ))}
             </View>
           )}
 
           {/* This battle completed today's missions: stamp it. After a win the
               celebration already stamped it, so here it is shown already done. */}
           {daily?.completedToday && (
-            <View style={styles.stampCard}>
+            <Card style={styles.stampCard}>
               <MissionStamp
                 date={s.stampDate(new Date().getMonth() + 1, new Date().getDate())}
                 label={s.stampLabel}
@@ -248,32 +316,7 @@ export default function ResultScreen() {
                   </Text>
                 )}
               </View>
-            </View>
-          )}
-
-          {/* Score comparison */}
-          <View style={styles.scoreRow}>
-            <View style={styles.scoreBlock}>
-              <Text style={styles.scoreName}>{s.you}</Text>
-              <Text style={[styles.scoreNum, { color: '#C41E3A' }]}>{result.playerTotalScore}</Text>
-            </View>
-            <Text style={styles.scoreVs}>VS</Text>
-            <View style={styles.scoreBlock}>
-              <Text style={styles.scoreName}>{result.opponent.name}</Text>
-              <Text style={[styles.scoreNum, { color: result.opponent.avatarColor }]}>
-                {result.aiTotalScore}
-              </Text>
-            </View>
-          </View>
-
-          {/* Cumulative score update */}
-          {updatedPlayer && (
-            <View style={styles.cumulativeCard}>
-              <Text style={styles.cumulativeLabel}>{s.thisRound(result.playerTotalScore)}</Text>
-              <Text style={styles.cumulativeTotal}>
-                {s.cumulative(updatedPlayer.totalScore, updatedPlayer.level)}
-              </Text>
-            </View>
+            </Card>
           )}
 
           {/* Losing while mostly guessing: a gentle invite to hiragana (shown once) */}
@@ -302,32 +345,38 @@ export default function ResultScreen() {
           )}
 
           {/* Per-question breakdown */}
-          <Text style={styles.sectionTitle}>{s.questionDetails}</Text>
-          {result.questions.map((q, i) => {
-            const pa = result.playerAnswers[i];
-            const aa = result.aiAnswers[i];
-            const playerSelected = pa?.selectedIndex !== null && pa?.selectedIndex !== undefined
-              ? q.options[pa.selectedIndex]
-              : s.timeout;
-            const aiSelected = aa?.selectedIndex !== null && aa?.selectedIndex !== undefined
-              ? q.options[aa.selectedIndex]
-              : s.timeout;
-
-            return (
-              <View key={q.word.id} style={styles.questionRow}>
-                {/* Question header */}
-                <View style={styles.qHeader}>
-                  <Text style={styles.qNum}>Q{i + 1}</Text>
+          <Card style={styles.details}>
+            <Text style={styles.sectionTitle}>{s.questionDetails}</Text>
+            {result.questions.map((q, i) => {
+              const pa = result.playerAnswers[i];
+              const aa = result.aiAnswers[i];
+              const side = (name: string, a: typeof pa) => (
+                <View style={styles.side}>
+                  <MaterialIcons name={a?.isCorrect ? 'check' : 'close'} size={17} color={a?.isCorrect ? C.greenText : C.ink} />
+                  <Text style={[styles.sideText, a?.isCorrect && { color: C.greenText }]} numberOfLines={1}>
+                    {name} {!a || a.selectedIndex === null ? s.timeout : s.seconds(a.timeUsed.toFixed(1))}
+                  </Text>
+                </View>
+              );
+              return (
+                <View key={q.word.id} style={styles.questionRow}>
                   {/* Textbook style: kana (furigana) above the kanji; kana-only words just once */}
-                  <View style={styles.qWordBox}>
-                    <View style={styles.qRuby}>
-                      {q.word.kanji !== q.word.kana && (
-                        <Text style={styles.qFurigana}>{q.word.kana}</Text>
-                      )}
-                      <Text style={styles.qWord}>{q.word.kanji}</Text>
-                    </View>
+                  <View style={styles.word}>
+                    {q.word.kanji !== q.word.kana && (
+                      <Text style={styles.furigana} numberOfLines={1} adjustsFontSizeToFit>{q.word.kana}</Text>
+                    )}
+                    <Text style={styles.kanji} numberOfLines={1} adjustsFontSizeToFit>{q.word.kanji}</Text>
                   </View>
-                  <Text style={styles.qAnswer}>→ {lang === 'en' ? q.word.meaning_en : q.word.meaning_zh}</Text>
+                  <View style={styles.meaningBox}>
+                    <Text style={styles.meaning}>{lang === 'en' ? q.word.meaning_en : q.word.meaning_zh}</Text>
+                    <View style={styles.sides}>
+                      {side(s.you, pa)}
+                      {side(result.opponent.name, aa)}
+                    </View>
+                    {pa && !pa.isCorrect && pa.selectedIndex !== null && (
+                      <Text style={styles.picked}>{s.youChose(q.options[pa.selectedIndex])}</Text>
+                    )}
+                  </View>
                   <Pressable
                     onPress={() => openReport(i)}
                     hitSlop={10}
@@ -335,107 +384,40 @@ export default function ResultScreen() {
                     accessibilityRole="button"
                     accessibilityLabel={s.reportA11y}
                   >
-                    <Text style={reported[i] ? styles.reportDone : styles.reportFlag}>
-                      {reported[i] ? '✓' : '🚩'}
-                    </Text>
+                    {reported[i]
+                      ? <MaterialIcons name="check" size={20} color={C.greenText} />
+                      : <Text style={styles.reportFlag}>🚩</Text>}
                   </Pressable>
                 </View>
-
-                {/* Player vs AI */}
-                <View style={styles.qComparison}>
-                  <View style={styles.qSide}>
-                    <Text style={styles.qSideLabel}>{s.you}</Text>
-                    <Text
-                      style={[
-                        styles.qChoice,
-                        { color: pa?.isCorrect ? '#27AE60' : '#E74C3C' },
-                      ]}
-                    >
-                      {pa?.isCorrect ? '✓' : '✗'} {playerSelected}
-                    </Text>
-                    <Text style={styles.qTime}>
-                      {pa?.timeUsed === 10 ? s.timeout : `${pa?.timeUsed.toFixed(1)}s`}
-                      {pa && pa.score > 0 ? ` · +${pa.score}` : ''}
-                    </Text>
-                  </View>
-
-                  <View style={styles.qDivider} />
-
-                  <View style={styles.qSide}>
-                    <Text style={styles.qSideLabel}>{result.opponent.name}</Text>
-                    <Text
-                      style={[
-                        styles.qChoice,
-                        { color: aa?.isCorrect ? '#27AE60' : '#E74C3C' },
-                      ]}
-                    >
-                      {aa?.isCorrect ? '✓' : '✗'} {aiSelected}
-                    </Text>
-                    <Text style={styles.qTime}>
-                      {aa?.timeUsed === 10 ? s.timeout : `${aa?.timeUsed.toFixed(1)}s`}
-                      {aa && aa.score > 0 ? ` · +${aa.score}` : ''}
-                    </Text>
-                  </View>
-                </View>
-              </View>
-            );
-          })}
-
-          {/* Action buttons. A theme battle is a daily mission, so it leads back
-              to Today; a normal battle offers another round. */}
-          <View style={styles.buttonRow}>
-            {params.theme === '1' ? (
-              <>
-                <Pressable
-                  style={({ pressed }) => [styles.btnPrimary, pressed && styles.btnPressed]}
-                  onPress={() => router.replace('/today')}
-                >
-                  <Text style={styles.btnPrimaryText}>{s.backToToday}</Text>
-                </Pressable>
-                <Pressable
-                  style={({ pressed }) => [styles.btnSecondary, pressed && styles.btnPressed]}
-                  onPress={() => {
-                    // 1.8.6: replays were missing from the start events (only Home / Today logged them)
-                    logEvent('theme_battle_start', {
-                      level: params.wordLevel ?? 'all',
-                      theme: today?.theme.key ?? '',
-                      from: 'rematch',
-                    });
-                    router.replace({ pathname: '/battle/matching', params: { wordLevel: params.wordLevel ?? 'all', theme: '1' } });
-                  }}
-                >
-                  <Text style={styles.btnSecondaryText}>{s.playAgain}</Text>
-                </Pressable>
-              </>
-            ) : (
-              <>
-                <Pressable
-                  style={({ pressed }) => [styles.btnPrimary, pressed && styles.btnPressed]}
-                  onPress={() => {
-                    logEvent('battle_start', {
-                      level: params.wordLevel ?? 'all',
-                      games: updatedPlayer?.gamesPlayed ?? 0,
-                      from: 'rematch',
-                    });
-                    router.replace({
-                      pathname: '/battle/matching',
-                      params: { wordLevel: params.wordLevel ?? 'all', theme: '' },
-                    });
-                  }}
-                >
-                  <Text style={styles.btnPrimaryText}>{s.playAgain}</Text>
-                </Pressable>
-                <Pressable
-                  style={({ pressed }) => [styles.btnSecondary, pressed && styles.btnPressed]}
-                  onPress={() => router.replace('/')}
-                >
-                  <Text style={styles.btnSecondaryText}>{s.goHome}</Text>
-                </Pressable>
-              </>
-            )}
-          </View>
+              );
+            })}
+          </Card>
         </Animated.View>
       </ScrollView>
+
+      {/* Action buttons. A theme battle is a daily mission, so it leads back
+          to Today; a normal battle offers another round. */}
+      <View style={[styles.footer, { paddingBottom: Math.max(insets.bottom, 14) }]}>
+        <PopButton
+          style={styles.footerMain}
+          label={isTheme ? s.backToToday : s.playAgain}
+          color={C.yellow}
+          textColor={C.ink}
+          edge={C.yellowDark}
+          height={60}
+          fontSize={24}
+          onPress={isTheme ? () => router.replace('/today') : playAgain}
+        />
+        <Pressable
+          style={({ pressed }) => [styles.footerSide, pressed && styles.btnPressed]}
+          onPress={isTheme ? playAgain : () => router.replace('/')}
+          accessibilityRole="button"
+        >
+          <Text style={styles.footerSideText} numberOfLines={1} adjustsFontSizeToFit>
+            {isTheme ? s.playAgain : s.goHome}
+          </Text>
+        </Pressable>
+      </View>
 
       {/* L5: report reason sheet */}
       <Modal
@@ -492,190 +474,99 @@ export default function ResultScreen() {
         }}
         s={s}
       />
-    </SafeAreaView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#2C3E50' },
-  container: {
-    alignItems: 'center',
-    paddingHorizontal: 16,
-    paddingBottom: 40,
-    gap: 20,
-  },
+  screen: { flex: 1 },
+  drawHalf: { position: 'absolute', top: 0, bottom: 0, right: 0, width: '50%', backgroundColor: C.blue },
+  container: { paddingBottom: 24 },
 
-  // Outcome card
-  outcomeCard: {
-    marginTop: 28,
-    alignItems: 'center',
-    backgroundColor: '#34495E',
-    borderRadius: 24,
-    padding: 28,
-    width: '100%',
-    borderWidth: 2,
-    gap: 8,
-  },
-  outcomeEmoji: { fontSize: 56 },
-  outcomeLabel: { fontSize: 42, fontWeight: '900' },
-  outcomeSub: { fontSize: 15, color: '#BDC3C7', textAlign: 'center' },
+  hero: { alignItems: 'center' },
+  outcomeSub: { fontSize: 16, fontWeight: '900', color: C.white, textAlign: 'center', marginTop: 2, marginBottom: 12, paddingHorizontal: 20 },
+  moon: { position: 'absolute', top: -6, backgroundColor: C.white },
 
-  body: { width: '100%', gap: 16 },
+  body: { paddingHorizontal: 20, gap: 12 },
 
   // Score comparison
-  scoreRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#34495E',
-    borderRadius: 16,
-    padding: 20,
-    justifyContent: 'space-around',
-  },
-  scoreBlock: { alignItems: 'center', gap: 4 },
-  scoreName: { fontSize: 14, color: '#BDC3C7' },
-  scoreNum: { fontSize: 36, fontWeight: '900' },
-  scoreVs: { fontSize: 20, color: '#7F8C8D', fontWeight: 'bold' },
+  scoreCard: { paddingVertical: 12, gap: 8 },
+  scoreRow: { flexDirection: 'row', alignItems: 'center' },
+  scoreSide: { flex: 1, flexDirection: 'row', alignItems: 'baseline', gap: 8 },
+  scoreSideRight: { justifyContent: 'flex-end' },
+  scoreName: { fontSize: 15, fontWeight: '700', color: C.ink },
+  scoreNameShrink: { flexShrink: 1 },
+  scoreNum: { fontSize: 38, fontWeight: '900' },
+  scoreVs: { fontSize: 18, fontWeight: '900', color: C.ink, paddingHorizontal: 8 },
+  levelRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  levelText: { fontSize: 15, fontWeight: '900', color: C.ink },
+  xpTrack: { flex: 1, height: 17, borderRadius: 9, borderWidth: 3, borderColor: C.ink, overflow: 'hidden' },
+  xpFill: { height: '100%', backgroundColor: C.yellow },
 
-  // Cumulative card
-  cumulativeCard: {
-    backgroundColor: '#1A252F',
-    borderRadius: 12,
-    padding: 14,
-    alignItems: 'center',
-    gap: 4,
+  // What this battle did for today
+  chips: { flexDirection: 'row', gap: 8 },
+  chip: {
+    flex: 1, alignItems: 'center', backgroundColor: C.white, borderWidth: BORDER, borderColor: C.ink,
+    borderRadius: 18, paddingVertical: 5, paddingHorizontal: 6,
   },
-  cumulativeLabel: { fontSize: 16, color: '#C41E3A', fontWeight: 'bold' },
-  cumulativeTotal: { fontSize: 14, color: '#BDC3C7' },
+  chipName: { fontSize: 13, fontWeight: '700', color: C.ink },
+  chipValue: { fontSize: 19, fontWeight: '900', color: C.ink },
+  stampCard: { flexDirection: 'row', alignItems: 'center', gap: 16, paddingVertical: 12 },
+  stampText: { flex: 1, gap: 3 },
+  stampTitle: { fontSize: 16, fontWeight: '900', color: C.ink },
+  stampSub: { fontSize: 13, color: C.ink },
+  stampGain: { fontSize: 13, fontWeight: '700', color: C.greenText },
+
+  // Hiragana invite
+  hintCard: {
+    flexDirection: 'row', alignItems: 'flex-start', gap: 12, padding: 14,
+    backgroundColor: '#E8F0FF', borderWidth: BORDER, borderColor: C.ink, borderRadius: 24,
+  },
+  hintBadge: { width: 40, height: 40, borderRadius: 20, backgroundColor: C.white, borderWidth: 3, borderColor: C.ink, alignItems: 'center', justifyContent: 'center' },
+  hintBadgeText: { fontSize: 18, fontWeight: '900', color: C.ink },
+  hintTextBox: { flex: 1, gap: 4 },
+  hintTitle: { fontSize: 15, fontWeight: '900', color: C.ink },
+  hintBody: { fontSize: 13, lineHeight: 19, color: C.ink },
+  hintLink: { marginTop: 4, fontSize: 15, fontWeight: '900', color: C.blue },
 
   // Per-question
-  sectionTitle: {
-    fontSize: 14,
-    fontWeight: 'bold',
-    color: '#7F8C8D',
-    letterSpacing: 1,
-    alignSelf: 'flex-start',
-    marginBottom: -8,
-  },
-  questionRow: {
-    backgroundColor: '#34495E',
-    borderRadius: 14,
-    padding: 14,
-    gap: 10,
-  },
-  qHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    borderBottomWidth: 1,
-    borderBottomColor: '#4A6278',
-    paddingBottom: 8,
-  },
-  qNum: { fontSize: 12, color: '#7F8C8D', width: 24 },
-  qWordBox: { flex: 1, alignItems: 'flex-start' },
-  qRuby: { alignItems: 'center' },
-  qFurigana: { fontSize: 11, color: '#BDC3C7', marginBottom: 1 },
-  qWord: { fontSize: 18, fontWeight: 'bold', color: '#fff' },
-  qAnswer: { fontSize: 13, color: '#BDC3C7', flexShrink: 1 },
-  reportFlag: { fontSize: 15, opacity: 0.7, marginLeft: 4 },
-  reportDone: { fontSize: 15, color: '#27AE60', fontWeight: 'bold', marginLeft: 4 },
-
-  qComparison: { flexDirection: 'row', alignItems: 'flex-start' },
-  qSide: { flex: 1, alignItems: 'center', gap: 4 },
-  qSideLabel: { fontSize: 12, color: '#95A5A6' },
-  qChoice: { fontSize: 14, fontWeight: '600', textAlign: 'center' },
-  qTime: { fontSize: 12, color: '#7F8C8D' },
-  qDivider: { width: 1, backgroundColor: '#4A6278', marginHorizontal: 8, height: '100%' },
+  details: { gap: 0, paddingVertical: 12 },
+  sectionTitle: { fontSize: 17, fontWeight: '900', color: C.ink, marginBottom: 6 },
+  questionRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, borderTopWidth: 3, borderTopColor: C.line },
+  word: { width: 84, alignItems: 'center' },
+  furigana: { fontSize: 12, color: C.ink },
+  kanji: { fontSize: 23, fontWeight: '900', color: C.ink },
+  meaningBox: { flex: 1, gap: 2 },
+  meaning: { fontSize: 16, fontWeight: '900', color: C.ink },
+  sides: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 10 },
+  side: { flexDirection: 'row', alignItems: 'center', gap: 2 },
+  sideText: { fontSize: 13, fontWeight: '700', color: C.ink },
+  picked: { fontSize: 13, color: C.mute },
+  reportFlag: { fontSize: 15, opacity: 0.7 },
 
   // Buttons
-  buttonRow: { gap: 12, marginTop: 8 },
-  btnPrimary: {
-    backgroundColor: '#C41E3A',
-    paddingVertical: 18,
-    borderRadius: 50,
-    alignItems: 'center',
-    elevation: 4,
-    shadowColor: '#C41E3A',
-    shadowOffset: { width: 0, height: 3 },
-    shadowOpacity: 0.4,
-    shadowRadius: 8,
+  footer: {
+    flexDirection: 'row', gap: 12, alignItems: 'center', backgroundColor: C.ink,
+    paddingTop: 14, paddingHorizontal: 20,
   },
-  btnPrimaryText: { fontSize: 20, fontWeight: '900', color: '#fff' },
-  btnSecondary: {
-    backgroundColor: '#34495E',
-    paddingVertical: 16,
-    borderRadius: 50,
-    alignItems: 'center',
-    borderWidth: 1,
-    borderColor: '#4A6278',
+  footerMain: { flex: 1 },
+  footerSide: {
+    width: 104, height: 64, borderRadius: 22, borderWidth: BORDER, borderColor: C.white,
+    alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8,
   },
-  btnSecondaryText: { fontSize: 18, fontWeight: '700', color: '#BDC3C7' },
-  btnPressed: { opacity: 0.75 },
+  footerSideText: { fontSize: 17, fontWeight: '900', color: C.white },
+  btnPressed: { opacity: 0.7 },
 
   // Report sheet
   sheetBackdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' },
   sheet: {
-    backgroundColor: '#1F2D3A',
-    borderTopLeftRadius: 20,
-    borderTopRightRadius: 20,
-    padding: 20,
-    paddingBottom: 36,
-    gap: 10,
+    backgroundColor: C.white, borderWidth: BORDER, borderBottomWidth: 0, borderColor: C.ink,
+    borderTopLeftRadius: 28, borderTopRightRadius: 28, padding: 20, paddingBottom: 36, gap: 10,
   },
-  sheetTitle: { fontSize: 17, fontWeight: '700', color: '#fff' },
-  sheetWord: { fontSize: 14, color: '#95A5A6', marginBottom: 4 },
-  sheetOption: {
-    backgroundColor: '#34495E',
-    borderRadius: 12,
-    paddingVertical: 14,
-    paddingHorizontal: 16,
-  },
-  sheetOptionText: { fontSize: 15, color: '#ECF0F1' },
-  sheetError: { fontSize: 13, color: '#E74C3C' },
-  sheetCancel: { fontSize: 15, color: '#95A5A6', textAlign: 'center', marginTop: 6 },
-  dailyCard: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    backgroundColor: '#34495E',
-    borderRadius: 12,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-  },
-  // flex: long English lines wrap instead of pushing the mission status off screen
-  dailyLine: { flex: 1, marginRight: 12, fontSize: 14, color: '#2ECC71', fontWeight: '600' },
-  dailyMissions: { fontSize: 13, color: '#F1C40F', fontWeight: '600' },
-  stampCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 16,
-    backgroundColor: '#34495E',
-    borderRadius: 16,
-    paddingVertical: 14,
-    paddingHorizontal: 18,
-  },
-  stampText: { flex: 1, gap: 4 },
-  stampTitle: { fontSize: 16, fontWeight: '800', color: '#fff' },
-  stampSub: { fontSize: 13, color: '#BDC3C7' },
-  stampGain: { fontSize: 13, color: '#2ECC71', fontWeight: '600' },
-  hintCard: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: 12,
-    backgroundColor: '#34495E',
-    borderRadius: 12,
-    padding: 14,
-  },
-  hintBadge: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: '#2C3E50',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  hintBadgeText: { fontSize: 20, fontWeight: '700', color: '#ECF0F1' },
-  hintTextBox: { flex: 1, gap: 4 },
-  hintTitle: { fontSize: 15, fontWeight: '700', color: '#ECF0F1' },
-  hintBody: { fontSize: 13, lineHeight: 19, color: '#BDC3C7' },
-  hintLink: { marginTop: 4, fontSize: 14, fontWeight: '700', color: '#5DADE2' },
+  sheetTitle: { fontSize: 18, fontWeight: '900', color: C.ink },
+  sheetWord: { fontSize: 15, color: C.mute, marginBottom: 4 },
+  sheetOption: { borderWidth: 3, borderColor: C.ink, borderRadius: 16, paddingVertical: 13, paddingHorizontal: 16 },
+  sheetOptionText: { fontSize: 16, fontWeight: '700', color: C.ink },
+  sheetError: { fontSize: 13, fontWeight: '700', color: C.red },
+  sheetCancel: { fontSize: 15, fontWeight: '700', color: C.mute, textAlign: 'center', marginTop: 6 },
 });

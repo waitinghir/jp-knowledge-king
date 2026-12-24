@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Modal, Pressable, StyleSheet, View } from 'react-native';
 import DateTimePicker from '@react-native-community/datetimepicker';
 
+import { BORDER, C } from '../utils/theme';
 import type { Strings } from '../utils/i18n';
 import { formatTime } from '../utils/reminders';
+import { Text } from './Text';
 
 /** 'noon' / 'night' presets, a picked time as "HH:MM", or 'later'. */
 export type ReminderChoice = 'noon' | 'night' | 'later' | string;
@@ -44,7 +46,7 @@ export default function ReminderAsk({ visible, onChoose, s }: Props) {
                   mode="time"
                   display="spinner"
                   minuteInterval={5}
-                  themeVariant="dark"
+                  themeVariant="light"
                   onChange={(_, d) => d && setTime(d)}
                 />
               </View>
@@ -81,13 +83,16 @@ export default function ReminderAsk({ visible, onChoose, s }: Props) {
 
 const styles = StyleSheet.create({
   backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)', justifyContent: 'center', padding: 32 },
-  card: { backgroundColor: '#34495E', borderRadius: 20, padding: 24, gap: 12, alignItems: 'stretch' },
+  card: { backgroundColor: C.white, borderWidth: BORDER, borderColor: C.ink, borderRadius: 28, padding: 22, gap: 12, alignItems: 'stretch' },
   icon: { fontSize: 40, textAlign: 'center' },
-  title: { fontSize: 20, fontWeight: '900', color: '#fff', textAlign: 'center' },
-  sub: { fontSize: 13, color: '#95A5A6', textAlign: 'center', marginBottom: 8 },
+  title: { fontSize: 20, fontWeight: '900', color: C.ink, textAlign: 'center' },
+  sub: { fontSize: 13, color: C.mute, textAlign: 'center', marginBottom: 8 },
   pickerClip: { alignItems: 'center', overflow: 'hidden', borderRadius: 10 },
-  primary: { backgroundColor: '#C41E3A', borderRadius: 14, paddingVertical: 14, alignItems: 'center' },
-  primaryText: { color: '#fff', fontSize: 16, fontWeight: '700' },
-  other: { color: '#5DADE2', fontSize: 15, fontWeight: '600', textAlign: 'center', marginTop: 2 },
-  later: { color: '#95A5A6', fontSize: 14, textAlign: 'center', marginTop: 6 },
+  primary: {
+    backgroundColor: C.red, borderWidth: BORDER, borderBottomWidth: 8, borderColor: C.ink,
+    borderRadius: 18, paddingVertical: 12, alignItems: 'center',
+  },
+  primaryText: { color: C.white, fontSize: 17, fontWeight: '900' },
+  other: { color: C.blue, fontSize: 15, fontWeight: '900', textAlign: 'center', marginTop: 2 },
+  later: { color: C.mute, fontSize: 14, fontWeight: '700', textAlign: 'center', marginTop: 6 },
 });

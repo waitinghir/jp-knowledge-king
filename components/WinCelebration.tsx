@@ -1,9 +1,13 @@
 import { useEffect, useRef } from 'react';
-import { Animated, AppState, Dimensions, Easing, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Animated, AppState, Dimensions, Easing, Modal, Pressable, StyleSheet, View } from 'react-native';
 
+import Oni from './Oni';
+import { OutlineText, Rays } from './Pop';
+import { BORDER, C } from '../utils/theme';
 import FlameIcon from './FlameIcon';
 import MissionStamp from './MissionStamp';
 import type { Strings } from '../utils/i18n';
+import { Text } from './Text';
 
 export type CloseHow = 'auto' | 'tap' | 'background';
 
@@ -19,8 +23,9 @@ interface Props {
 }
 
 const { height: SCREEN_H, width: SCREEN_W } = Dimensions.get('window');
-const CONFETTI = ['#F1C40F', '#E74C3C', '#5DADE2', '#2ECC71', '#F1C40F', '#E74C3C', '#5DADE2', '#2ECC71', '#F1C40F', '#E74C3C'];
+const CONFETTI = Array.from({ length: 12 }, (_, i) => [C.yellow, C.white, C.blueLight][i % 3]);
 const BAR_W = 150;
+const ONI = SCREEN_H < 740 ? 116 : Math.min(200, SCREEN_H * 0.23);
 
 /**
  * Full-screen victory moment (1.8.4). Shown after every win, closes on its own
@@ -76,6 +81,7 @@ export default function WinCelebration({ visible, you, opponent, newlyMastered, 
   return (
     <Modal visible={visible} animationType="fade" onRequestClose={() => close('tap')}>
       <Pressable style={styles.screen} onPress={() => close('tap')} accessibilityLabel={s.celebrateSkip}>
+        <Rays width={SCREEN_W} height={SCREEN_H} cx={SCREEN_W / 2} cy={SCREEN_H * 0.42} color={C.redLight} />
         {fall.map((v, i) => (
           <Animated.View
             key={i}
@@ -94,12 +100,12 @@ export default function WinCelebration({ visible, you, opponent, newlyMastered, 
           />
         ))}
 
-        <Animated.Text style={[styles.trophy, { opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.2, 1] }) }] }]}>
-          🏆
-        </Animated.Text>
-        <Animated.Text style={[styles.title, { opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.2, 1] }) }] }]}>
-          {s.winTitle}
-        </Animated.Text>
+        <Animated.View style={{ alignItems: 'center', opacity: pop, transform: [{ scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.2, 1] }) }] }}>
+          <OutlineText text={s.winTitle} size={68} width={SCREEN_W - 32} color={C.yellow} outline={13} />
+          <View style={styles.moon}>
+            <Oni size={ONI} mood="joy" club />
+          </View>
+        </Animated.View>
         <Animated.View style={[styles.line, riseStyle]}>
           <Text style={styles.score}>
             {you} : {opponent}
@@ -138,19 +144,24 @@ export default function WinCelebration({ visible, you, opponent, newlyMastered, 
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#1B2631', alignItems: 'center', justifyContent: 'center', gap: 12, overflow: 'hidden' },
-  confetti: { position: 'absolute', top: 0, width: 8, height: 14, borderRadius: 2 },
-  trophy: { fontSize: 96 },
-  title: { fontSize: 48, fontWeight: '900', color: '#F1C40F' },
+  screen: { flex: 1, backgroundColor: C.red, alignItems: 'center', justifyContent: 'center', gap: 14, overflow: 'hidden' },
+  confetti: { position: 'absolute', top: 0, width: 13, height: 20, borderRadius: 4, borderWidth: 3, borderColor: C.ink },
+  moon: {
+    width: ONI * 1.4, height: ONI * 1.4, borderRadius: ONI, backgroundColor: C.white,
+    alignItems: 'center', justifyContent: 'center',
+  },
   line: { alignItems: 'center', gap: 6 },
-  score: { fontSize: 20, fontWeight: '700', color: '#fff' },
-  mastered: { fontSize: 15, fontWeight: '600', color: '#2ECC71' },
-  missionBox: { alignItems: 'center', gap: 12, marginTop: 16 },
+  score: { fontSize: 26, fontWeight: '900', color: C.white },
+  mastered: { fontSize: 17, fontWeight: '900', color: C.yellow },
+  missionBox: {
+    alignItems: 'center', gap: 10, backgroundColor: C.white, borderWidth: BORDER, borderColor: C.ink,
+    borderRadius: 24, paddingVertical: 14, paddingHorizontal: 24,
+  },
   daysRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   tickBox: { height: 24, overflow: 'hidden' },
-  daysText: { height: 24, lineHeight: 24, fontSize: 16, fontWeight: '800', color: '#F1C40F' },
-  footer: { position: 'absolute', bottom: 56, alignItems: 'center', gap: 10 },
-  skip: { fontSize: 14, color: '#BDC3C7' },
-  barTrack: { width: BAR_W, height: 4, borderRadius: 2, backgroundColor: '#34495E', overflow: 'hidden' },
-  barFill: { width: BAR_W, height: 4, borderRadius: 2, backgroundColor: '#F1C40F' },
+  daysText: { height: 24, lineHeight: 24, fontSize: 16, fontWeight: '900', color: C.ink },
+  footer: { position: 'absolute', bottom: SCREEN_H < 740 ? 22 : 48, alignItems: 'center', gap: 10 },
+  skip: { fontSize: 14, fontWeight: '700', color: C.white },
+  barTrack: { width: BAR_W, height: 6, borderRadius: 3, backgroundColor: C.ink, overflow: 'hidden' },
+  barFill: { width: BAR_W, height: 6, borderRadius: 3, backgroundColor: C.yellow },
 });

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Animated, Easing, Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Animated, Easing, Pressable, SafeAreaView, ScrollView, StyleSheet, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useIsFocused } from '@react-navigation/native';
 import { useFocusEffect, useRouter } from 'expo-router';
@@ -8,11 +8,16 @@ import { INITIAL_PLAYER_DATA, type PlayerData } from '../../types';
 import { loadPlayerData, loadWordLevel } from '../../utils/storage';
 import { getLang, useStrings } from '../../utils/i18n';
 import { themeName } from '../../utils/remoteData';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import Oni from '../../components/Oni';
+import { PopButton } from '../../components/Pop';
+import { BORDER, C } from '../../utils/theme';
 import FlameIcon from '../../components/FlameIcon';
 import { useDaily } from '../../utils/useDaily';
 import type { MissionKey } from '../../utils/progress';
 import { logEvent } from '../../utils/telemetry';
 import { localDate } from '../../utils/progress';
+import { Text } from '../../components/Text';
 
 // 1.8.4: the first visit after all of today's missions are done plays a short
 // celebration once (banner drops in, today's calendar day gets stamped).
@@ -20,6 +25,7 @@ const CELEBRATED_KEY = 'jp_king_today_celebrated';
 
 export default function TodayScreen() {
   const s = useStrings();
+  const insets = useSafeAreaInsets();
   const router = useRouter();
   const [player, setPlayer] = useState<PlayerData>(INITIAL_PLAYER_DATA);
   useFocusEffect(useCallback(() => { loadPlayerData().then(setPlayer); }, []));
@@ -69,7 +75,7 @@ export default function TodayScreen() {
     router.push({ pathname: '/battle/matching', params: { wordLevel, theme: '1' } });
   };
 
-  if (!d) return <SafeAreaView style={styles.safe} />;
+  if (!d) return <View style={styles.safe} />;
 
   // Current month calendar: leading blanks, then 1..days
   const now = new Date();
@@ -78,10 +84,14 @@ export default function TodayScreen() {
   const cells: (number | null)[] = [...Array(first).fill(null), ...Array.from({ length: days }, (_, i) => i + 1)];
 
   return (
-    <SafeAreaView style={styles.safe}>
-      <ScrollView contentContainerStyle={styles.container}>
-        <Text style={styles.title}>{s.dailyTitle}</Text>
-        <Text style={styles.theme}>{s.todayTheme(themeName(d.theme, getLang()))}</Text>
+    <View style={styles.safe}>
+      <ScrollView contentContainerStyle={[styles.container, { paddingTop: insets.top + 12 }]}>
+        <View style={[styles.sun, { top: insets.top - 120 }]} />
+        <Oni size={104} mood={allDone ? 'joy' : 'win'} club sticker style={[styles.oni, { top: insets.top + 10 }]} />
+        <View style={styles.head}>
+          <Text style={styles.title} numberOfLines={1} adjustsFontSizeToFit>{s.dailyTitle}</Text>
+          <Text style={styles.theme}>{s.todayTheme(themeName(d.theme, getLang()))}</Text>
+        </View>
         {allDone && (
           <Animated.View
             style={[
@@ -100,7 +110,7 @@ export default function TodayScreen() {
           <Animated.View style={{ transform: [{ scale: flame.interpolate({ inputRange: [0, 1], outputRange: [1, 1.3] }) }] }}>
             <FlameIcon lit={d.playedToday} size={18} />
           </Animated.View>
-          <Text style={styles.streak}>{s.daysPracticed(d.daysPracticed)} · {s.streakDays(d.streak)}</Text>
+          <Text style={styles.streak} numberOfLines={1} adjustsFontSizeToFit>{s.daysPracticed(d.daysPracticed)} · {s.streakDays(d.streak)}</Text>
         </View>
 
         <View style={styles.card}>
@@ -118,12 +128,7 @@ export default function TodayScreen() {
           <Text style={styles.note}>{s.dailyNote}</Text>
         </View>
 
-        <Pressable
-          style={({ pressed }) => [styles.startButton, pressed && { opacity: 0.85 }]}
-          onPress={startThemeBattle}
-        >
-          <Text style={styles.startText}>{s.startThemeBattle}</Text>
-        </Pressable>
+        <PopButton label={s.startThemeBattle} height={62} fontSize={24} onPress={startThemeBattle} />
 
         <View style={styles.card}>
           <Text style={styles.monthTitle}>{s.monthStamps(d.stampedDaysThisMonth.length)}</Text>
@@ -141,15 +146,15 @@ export default function TodayScreen() {
                     <Animated.View
                       style={[
                         styles.dayCircle,
-                        stamped && styles.dayStamped,
                         today && styles.dayToday,
+                        stamped && styles.dayStamped,
                         animated && {
                           opacity: stamp,
                           transform: [{ scale: stamp.interpolate({ inputRange: [0, 1], outputRange: [2.2, 1] }) }],
                         },
                       ]}
                     >
-                      <Text style={[styles.dayText, stamped && styles.dayTextStamped]}>{day}</Text>
+                      <Text style={[styles.dayText, today && styles.dayTextToday, stamped && styles.dayTextStamped]}>{day}</Text>
                     </Animated.View>
                   )}
                 </View>
@@ -167,46 +172,49 @@ export default function TodayScreen() {
           </View>
         )}
       </ScrollView>
-    </SafeAreaView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: '#2C3E50' },
-  container: { padding: 24, paddingTop: 40, gap: 20 },
-  title: { fontSize: 24, fontWeight: '900', color: '#fff' },
-  theme: { fontSize: 15, color: '#F1C40F', fontWeight: '600' },
+  safe: { flex: 1, backgroundColor: C.white },
+  container: { padding: 20, gap: 16 },
+  // The logo's red circle, in the top right corner behind the oni
+  sun: { position: 'absolute', right: -130, width: 290, height: 290, borderRadius: 145, backgroundColor: C.red },
+  oni: { position: 'absolute', right: 26 },
+  head: { marginRight: 146, gap: 4 },
+  title: { fontSize: 34, fontWeight: '900', color: C.ink },
+  theme: { fontSize: 16, fontWeight: '900', color: C.ink },
   doneBanner: {
-    flexDirection: 'row', alignItems: 'center', gap: 12,
-    backgroundColor: '#27AE60', borderRadius: 16, paddingVertical: 14, paddingHorizontal: 16, marginTop: -6,
+    flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 20,
+    backgroundColor: C.green, borderWidth: BORDER, borderColor: C.ink, borderRadius: 24, paddingVertical: 12, paddingHorizontal: 16,
   },
-  doneCheck: { fontSize: 24, fontWeight: '900', color: '#fff' },
-  doneTitle: { fontSize: 16, fontWeight: '800', color: '#fff' },
-  doneSub: { fontSize: 13, color: '#fff' },
-  streakRow: { flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: -10 },
-  streak: { fontSize: 14, color: '#95A5A6' },
-  card: { backgroundColor: '#34495E', borderRadius: 16, padding: 18, gap: 14 },
+  doneCheck: { fontSize: 24, fontWeight: '900', color: C.ink },
+  doneTitle: { fontSize: 16, fontWeight: '900', color: C.ink },
+  doneSub: { fontSize: 13, color: C.ink },
+  streakRow: { flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: -8, marginRight: 146 },
+  streak: { flexShrink: 1, fontSize: 14, fontWeight: '700', color: C.ink },
+  card: { backgroundColor: C.white, borderWidth: BORDER, borderColor: C.ink, borderRadius: 24, padding: 16, gap: 12 },
   missionRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   check: {
-    width: 24, height: 24, borderRadius: 12, borderWidth: 2, borderColor: '#7F8C8D',
+    width: 28, height: 28, borderRadius: 14, borderWidth: BORDER, borderColor: C.ink,
     alignItems: 'center', justifyContent: 'center',
   },
-  checkDone: { backgroundColor: '#27AE60', borderColor: '#27AE60' },
-  checkMark: { color: '#fff', fontSize: 14, fontWeight: '900' },
-  missionText: { flex: 1, fontSize: 16, color: '#fff' },
-  missionDone: { color: '#7F8C8D', textDecorationLine: 'line-through' },
-  missionProgress: { fontSize: 14, color: '#95A5A6' },
-  note: { fontSize: 12, color: '#7F8C8D' },
-  startButton: { backgroundColor: '#C41E3A', borderRadius: 50, paddingVertical: 16, alignItems: 'center' },
-  startText: { color: '#fff', fontSize: 18, fontWeight: '900' },
-  monthTitle: { fontSize: 15, fontWeight: '600', color: '#fff' },
-  record: { fontSize: 14, color: '#95A5A6' },
+  checkDone: { backgroundColor: C.yellow },
+  checkMark: { color: C.ink, fontSize: 14, fontWeight: '900' },
+  missionText: { flex: 1, fontSize: 16, fontWeight: '900', color: C.ink },
+  missionDone: { color: C.mute, textDecorationLine: 'line-through' },
+  missionProgress: { fontSize: 16, fontWeight: '900', color: C.ink },
+  note: { fontSize: 13, color: C.mute },
+  monthTitle: { fontSize: 17, fontWeight: '900', color: C.ink },
+  record: { fontSize: 15, color: C.ink },
   grid: { flexDirection: 'row', flexWrap: 'wrap' },
-  weekday: { width: '14.28%', textAlign: 'center', fontSize: 11, color: '#7F8C8D', marginBottom: 6 },
-  cell: { width: '14.28%', alignItems: 'center', marginVertical: 3 },
-  dayCircle: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
-  dayStamped: { backgroundColor: '#C41E3A' },
-  dayToday: { borderWidth: 2, borderColor: '#F1C40F' },
-  dayText: { fontSize: 13, color: '#95A5A6' },
-  dayTextStamped: { color: '#fff', fontWeight: '700' },
+  weekday: { width: '14.28%', textAlign: 'center', fontSize: 12, color: C.mute, marginBottom: 6 },
+  cell: { width: '14.28%', alignItems: 'center', marginVertical: 2 },
+  dayCircle: { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center' },
+  dayToday: { borderWidth: BORDER, borderColor: C.ink, backgroundColor: C.yellow },
+  dayStamped: { backgroundColor: C.red },
+  dayText: { fontSize: 14, color: C.mute },
+  dayTextToday: { color: C.ink, fontWeight: '900' },
+  dayTextStamped: { color: C.white, fontWeight: '900' },
 });

@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
-import { Stack } from 'expo-router';
+import { SplashScreen, Stack } from 'expo-router';
+import { useFonts } from 'expo-font';
 import { StatusBar } from 'expo-status-bar';
 import { AppState } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -8,6 +9,10 @@ import { onProgressChange } from '../utils/progress';
 import * as Notifications from 'expo-notifications';
 import { rescheduleReminders } from '../utils/reminders';
 import { logEvent, logFirstOpen } from '../utils/telemetry';
+import { FONT } from '../utils/theme';
+
+// Keep the splash up until the rounded font is ready, so text never flashes in another font.
+SplashScreen.preventAutoHideAsync();
 
 // Log a tapped reminder once (the launch response and the listener can both
 // report the same tap, and the last response survives app restarts).
@@ -25,6 +30,16 @@ async function logPushOpen(r: Notifications.NotificationResponse | null) {
 }
 
 export default function RootLayout() {
+  const [fontsLoaded, fontError] = useFonts({
+    [FONT.bold]: require('../assets/fonts/ChironGoRound-Bold.ttf'),
+    [FONT.black]: require('../assets/fonts/ChironGoRound-Black.ttf'),
+  });
+  // If loading fails the app still opens, in the system font.
+  const ready = fontsLoaded || !!fontError;
+  useEffect(() => {
+    if (ready) SplashScreen.hideAsync();
+  }, [ready]);
+
   // P2: sign in anonymously and reconcile local/cloud player data (best-effort).
   useEffect(() => {
     syncPlayerData();
@@ -53,11 +68,13 @@ export default function RootLayout() {
     };
   }, []);
 
+  if (!ready) return null;
+
   return (
     <>
       <Stack
         screenOptions={{
-          headerStyle: { backgroundColor: '#C41E3A' },
+          headerStyle: { backgroundColor: '#BC002D' },
           headerTintColor: '#fff',
           headerTitleStyle: { fontWeight: 'bold' },
         }}
@@ -68,7 +85,8 @@ export default function RootLayout() {
         <Stack.Screen name="battle/result" options={{ headerShown: false }} />
         <Stack.Screen name="settings" options={{ headerShown: false, presentation: 'modal' }} />
       </Stack>
-      <StatusBar style="light" />
+      {/* light screens by default; coloured screens (matching, result) set their own */}
+      <StatusBar style="dark" />
     </>
   );
 }
