@@ -309,6 +309,10 @@ export default function ResultScreen() {
             </View>
           )}
 
+          {/* Above the question list: players who leave after a battle rarely scroll to
+              the bottom. Not next to the hiragana invite (that player is struggling). */}
+          {mockLevel && !kanaHint && <MockEntry level={mockLevel} where="result" s={s} />}
+
           {/* Per-question breakdown */}
           <Text style={styles.sectionTitle}>{s.questionDetails}</Text>
           {result.questions.map((q, i) => {
@@ -442,8 +446,6 @@ export default function ResultScreen() {
               </>
             )}
           </View>
-
-          {mockLevel && <MockEntry level={mockLevel} where="result" s={s} />}
         </Animated.View>
       </ScrollView>
 
