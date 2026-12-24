@@ -69,6 +69,9 @@ export default function RootLayout() {
         <Stack.Screen name="battle/matching" options={{ headerShown: false }} />
         <Stack.Screen name="battle/play" options={{ headerShown: false }} />
         <Stack.Screen name="battle/result" options={{ headerShown: false }} />
+        {/* 1.8.6: first-open JLPT question and the mock exam */}
+        <Stack.Screen name="welcome" options={{ headerShown: false, animation: 'none', gestureEnabled: false }} />
+        <Stack.Screen name="mock" options={{ headerShown: false, gestureEnabled: false }} />
         <Stack.Screen name="settings" options={{ headerShown: false, presentation: 'modal' }} />
       </Stack>
       <StatusBar style="light" />

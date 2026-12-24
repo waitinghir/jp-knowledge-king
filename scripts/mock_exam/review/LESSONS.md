@@ -1,0 +1,14 @@
+# Lessons (for the question writer; reviewers must not read this, it names items)
+
+## What the first run showed (2026-12-25, 68 real + 12 planted items)
+- All 12 planted defects were caught (11 blocked, the wrong translation as FIX). The teacher alone caught all 12; the two native readers do not see level, silly distractors or translation.
+- Student role-play does NOT measure difficulty: the "N4 student" got 65/68 right. Replaced by level teachers (Tim's idea).
+- Level teachers work: with 10 N4 and 10 N2 items mixed in (calibration.json), the N4 teacher sorted 20/20 and the N3 teacher 17/20; no N4 item got past both. Of the 68 real items 61 were N3 to both; replace in the next batch: too easy 規則, 急に; too hard 砂漠, 治療, 息が切れる; borderline しまう, 中心.
+- The guesser was right on 13/28 context and 9/12 para items without seeing the sentence (chance is 25%): the answer is often the most "typical" word. New distractors, para above all, must be equally common words from the same topic.
+- In `write` items a distractor must not be a real word with the same reading (明令 for 命令).
+
+## Second run (2026-12-25, N5 63 + N4 72 + 12 new N3, plus 10 planted)
+- All 10 planted defects caught (9 blocked, wrong translation as FIX). 137 of 147 real items passed first time; the 10 others were rewritten and passed a recheck.
+- Second answers came from: homophones of kana options (ふきます = 拭きます, おります = 居ります, かさ = 笠), a different speaker (a librarian can say 図書館で貸しました: add a reason that fixes who speaks), and adverbs that work as a guess (きっと).
+- Our bank's level is not always the exam teachers' level: 地図, おなかがすく, たいてい felt N5; たいくつ felt N3.
+- The new N3 para items with one-word options were guessed 1/8 without the sentence, so equally plausible options work. N5/N4 context and para are still guessed about 60-75%.

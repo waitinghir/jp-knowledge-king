@@ -15,7 +15,9 @@ import {
 import { useRouter } from 'expo-router';
 
 import FeedbackForm from '../components/FeedbackForm';
+import { EXAM_LEVELS, loadExamGoal, saveExamGoal, type ExamGoal } from '../utils/examGoal';
 import { useStrings } from '../utils/i18n';
+import { logEvent } from '../utils/telemetry';
 import {
   loadReminderSettings,
   requestReminderPermission,
@@ -33,6 +35,16 @@ export default function SettingsScreen() {
   const s = useStrings();
   const [settings, setSettings] = useState<ReminderSettings | null>(null);
   useEffect(() => { loadReminderSettings().then(setSettings); }, []);
+
+  // 1.8.6: the JLPT question can be answered again here
+  const [goal, setGoal] = useState<ExamGoal | null>(null);
+  useEffect(() => { loadExamGoal().then(setGoal); }, []);
+  const changeGoal = (g: ExamGoal) => {
+    if (g === goal) return;
+    setGoal(g);
+    saveExamGoal(g);
+    logEvent('exam_answer', { goal: g, where: 'settings' });
+  };
 
   const update = (next: ReminderSettings) => {
     setSettings(next);
@@ -152,6 +164,24 @@ export default function SettingsScreen() {
           </View>
 
           <View style={styles.card}>
+            <Text style={styles.label}>{s.settingsExam}</Text>
+            <View style={styles.chips}>
+              {([...EXAM_LEVELS, 'none'] as const).map((g) => (
+                <Pressable
+                  key={g}
+                  style={[styles.chip, g === 'none' && styles.chipWide, goal === g && styles.chipOn]}
+                  onPress={() => changeGoal(g)}
+                >
+                  <Text style={[styles.chipText, goal === g && styles.chipTextOn]} numberOfLines={1} adjustsFontSizeToFit>
+                    {g === 'none' ? s.examNoneShort : g}
+                  </Text>
+                </Pressable>
+              ))}
+            </View>
+            <Text style={styles.subLabel}>{s.settingsExamNote}</Text>
+          </View>
+
+          <View style={styles.card}>
             <Text style={styles.label}>{s.settingsFeedback}</Text>
             <FeedbackForm s={s} />
           </View>
@@ -184,6 +214,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#4A6278',
   },
+  chipWide: { flex: 1.8 },
   chipOn: { backgroundColor: '#C41E3A', borderColor: '#C41E3A' },
   chipText: { fontSize: 14, color: '#95A5A6', fontWeight: '600', textAlign: 'center' },
   chipTextOn: { color: '#fff' },

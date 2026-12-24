@@ -1,0 +1,5710 @@
+{
+ "N5": [
+  {
+   "id": "read_n5_203",
+   "type": "read",
+   "sentence": "きのう、【新しい】くつを買いました。",
+   "options": [
+    "あたらしい",
+    "あらたしい",
+    "あだらしい",
+    "あらだしい"
+   ],
+   "zh": "昨天買了新鞋子。",
+   "en": "I bought new shoes yesterday.",
+   "word": {
+    "id": "n5_203",
+    "kanji": "新しい",
+    "kana": "あたらしい",
+    "meaning_zh": "新的",
+    "meaning_en": "new",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n5_148",
+   "type": "read",
+   "sentence": "【電車】で会社へ行きます。",
+   "options": [
+    "でんしゃ",
+    "てんしゃ",
+    "でんちゃ",
+    "でんじゃ"
+   ],
+   "zh": "搭電車去公司。",
+   "en": "I go to work by train.",
+   "word": {
+    "id": "n5_148",
+    "kanji": "電車",
+    "kana": "でんしゃ",
+    "meaning_zh": "電車、火車",
+    "meaning_en": "train",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "read_n5_452",
+   "type": "read",
+   "sentence": "【先週】、友だちと映画を見ました。",
+   "options": [
+    "せんしゅう",
+    "せんしゅ",
+    "さんしゅう",
+    "せんじゅう"
+   ],
+   "zh": "上週和朋友看了電影。",
+   "en": "Last week I saw a movie with a friend.",
+   "word": {
+    "id": "n5_452",
+    "kanji": "先週",
+    "kana": "せんしゅう",
+    "meaning_zh": "上週",
+    "meaning_en": "last week",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n5_177",
+   "type": "read",
+   "sentence": "銀行は駅の【右】にあります。",
+   "options": [
+    "みぎ",
+    "ひだり",
+    "まえ",
+    "うしろ"
+   ],
+   "zh": "銀行在車站的右邊。",
+   "en": "The bank is to the right of the station.",
+   "word": {
+    "id": "n5_177",
+    "kanji": "右",
+    "kana": "みぎ",
+    "meaning_zh": "右邊",
+    "meaning_en": "right",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "read_n5_529",
+   "type": "read",
+   "sentence": "庭にきれいな【花】があります。",
+   "options": [
+    "はな",
+    "はら",
+    "はた",
+    "はね"
+   ],
+   "zh": "院子裡有漂亮的花。",
+   "en": "There are pretty flowers in the garden.",
+   "word": {
+    "id": "n5_529",
+    "kanji": "花",
+    "kana": "はな",
+    "meaning_zh": "花",
+    "meaning_en": "flower",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "read_n5_308",
+   "type": "read",
+   "sentence": "けさ、パンを【食べました】。",
+   "options": [
+    "たべました",
+    "くらべました",
+    "ならべました",
+    "しらべました"
+   ],
+   "zh": "今天早上吃了麵包。",
+   "en": "I ate bread this morning.",
+   "word": {
+    "id": "n5_308",
+    "kanji": "食べる",
+    "kana": "たべる",
+    "meaning_zh": "吃",
+    "meaning_en": "to eat",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "read_n5_172",
+   "type": "read",
+   "sentence": "いつか【外国】に住みたいです。",
+   "options": [
+    "がいこく",
+    "がいごく",
+    "かいこく",
+    "がいくに"
+   ],
+   "zh": "希望有一天能住在國外。",
+   "en": "I want to live in a foreign country someday.",
+   "word": {
+    "id": "n5_172",
+    "kanji": "外国",
+    "kana": "がいこく",
+    "meaning_zh": "外國",
+    "meaning_en": "foreign country",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "read_n5_255",
+   "type": "read",
+   "sentence": "【来月】、国へ帰ります。",
+   "options": [
+    "らいげつ",
+    "らいがつ",
+    "らいけつ",
+    "れいげつ"
+   ],
+   "zh": "下個月要回國。",
+   "en": "I'm going back to my country next month.",
+   "word": {
+    "id": "n5_255",
+    "kanji": "来月",
+    "kana": "らいげつ",
+    "meaning_zh": "下個月",
+    "meaning_en": "next month",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n5_117",
+   "type": "read",
+   "sentence": "父は【魚】が好きです。",
+   "options": [
+    "さかな",
+    "とり",
+    "にく",
+    "たまご"
+   ],
+   "zh": "爸爸喜歡吃魚。",
+   "en": "My father likes fish.",
+   "word": {
+    "id": "n5_117",
+    "kanji": "魚",
+    "kana": "さかな",
+    "meaning_zh": "魚",
+    "meaning_en": "fish",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   }
+  },
+  {
+   "id": "read_n5_270",
+   "type": "read",
+   "sentence": "今日は【時間】がありません。",
+   "options": [
+    "じかん",
+    "しかん",
+    "じがん",
+    "しがん"
+   ],
+   "zh": "今天沒有時間。",
+   "en": "I don't have time today.",
+   "word": {
+    "id": "n5_270",
+    "kanji": "時間",
+    "kana": "じかん",
+    "meaning_zh": "時間",
+    "meaning_en": "time",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n5_211",
+   "type": "read",
+   "sentence": "あの山はとても【高い】です。",
+   "options": [
+    "たかい",
+    "ひくい",
+    "ながい",
+    "ひろい"
+   ],
+   "zh": "那座山非常高。",
+   "en": "That mountain is very high.",
+   "word": {
+    "id": "n5_211",
+    "kanji": "高い",
+    "kana": "たかい",
+    "meaning_zh": "高、貴",
+    "meaning_en": "high, expensive",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n5_592",
+   "type": "read",
+   "sentence": "今月の【八日】に友だちが来ます。",
+   "options": [
+    "ようか",
+    "よっか",
+    "はつか",
+    "はちか"
+   ],
+   "zh": "這個月八號朋友要來。",
+   "en": "A friend is coming on the eighth of this month.",
+   "word": {
+    "id": "n5_592",
+    "kanji": "八日",
+    "kana": "ようか",
+    "meaning_zh": "八號、八天",
+    "meaning_en": "the 8th, eight days",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n5_206",
+   "type": "read",
+   "sentence": "【小さい】かばんがほしいです。",
+   "options": [
+    "ちいさい",
+    "ちさい",
+    "しょうさい",
+    "こさい"
+   ],
+   "zh": "我想要小的包包。",
+   "en": "I want a small bag.",
+   "word": {
+    "id": "n5_206",
+    "kanji": "小さい",
+    "kana": "ちいさい",
+    "meaning_zh": "小",
+    "meaning_en": "small",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n5_197",
+   "type": "read",
+   "sentence": "父の【会社】は駅の前にあります。",
+   "options": [
+    "かいしゃ",
+    "がいしゃ",
+    "かいじゃ",
+    "かいさ"
+   ],
+   "zh": "爸爸的公司在車站前面。",
+   "en": "My father's company is in front of the station.",
+   "word": {
+    "id": "n5_197",
+    "kanji": "会社",
+    "kana": "かいしゃ",
+    "meaning_zh": "公司",
+    "meaning_en": "company",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n5_179",
+   "type": "read",
+   "sentence": "毎日、【学校】まで歩いて行きます。",
+   "options": [
+    "がっこう",
+    "がっこ",
+    "がくこう",
+    "かっこう"
+   ],
+   "zh": "每天走路去學校。",
+   "en": "I walk to school every day.",
+   "word": {
+    "id": "n5_179",
+    "kanji": "学校",
+    "kana": "がっこう",
+    "meaning_zh": "學校",
+    "meaning_en": "school",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n5_309",
+   "type": "read",
+   "sentence": "いっしょにコーヒーを【飲みましょう】。",
+   "options": [
+    "のみましょう",
+    "よみましょう",
+    "やすみましょう",
+    "すみましょう"
+   ],
+   "zh": "一起喝咖啡吧。",
+   "en": "Let's have coffee together.",
+   "word": {
+    "id": "n5_309",
+    "kanji": "飲む",
+    "kana": "のむ",
+    "meaning_zh": "喝",
+    "meaning_en": "to drink",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "read_n5_334",
+   "type": "read",
+   "sentence": "昨日から【雨】が降っています。",
+   "options": [
+    "あめ",
+    "ゆき",
+    "かぜ",
+    "くも"
+   ],
+   "zh": "從昨天開始一直在下雨。",
+   "en": "It has been raining since yesterday.",
+   "word": {
+    "id": "n5_334",
+    "kanji": "雨",
+    "kana": "あめ",
+    "meaning_zh": "雨",
+    "meaning_en": "rain",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "read_n5_250",
+   "type": "read",
+   "sentence": "テストは【午後】一時からです。",
+   "options": [
+    "ごご",
+    "ごこう",
+    "ごぜん",
+    "こご"
+   ],
+   "zh": "考試從下午一點開始。",
+   "en": "The test starts at one in the afternoon.",
+   "word": {
+    "id": "n5_250",
+    "kanji": "午後",
+    "kana": "ごご",
+    "meaning_zh": "下午",
+    "meaning_en": "p.m., afternoon",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n5_057",
+   "type": "read",
+   "sentence": "ここに【名前】を書いてください。",
+   "options": [
+    "なまえ",
+    "なまい",
+    "なまいえ",
+    "めいぜん"
+   ],
+   "zh": "請在這裡寫名字。",
+   "en": "Please write your name here.",
+   "word": {
+    "id": "n5_057",
+    "kanji": "名前",
+    "kana": "なまえ",
+    "meaning_zh": "名字",
+    "meaning_en": "name",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n5_204",
+   "type": "read",
+   "sentence": "この時計は【古い】ですが、いい時計です。",
+   "options": [
+    "ふるい",
+    "やすい",
+    "わるい",
+    "かるい"
+   ],
+   "zh": "這支手錶雖然舊，但是是好手錶。",
+   "en": "This watch is old, but it's a good one.",
+   "word": {
+    "id": "n5_204",
+    "kanji": "古い",
+    "kana": "ふるい",
+    "meaning_zh": "舊的",
+    "meaning_en": "old (things)",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n5_020",
+   "type": "read",
+   "sentence": "【北】の町は、冬がとても寒いです。",
+   "options": [
+    "きた",
+    "みなみ",
+    "ひがし",
+    "にし"
+   ],
+   "zh": "北邊的城鎮冬天非常冷。",
+   "en": "Towns in the north are very cold in winter.",
+   "word": {
+    "id": "n5_020",
+    "kanji": "北",
+    "kana": "きた",
+    "meaning_zh": "北方",
+    "meaning_en": "north",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "write_n5_127",
+   "type": "write",
+   "sentence": "冷たい【みず】が飲みたいです。",
+   "options": [
+    "水",
+    "氷",
+    "木",
+    "永"
+   ],
+   "zh": "我想喝冰水。",
+   "en": "I want to drink cold water.",
+   "word": {
+    "id": "n5_127",
+    "kanji": "水",
+    "kana": "みず",
+    "meaning_zh": "水",
+    "meaning_en": "water",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   }
+  },
+  {
+   "id": "write_n5_153",
+   "type": "write",
+   "sentence": "あの赤い【くるま】は兄のです。",
+   "options": [
+    "車",
+    "東",
+    "事",
+    "束"
+   ],
+   "zh": "那輛紅色的車是我哥哥的。",
+   "en": "That red car is my older brother's.",
+   "word": {
+    "id": "n5_153",
+    "kanji": "車",
+    "kana": "くるま",
+    "meaning_zh": "汽車",
+    "meaning_en": "car",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "write_n5_011",
+   "type": "write",
+   "sentence": "日曜日に【やま】に登りました。",
+   "options": [
+    "山",
+    "止",
+    "出",
+    "川"
+   ],
+   "zh": "星期天去爬了山。",
+   "en": "I climbed a mountain on Sunday.",
+   "word": {
+    "id": "n5_011",
+    "kanji": "山",
+    "kana": "やま",
+    "meaning_zh": "山",
+    "meaning_en": "mountain",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "write_n5_385",
+   "type": "write",
+   "sentence": "昨日、友だちに手紙を【かきました】。",
+   "options": [
+    "書きました",
+    "読きました",
+    "話きました",
+    "買きました"
+   ],
+   "zh": "昨天寫了信給朋友。",
+   "en": "I wrote a letter to a friend yesterday.",
+   "word": {
+    "id": "n5_385",
+    "kanji": "書く",
+    "kana": "かく",
+    "meaning_zh": "寫",
+    "meaning_en": "to write",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n5_258",
+   "type": "write",
+   "sentence": "【まいにち】日本語を勉強しています。",
+   "options": [
+    "毎日",
+    "母日",
+    "毎月",
+    "海日"
+   ],
+   "zh": "每天都在學日文。",
+   "en": "I study Japanese every day.",
+   "word": {
+    "id": "n5_258",
+    "kanji": "毎日",
+    "kana": "まいにち",
+    "meaning_zh": "每天",
+    "meaning_en": "every day",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "write_n5_544",
+   "type": "write",
+   "sentence": "教室に【ひと】がたくさんいます。",
+   "options": [
+    "人",
+    "入",
+    "八",
+    "大"
+   ],
+   "zh": "教室裡有很多人。",
+   "en": "There are many people in the classroom.",
+   "word": {
+    "id": "n5_544",
+    "kanji": "人",
+    "kana": "ひと",
+    "meaning_zh": "人",
+    "meaning_en": "person",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "write_n5_004",
+   "type": "write",
+   "sentence": "姉は【しろい】シャツを着ています。",
+   "options": [
+    "白い",
+    "百い",
+    "日い",
+    "自い"
+   ],
+   "zh": "姊姊穿著白襯衫。",
+   "en": "My older sister is wearing a white shirt.",
+   "word": {
+    "id": "n5_004",
+    "kanji": "白い",
+    "kana": "しろい",
+    "meaning_zh": "白色的",
+    "meaning_en": "white",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "write_n5_147",
+   "type": "write",
+   "sentence": "【えき】で友だちに会いました。",
+   "options": [
+    "駅",
+    "駐",
+    "験",
+    "駆"
+   ],
+   "zh": "在車站遇到了朋友。",
+   "en": "I met a friend at the station.",
+   "word": {
+    "id": "n5_147",
+    "kanji": "駅",
+    "kana": "えき",
+    "meaning_zh": "車站",
+    "meaning_en": "station",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "write_n5_145",
+   "type": "write",
+   "sentence": "この店の野菜はとても【やすい】です。",
+   "options": [
+    "安い",
+    "女い",
+    "高い",
+    "案い"
+   ],
+   "zh": "這家店的蔬菜非常便宜。",
+   "en": "The vegetables at this shop are very cheap.",
+   "word": {
+    "id": "n5_145",
+    "kanji": "安い",
+    "kana": "やすい",
+    "meaning_zh": "便宜",
+    "meaning_en": "cheap",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   }
+  },
+  {
+   "id": "write_n5_381",
+   "type": "write",
+   "sentence": "あの店で新しいかばんを【かいました】。",
+   "options": [
+    "買いました",
+    "売いました",
+    "員いました",
+    "貝いました"
+   ],
+   "zh": "在那家店買了新包包。",
+   "en": "I bought a new bag at that shop.",
+   "word": {
+    "id": "n5_381",
+    "kanji": "買う",
+    "kana": "かう",
+    "meaning_zh": "買",
+    "meaning_en": "to buy",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   }
+  },
+  {
+   "id": "write_n5_205",
+   "type": "write",
+   "sentence": "兄は【おおきい】かばんを持っています。",
+   "options": [
+    "大きい",
+    "太きい",
+    "多きい",
+    "犬きい"
+   ],
+   "zh": "哥哥拿著一個大包包。",
+   "en": "My older brother has a big bag.",
+   "word": {
+    "id": "n5_205",
+    "kanji": "大きい",
+    "kana": "おおきい",
+    "meaning_zh": "大",
+    "meaning_en": "big",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "write_n5_024",
+   "type": "write",
+   "sentence": "今日はいい【てんき】ですね。",
+   "options": [
+    "天気",
+    "電気",
+    "元気",
+    "天汽"
+   ],
+   "zh": "今天天氣真好呢。",
+   "en": "The weather is nice today, isn't it?",
+   "word": {
+    "id": "n5_024",
+    "kanji": "天気",
+    "kana": "てんき",
+    "meaning_zh": "天氣",
+    "meaning_en": "weather",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "write_n5_466",
+   "type": "write",
+   "sentence": "あそこに【たっている】人は先生です。",
+   "options": [
+    "立っている",
+    "位っている",
+    "並っている",
+    "泣っている"
+   ],
+   "zh": "站在那裡的人是老師。",
+   "en": "The person standing over there is a teacher.",
+   "word": {
+    "id": "n5_466",
+    "kanji": "立つ",
+    "kana": "たつ",
+    "meaning_zh": "站",
+    "meaning_en": "to stand",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n5_032",
+   "type": "write",
+   "sentence": "【みみ】が痛いので、病院へ行きます。",
+   "options": [
+    "耳",
+    "目",
+    "首",
+    "取"
+   ],
+   "zh": "因為耳朵痛，要去醫院。",
+   "en": "My ear hurts, so I'm going to the hospital.",
+   "word": {
+    "id": "n5_032",
+    "kanji": "耳",
+    "kana": "みみ",
+    "meaning_zh": "耳朵",
+    "meaning_en": "ear",
+    "category": "健康",
+    "category_en": "Health"
+   }
+  },
+  {
+   "id": "write_n5_096",
+   "type": "write",
+   "sentence": "父は毎朝【しんぶん】を読みます。",
+   "options": [
+    "新聞",
+    "親聞",
+    "新間",
+    "新問"
+   ],
+   "zh": "爸爸每天早上看報紙。",
+   "en": "My father reads the newspaper every morning.",
+   "word": {
+    "id": "n5_096",
+    "kanji": "新聞",
+    "kana": "しんぶん",
+    "meaning_zh": "報紙",
+    "meaning_en": "newspaper",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "context_n5_522",
+   "type": "context",
+   "sentence": "くつを（　　）から、外へ出ます。",
+   "options": [
+    "はいて",
+    "きて",
+    "かけて",
+    "かぶって"
+   ],
+   "zh": "穿上鞋子之後出門。",
+   "en": "I put on my shoes and then go outside.",
+   "word": {
+    "id": "n5_522",
+    "kanji": "履く",
+    "kana": "はく",
+    "meaning_zh": "穿（鞋子、褲子）",
+    "meaning_en": "to put on (shoes, pants)",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "穿（鞋、褲）",
+    "穿（上衣）",
+    "戴（眼鏡）",
+    "戴（帽子）"
+   ],
+   "options_en": [
+    "put on (shoes, trousers)",
+    "put on (a top)",
+    "put on (glasses)",
+    "put on (a hat)"
+   ]
+  },
+  {
+   "id": "context_n5_543",
+   "type": "context",
+   "sentence": "妹は毎日ピアノを（　　）。",
+   "options": [
+    "ひきます",
+    "よみます",
+    "うたいます",
+    "おどります"
+   ],
+   "zh": "妹妹每天彈鋼琴。",
+   "en": "My younger sister plays the piano every day.",
+   "word": {
+    "id": "n5_543",
+    "kanji": "弾く",
+    "kana": "ひく",
+    "meaning_zh": "彈（樂器）",
+    "meaning_en": "to play (piano, guitar)",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "彈",
+    "讀",
+    "唱",
+    "跳舞"
+   ],
+   "options_en": [
+    "plays (an instrument)",
+    "reads",
+    "sings",
+    "dances"
+   ]
+  },
+  {
+   "id": "context_n5_427",
+   "type": "context",
+   "sentence": "雨が降っているので、かさを（　　）行きます。",
+   "options": [
+    "さして",
+    "きて",
+    "はいて",
+    "ぬいで"
+   ],
+   "zh": "因為在下雨，要撐傘去。",
+   "en": "It's raining, so I'll go with an umbrella up.",
+   "word": {
+    "id": "n5_427",
+    "kanji": "差す",
+    "kana": "さす",
+    "meaning_zh": "撐（傘）",
+    "meaning_en": "to put up (an umbrella)",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "撐（傘）",
+    "穿（上衣）",
+    "穿（鞋、褲）",
+    "脫掉"
+   ],
+   "options_en": [
+    "hold up (an umbrella)",
+    "put on (a top)",
+    "put on (shoes, trousers)",
+    "take off"
+   ]
+  },
+  {
+   "id": "context_n5_301",
+   "type": "context",
+   "sentence": "部屋を出るとき、電気を（　　）ください。",
+   "options": [
+    "けして",
+    "しめて",
+    "かえして",
+    "ぬいで"
+   ],
+   "zh": "離開房間時請關燈。",
+   "en": "Please turn off the light when you leave the room.",
+   "word": {
+    "id": "n5_301",
+    "kanji": "消す",
+    "kana": "けす",
+    "meaning_zh": "關掉、擦掉",
+    "meaning_en": "to turn off, to erase",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "關掉（燈）",
+    "關上（門窗）",
+    "歸還",
+    "脫掉"
+   ],
+   "options_en": [
+    "turn off (a light)",
+    "shut (a door, a window)",
+    "give back",
+    "take off"
+   ]
+  },
+  {
+   "id": "context_n5_210",
+   "type": "context",
+   "sentence": "この部屋は（　　）から、ベッドが二つ入りません。",
+   "options": [
+    "せまい",
+    "ひろい",
+    "ひくい",
+    "みじかい"
+   ],
+   "zh": "這個房間很小，放不下兩張床。",
+   "en": "This room is small, so two beds won't fit.",
+   "word": {
+    "id": "n5_210",
+    "kanji": "狭い",
+    "kana": "せまい",
+    "meaning_zh": "狹窄",
+    "meaning_en": "narrow, cramped",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "狹窄",
+    "寬敞",
+    "低矮",
+    "短"
+   ],
+   "options_en": [
+    "small, narrow",
+    "spacious",
+    "low",
+    "short"
+   ]
+  },
+  {
+   "id": "context_n5_069",
+   "type": "context",
+   "sentence": "牛乳は（　　）に入れてください。",
+   "options": [
+    "れいぞうこ",
+    "ほんだな",
+    "ふうとう",
+    "さいふ"
+   ],
+   "zh": "牛奶請放進冰箱。",
+   "en": "Please put the milk in the refrigerator.",
+   "word": {
+    "id": "n5_069",
+    "kanji": "冷蔵庫",
+    "kana": "れいぞうこ",
+    "meaning_zh": "冰箱",
+    "meaning_en": "refrigerator",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "冰箱",
+    "書架",
+    "信封",
+    "錢包"
+   ],
+   "options_en": [
+    "refrigerator",
+    "bookshelf",
+    "envelope",
+    "wallet"
+   ]
+  },
+  {
+   "id": "context_n5_329",
+   "type": "context",
+   "sentence": "この本は（　　）から、読むのに時間がかかります。",
+   "options": [
+    "あつい",
+    "うすい",
+    "ほそい",
+    "まるい"
+   ],
+   "zh": "這本書很厚，讀起來很花時間。",
+   "en": "This book is thick, so it takes time to read.",
+   "word": {
+    "id": "n5_329",
+    "kanji": "厚い",
+    "kana": "あつい",
+    "meaning_zh": "厚的",
+    "meaning_en": "thick",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "厚",
+    "薄",
+    "細",
+    "圓"
+   ],
+   "options_en": [
+    "thick",
+    "thin",
+    "slender",
+    "round"
+   ]
+  },
+  {
+   "id": "context_n5_105",
+   "type": "context",
+   "sentence": "先週は仕事が（　　）、休みが一日もありませんでした。",
+   "options": [
+    "いそがしくて",
+    "すずしくて",
+    "ちかくて",
+    "やさしくて"
+   ],
+   "zh": "上週工作很忙，一天都沒休息。",
+   "en": "I was busy with work last week and didn't have a single day off.",
+   "word": {
+    "id": "n5_105",
+    "kanji": "忙しい",
+    "kana": "いそがしい",
+    "meaning_zh": "忙碌",
+    "meaning_en": "busy",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "忙碌",
+    "涼爽",
+    "近",
+    "簡單"
+   ],
+   "options_en": [
+    "busy",
+    "cool",
+    "near",
+    "easy"
+   ]
+  },
+  {
+   "id": "context_n5_519",
+   "type": "context",
+   "sentence": "毎朝、八時の電車に（　　）。",
+   "options": [
+    "のります",
+    "つきます",
+    "わたります",
+    "あるきます"
+   ],
+   "zh": "每天早上搭八點的電車。",
+   "en": "I take the eight o'clock train every morning.",
+   "word": {
+    "id": "n5_519",
+    "kanji": "乗る",
+    "kana": "のる",
+    "meaning_zh": "搭乘、乘坐",
+    "meaning_en": "to ride, to get on",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "搭乘",
+    "抵達",
+    "穿越",
+    "走路"
+   ],
+   "options_en": [
+    "get on, ride",
+    "arrive",
+    "cross",
+    "walk"
+   ]
+  },
+  {
+   "id": "context_n5_282",
+   "type": "context",
+   "sentence": "本が読みたかったので、図書館で三さつ（　　）。",
+   "options": [
+    "かりました",
+    "かしました",
+    "うりました",
+    "おしえました"
+   ],
+   "zh": "因為想看書，在圖書館借了三本。",
+   "en": "I wanted to read, so I borrowed three books from the library.",
+   "word": {
+    "id": "n5_282",
+    "kanji": "借りる",
+    "kana": "かりる",
+    "meaning_zh": "借入",
+    "meaning_en": "to borrow",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "（向人）借了",
+    "借給（人）了",
+    "賣了",
+    "教了"
+   ],
+   "options_en": [
+    "borrowed",
+    "lent",
+    "sold",
+    "taught"
+   ]
+  },
+  {
+   "id": "context_n5_582",
+   "type": "context",
+   "sentence": "A「昼ご飯を食べましたか。」 B「はい、（　　）食べました。」",
+   "options": [
+    "もう",
+    "まだ",
+    "あまり",
+    "もっと"
+   ],
+   "zh": "A「吃午飯了嗎？」B「是的，已經吃了。」",
+   "en": "A: \"Have you had lunch?\" B: \"Yes, I've already eaten.\"",
+   "word": {
+    "id": "n5_582",
+    "kanji": "もう",
+    "kana": "もう",
+    "meaning_zh": "已經；再",
+    "meaning_en": "already, more",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "已經",
+    "還沒",
+    "不太",
+    "更"
+   ],
+   "options_en": [
+    "already",
+    "not yet",
+    "not very",
+    "more"
+   ]
+  },
+  {
+   "id": "context_n5_472",
+   "type": "context",
+   "sentence": "もう十一月です。これから（　　）寒くなります。",
+   "options": [
+    "だんだん",
+    "ちょうど",
+    "まっすぐ",
+    "いつも"
+   ],
+   "zh": "已經十一月了，接下來會漸漸變冷。",
+   "en": "It's already November. It will gradually get colder from now on.",
+   "word": {
+    "id": "n5_472",
+    "kanji": "だんだん",
+    "kana": "だんだん",
+    "meaning_zh": "漸漸地",
+    "meaning_en": "gradually",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "漸漸",
+    "剛好",
+    "筆直地",
+    "總是"
+   ],
+   "options_en": [
+    "gradually",
+    "exactly",
+    "straight",
+    "always"
+   ]
+  },
+  {
+   "id": "context_n5_388",
+   "type": "context",
+   "sentence": "（　　）を引いたので、今日は学校を休みます。",
+   "options": [
+    "かぜ",
+    "びょうき",
+    "くすり",
+    "あたま"
+   ],
+   "zh": "因為感冒，今天向學校請假。",
+   "en": "I caught a cold, so I'm taking today off school.",
+   "word": {
+    "id": "n5_388",
+    "kanji": "風邪",
+    "kana": "かぜ",
+    "meaning_zh": "感冒",
+    "meaning_en": "a cold",
+    "category": "健康",
+    "category_en": "Health"
+   },
+   "options_zh": [
+    "感冒",
+    "疾病",
+    "藥",
+    "頭"
+   ],
+   "options_en": [
+    "a cold",
+    "illness",
+    "medicine",
+    "head"
+   ]
+  },
+  {
+   "id": "context_n5_380",
+   "type": "context",
+   "sentence": "エレベーターがないので、（　　）で三階まで行きます。",
+   "options": [
+    "かいだん",
+    "ろうか",
+    "げんかん",
+    "まど"
+   ],
+   "zh": "因為沒有電梯，要走樓梯到三樓。",
+   "en": "There's no elevator, so I take the stairs to the third floor.",
+   "word": {
+    "id": "n5_380",
+    "kanji": "階段",
+    "kana": "かいだん",
+    "meaning_zh": "樓梯",
+    "meaning_en": "stairs",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "樓梯",
+    "走廊",
+    "玄關",
+    "窗戶"
+   ],
+   "options_en": [
+    "stairs",
+    "hallway",
+    "entrance",
+    "window"
+   ]
+  },
+  {
+   "id": "context_n5_567",
+   "type": "context",
+   "sentence": "次の角を右に（　　）ください。",
+   "options": [
+    "まがって",
+    "わたって",
+    "とまって",
+    "のぼって"
+   ],
+   "zh": "請在下一個轉角右轉。",
+   "en": "Please turn right at the next corner.",
+   "word": {
+    "id": "n5_567",
+    "kanji": "曲がる",
+    "kana": "まがる",
+    "meaning_zh": "轉彎、彎曲",
+    "meaning_en": "to turn, to bend",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "轉彎",
+    "穿越",
+    "停下",
+    "爬上"
+   ],
+   "options_en": [
+    "turn",
+    "cross",
+    "stop",
+    "climb"
+   ]
+  },
+  {
+   "id": "context_n5_476",
+   "type": "context",
+   "sentence": "今、（　　）十二時です。",
+   "options": [
+    "ちょうど",
+    "だんだん",
+    "とても",
+    "たいへん"
+   ],
+   "zh": "現在剛好十二點。",
+   "en": "It's exactly twelve o'clock now.",
+   "word": {
+    "id": "n5_476",
+    "kanji": "ちょうど",
+    "kana": "ちょうど",
+    "meaning_zh": "剛好",
+    "meaning_en": "exactly, just",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "剛好",
+    "漸漸",
+    "非常",
+    "非常、辛苦"
+   ],
+   "options_en": [
+    "exactly",
+    "gradually",
+    "very",
+    "very, tough"
+   ]
+  },
+  {
+   "id": "context_n5_286",
+   "type": "context",
+   "sentence": "日本の家では、くつを（　　）入ります。",
+   "options": [
+    "ぬいで",
+    "けして",
+    "おりて",
+    "しめて"
+   ],
+   "zh": "在日本的房子裡，要脫鞋才進去。",
+   "en": "In Japanese homes you take off your shoes before going in.",
+   "word": {
+    "id": "n5_286",
+    "kanji": "脱ぐ",
+    "kana": "ぬぐ",
+    "meaning_zh": "脫（衣服、鞋）",
+    "meaning_en": "to take off (clothes)",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "脫掉",
+    "關掉",
+    "下（車、樓）",
+    "關上"
+   ],
+   "options_en": [
+    "take off",
+    "turn off",
+    "get off",
+    "shut"
+   ]
+  },
+  {
+   "id": "context_n5_540",
+   "type": "context",
+   "sentence": "あなたの電話（　　）を教えてください。",
+   "options": [
+    "ばんごう",
+    "もんだい",
+    "じかん",
+    "ことば"
+   ],
+   "zh": "請告訴我你的電話號碼。",
+   "en": "Please tell me your phone number.",
+   "word": {
+    "id": "n5_540",
+    "kanji": "番号",
+    "kana": "ばんごう",
+    "meaning_zh": "號碼",
+    "meaning_en": "number",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "號碼",
+    "問題",
+    "時間",
+    "詞語"
+   ],
+   "options_en": [
+    "number",
+    "question",
+    "time",
+    "word"
+   ]
+  },
+  {
+   "id": "para_n5_590",
+   "type": "para",
+   "sentence": "【ゆうべ、テレビを見ました。】",
+   "options": [
+    "きのうの夜、テレビを見ました。",
+    "きのうの朝、テレビを見ました。",
+    "おとといの夜、テレビを見ました。",
+    "けさ、テレビを見ました。"
+   ],
+   "zh": "昨晚看了電視。",
+   "en": "I watched TV last night.",
+   "word": {
+    "id": "n5_590",
+    "kanji": "昨夜",
+    "kana": "ゆうべ",
+    "meaning_zh": "昨晚",
+    "meaning_en": "last night",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "昨天晚上看了電視。",
+    "昨天早上看了電視。",
+    "前天晚上看了電視。",
+    "今天早上看了電視。"
+   ],
+   "options_en": [
+    "I watched TV yesterday evening.",
+    "I watched TV yesterday morning.",
+    "I watched TV the night before last.",
+    "I watched TV this morning."
+   ]
+  },
+  {
+   "id": "para_n5_049",
+   "type": "para",
+   "sentence": "【りょうしんは東京に住んでいます。】",
+   "options": [
+    "父と母は東京に住んでいます。",
+    "兄と弟は東京に住んでいます。",
+    "姉と妹は東京に住んでいます。",
+    "おじとおばは東京に住んでいます。"
+   ],
+   "zh": "父母住在東京。",
+   "en": "My parents live in Tokyo.",
+   "word": {
+    "id": "n5_049",
+    "kanji": "両親",
+    "kana": "りょうしん",
+    "meaning_zh": "雙親、父母",
+    "meaning_en": "parents",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "爸爸和媽媽住在東京。",
+    "哥哥和弟弟住在東京。",
+    "姊姊和妹妹住在東京。",
+    "叔叔和阿姨住在東京。"
+   ],
+   "options_en": [
+    "My father and mother live in Tokyo.",
+    "My older and younger brothers live in Tokyo.",
+    "My older and younger sisters live in Tokyo.",
+    "My uncle and aunt live in Tokyo."
+   ]
+  },
+  {
+   "id": "para_n5_104",
+   "type": "para",
+   "sentence": "【今日はひまです。】",
+   "options": [
+    "今日はいそがしくないです。",
+    "今日はさむくないです。",
+    "今日はたのしくないです。",
+    "今日はいたくないです。"
+   ],
+   "zh": "今天有空。",
+   "en": "I'm free today.",
+   "word": {
+    "id": "n5_104",
+    "kanji": "暇",
+    "kana": "ひま",
+    "meaning_zh": "空閒",
+    "meaning_en": "free time",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "今天不忙。",
+    "今天不冷。",
+    "今天不開心。",
+    "今天不痛。"
+   ],
+   "options_en": [
+    "I'm not busy today.",
+    "It's not cold today.",
+    "It's not fun today.",
+    "It doesn't hurt today."
+   ]
+  },
+  {
+   "id": "para_n5_135",
+   "type": "para",
+   "sentence": "【この料理はまずいです。】",
+   "options": [
+    "この料理はおいしくないです。",
+    "この料理は高くないです。",
+    "この料理は多くないです。",
+    "この料理はからくないです。"
+   ],
+   "zh": "這道菜很難吃。",
+   "en": "This dish tastes bad.",
+   "word": {
+    "id": "n5_135",
+    "kanji": "不味い",
+    "kana": "まずい",
+    "meaning_zh": "難吃",
+    "meaning_en": "tastes bad",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   },
+   "options_zh": [
+    "這道菜不好吃。",
+    "這道菜不貴。",
+    "這道菜份量不多。",
+    "這道菜不辣。"
+   ],
+   "options_en": [
+    "This dish isn't tasty.",
+    "This dish isn't expensive.",
+    "There isn't much of this dish.",
+    "This dish isn't spicy."
+   ]
+  },
+  {
+   "id": "para_n5_281",
+   "type": "para",
+   "sentence": "【田中さんは山田さんに本を貸しました。】",
+   "options": [
+    "山田さんは田中さんに本を借りました。",
+    "田中さんは山田さんに本を借りました。",
+    "山田さんは田中さんに本を貸しました。",
+    "田中さんは山田さんに本を返しました。"
+   ],
+   "zh": "田中借書給山田。",
+   "en": "Tanaka lent Yamada a book.",
+   "word": {
+    "id": "n5_281",
+    "kanji": "貸す",
+    "kana": "かす",
+    "meaning_zh": "借出",
+    "meaning_en": "to lend",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "山田向田中借了書。",
+    "田中向山田借了書。",
+    "山田借書給田中。",
+    "田中把書還給山田。"
+   ],
+   "options_en": [
+    "Yamada borrowed a book from Tanaka.",
+    "Tanaka borrowed a book from Yamada.",
+    "Yamada lent Tanaka a book.",
+    "Tanaka returned a book to Yamada."
+   ]
+  },
+  {
+   "id": "para_n5_142",
+   "type": "para",
+   "sentence": "【あの店は八百屋です。】",
+   "options": [
+    "あの店は野菜を売っています。",
+    "あの店は肉を売っています。",
+    "あの店は薬を売っています。",
+    "あの店は本を売っています。"
+   ],
+   "zh": "那家店是蔬果店。",
+   "en": "That shop is a greengrocer's.",
+   "word": {
+    "id": "n5_142",
+    "kanji": "八百屋",
+    "kana": "やおや",
+    "meaning_zh": "蔬果店",
+    "meaning_en": "greengrocer",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   },
+   "options_zh": [
+    "那家店賣蔬菜。",
+    "那家店賣肉。",
+    "那家店賣藥。",
+    "那家店賣書。"
+   ],
+   "options_en": [
+    "That shop sells vegetables.",
+    "That shop sells meat.",
+    "That shop sells medicine.",
+    "That shop sells books."
+   ]
+  },
+  {
+   "id": "para_n5_268",
+   "type": "para",
+   "sentence": "【誕生日は六月十五日です。】",
+   "options": [
+    "六月十五日に生まれました。",
+    "六月十五日に結婚しました。",
+    "六月十五日に日本へ来ました。",
+    "六月十五日に国へ帰りました。"
+   ],
+   "zh": "生日是六月十五日。",
+   "en": "My birthday is June 15.",
+   "word": {
+    "id": "n5_268",
+    "kanji": "誕生日",
+    "kana": "たんじょうび",
+    "meaning_zh": "生日",
+    "meaning_en": "birthday",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "六月十五日出生。",
+    "六月十五日結婚。",
+    "六月十五日來到日本。",
+    "六月十五日回國。"
+   ],
+   "options_en": [
+    "I was born on June 15.",
+    "I got married on June 15.",
+    "I came to Japan on June 15.",
+    "I went back to my country on June 15."
+   ]
+  },
+  {
+   "id": "para_n5_441",
+   "type": "para",
+   "sentence": "【ここは食堂です。】",
+   "options": [
+    "ここでご飯を食べます。",
+    "ここで本を読みます。",
+    "ここで切手を買います。",
+    "ここで服を洗います。"
+   ],
+   "zh": "這裡是餐廳。",
+   "en": "This is a dining hall.",
+   "word": {
+    "id": "n5_441",
+    "kanji": "食堂",
+    "kana": "しょくどう",
+    "meaning_zh": "食堂、餐廳",
+    "meaning_en": "dining hall, cafeteria",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   },
+   "options_zh": [
+    "在這裡吃飯。",
+    "在這裡看書。",
+    "在這裡買郵票。",
+    "在這裡洗衣服。"
+   ],
+   "options_en": [
+    "People eat meals here.",
+    "People read books here.",
+    "People buy stamps here.",
+    "People wash clothes here."
+   ]
+  },
+  {
+   "id": "para_n5_586",
+   "type": "para",
+   "sentence": "【このテストはやさしいです。】",
+   "options": [
+    "このテストはむずかしくないです。",
+    "このテストはながくないです。",
+    "このテストはおもしろくないです。",
+    "このテストはあたらしくないです。"
+   ],
+   "zh": "這個考試很簡單。",
+   "en": "This test is easy.",
+   "word": {
+    "id": "n5_586",
+    "kanji": "易しい",
+    "kana": "やさしい",
+    "meaning_zh": "簡單的、容易的",
+    "meaning_en": "easy",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "這個考試不難。",
+    "這個考試不長。",
+    "這個考試不有趣。",
+    "這個考試不是新的。"
+   ],
+   "options_en": [
+    "This test isn't difficult.",
+    "This test isn't long.",
+    "This test isn't interesting.",
+    "This test isn't new."
+   ]
+  }
+ ],
+ "N4": [
+  {
+   "id": "read_n4_001",
+   "type": "read",
+   "sentence": "パーティーの【準備】をしています。",
+   "options": [
+    "じゅんび",
+    "じゅんひ",
+    "しゅんび",
+    "じゅび"
+   ],
+   "zh": "正在準備派對。",
+   "en": "I'm getting ready for the party.",
+   "word": {
+    "id": "n4_001",
+    "kanji": "準備",
+    "kana": "じゅんび",
+    "meaning_zh": "準備",
+    "meaning_en": "preparation",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "read_n4_038",
+   "type": "read",
+   "sentence": "外国で働いた【経験】があります。",
+   "options": [
+    "けいけん",
+    "けいげん",
+    "けけん",
+    "きょうけん"
+   ],
+   "zh": "有在國外工作的經驗。",
+   "en": "I have experience working abroad.",
+   "word": {
+    "id": "n4_038",
+    "kanji": "経験",
+    "kana": "けいけん",
+    "meaning_zh": "經驗",
+    "meaning_en": "experience",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n4_153",
+   "type": "read",
+   "sentence": "外国の【文化】に興味があります。",
+   "options": [
+    "ぶんか",
+    "もんか",
+    "ぶんが",
+    "ぶんけ"
+   ],
+   "zh": "對外國的文化有興趣。",
+   "en": "I'm interested in foreign cultures.",
+   "word": {
+    "id": "n4_153",
+    "kanji": "文化",
+    "kana": "ぶんか",
+    "meaning_zh": "文化",
+    "meaning_en": "culture",
+    "category": "抽象概念",
+    "category_en": "Abstract Concepts"
+   }
+  },
+  {
+   "id": "read_n4_047",
+   "type": "read",
+   "sentence": "山の上からの【景色】はすばらしかったです。",
+   "options": [
+    "けしき",
+    "けいしき",
+    "けいいろ",
+    "けしょく"
+   ],
+   "zh": "從山上看到的景色很棒。",
+   "en": "The view from the top of the mountain was wonderful.",
+   "word": {
+    "id": "n4_047",
+    "kanji": "景色",
+    "kana": "けしき",
+    "meaning_zh": "景色、風景",
+    "meaning_en": "scenery/view",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "read_n4_023",
+   "type": "read",
+   "sentence": "【受付】で名前を書いてください。",
+   "options": [
+    "うけつけ",
+    "うけづけ",
+    "うけつき",
+    "うけづき"
+   ],
+   "zh": "請在櫃台寫下名字。",
+   "en": "Please write your name at the reception desk.",
+   "word": {
+    "id": "n4_023",
+    "kanji": "受付",
+    "kana": "うけつけ",
+    "meaning_zh": "服務台、受理",
+    "meaning_en": "reception/front desk",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n4_090",
+   "type": "read",
+   "sentence": "八時に駅の前に【集まって】ください。",
+   "options": [
+    "あつまって",
+    "はじまって",
+    "とまって",
+    "きまって"
+   ],
+   "zh": "請八點在車站前集合。",
+   "en": "Please gather in front of the station at eight.",
+   "word": {
+    "id": "n4_090",
+    "kanji": "集まる",
+    "kana": "あつまる",
+    "meaning_zh": "聚集",
+    "meaning_en": "to gather/assemble",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n4_061",
+   "type": "read",
+   "sentence": "このかばんの【値段】を教えてください。",
+   "options": [
+    "ねだん",
+    "ちだん",
+    "ねたん",
+    "かだん"
+   ],
+   "zh": "請告訴我這個包包的價格。",
+   "en": "Please tell me the price of this bag.",
+   "word": {
+    "id": "n4_061",
+    "kanji": "値段",
+    "kana": "ねだん",
+    "meaning_zh": "價格",
+    "meaning_en": "price",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   }
+  },
+  {
+   "id": "read_n4_171",
+   "type": "read",
+   "sentence": "【台風】で電車が止まりました。",
+   "options": [
+    "たいふう",
+    "だいふう",
+    "たいふ",
+    "だいかぜ"
+   ],
+   "zh": "因為颱風，電車停駛了。",
+   "en": "The trains stopped because of the typhoon.",
+   "word": {
+    "id": "n4_171",
+    "kanji": "台風",
+    "kana": "たいふう",
+    "meaning_zh": "颱風",
+    "meaning_en": "typhoon",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "read_n4_152",
+   "type": "read",
+   "sentence": "作文に何を書くかは【自由】です。",
+   "options": [
+    "じゆう",
+    "じゆ",
+    "しゆう",
+    "じよう"
+   ],
+   "zh": "作文要寫什麼可以自由決定。",
+   "en": "You are free to write about anything in the essay.",
+   "word": {
+    "id": "n4_152",
+    "kanji": "自由",
+    "kana": "じゆう",
+    "meaning_zh": "自由",
+    "meaning_en": "freedom",
+    "category": "抽象概念",
+    "category_en": "Abstract Concepts"
+   }
+  },
+  {
+   "id": "read_n4_103",
+   "type": "read",
+   "sentence": "今日は私にとって【特別】な日です。",
+   "options": [
+    "とくべつ",
+    "とくへつ",
+    "どくべつ",
+    "とくべち"
+   ],
+   "zh": "今天對我來說是特別的日子。",
+   "en": "Today is a special day for me.",
+   "word": {
+    "id": "n4_103",
+    "kanji": "特別",
+    "kana": "とくべつ",
+    "meaning_zh": "特別",
+    "meaning_en": "special",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n4_003",
+   "type": "read",
+   "sentence": "店の人が荷物を家まで【届けて】くれました。",
+   "options": [
+    "とどけて",
+    "つづけて",
+    "あずけて",
+    "かたづけて"
+   ],
+   "zh": "店員把東西送到我家。",
+   "en": "The shop staff delivered the package to my home.",
+   "word": {
+    "id": "n4_003",
+    "kanji": "届ける",
+    "kana": "とどける",
+    "meaning_zh": "送去、遞送",
+    "meaning_en": "to deliver/send",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "read_n4_154",
+   "type": "read",
+   "sentence": "日本の【歴史】を勉強しています。",
+   "options": [
+    "れきし",
+    "れっし",
+    "りきし",
+    "れきじ"
+   ],
+   "zh": "正在學習日本的歷史。",
+   "en": "I'm studying the history of Japan.",
+   "word": {
+    "id": "n4_154",
+    "kanji": "歴史",
+    "kana": "れきし",
+    "meaning_zh": "歷史",
+    "meaning_en": "history",
+    "category": "抽象概念",
+    "category_en": "Abstract Concepts"
+   }
+  },
+  {
+   "id": "read_n4_122",
+   "type": "read",
+   "sentence": "旅行に【必要】なものを買いました。",
+   "options": [
+    "ひつよう",
+    "ひつよ",
+    "ひっよう",
+    "ひつじょう"
+   ],
+   "zh": "買了旅行需要的東西。",
+   "en": "I bought the things I need for the trip.",
+   "word": {
+    "id": "n4_122",
+    "kanji": "必要",
+    "kana": "ひつよう",
+    "meaning_zh": "必要",
+    "meaning_en": "necessary",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n4_234",
+   "type": "read",
+   "sentence": "父は車の【工場】で働いています。",
+   "options": [
+    "こうじょう",
+    "こうしょう",
+    "こじょう",
+    "ごうじょう"
+   ],
+   "zh": "爸爸在汽車工廠工作。",
+   "en": "My father works at a car factory.",
+   "word": {
+    "id": "n4_234",
+    "kanji": "工場",
+    "kana": "こうじょう",
+    "meaning_zh": "工廠",
+    "meaning_en": "factory",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n4_144",
+   "type": "read",
+   "sentence": "みんなが楽しそうに【笑って】います。",
+   "options": [
+    "わらって",
+    "おこって",
+    "うたって",
+    "まよって"
+   ],
+   "zh": "大家開心地笑著。",
+   "en": "Everyone is laughing happily.",
+   "word": {
+    "id": "n4_144",
+    "kanji": "笑う",
+    "kana": "わらう",
+    "meaning_zh": "笑",
+    "meaning_en": "to laugh/smile",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "read_n4_205",
+   "type": "read",
+   "sentence": "この時計は【動いて】いません。",
+   "options": [
+    "うごいて",
+    "はたらいて",
+    "かわいて",
+    "とどいて"
+   ],
+   "zh": "這個時鐘沒有在走。",
+   "en": "This clock isn't working.",
+   "word": {
+    "id": "n4_205",
+    "kanji": "動く",
+    "kana": "うごく",
+    "meaning_zh": "動、移動",
+    "meaning_en": "to move",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "read_n4_408",
+   "type": "read",
+   "sentence": "この町の【産業】について調べました。",
+   "options": [
+    "さんぎょう",
+    "さんきょう",
+    "ざんぎょう",
+    "せいぎょう"
+   ],
+   "zh": "調查了這個城鎮的產業。",
+   "en": "I looked into the industries of this town.",
+   "word": {
+    "id": "n4_408",
+    "kanji": "産業",
+    "kana": "さんぎょう",
+    "meaning_zh": "產業",
+    "meaning_en": "industry",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n4x_006",
+   "type": "read",
+   "sentence": "ビルの【屋上】に上がりました。",
+   "options": [
+    "おくじょう",
+    "やじょう",
+    "おくうえ",
+    "おくしょう"
+   ],
+   "zh": "上了大樓的屋頂。",
+   "en": "I went up to the roof of the building.",
+   "word": {
+    "id": "n4x_006",
+    "kanji": "屋上",
+    "kana": "おくじょう",
+    "meaning_zh": "屋頂（平台）",
+    "meaning_en": "rooftop",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "read_n4_264",
+   "type": "read",
+   "sentence": "【祖母】は今年九十歳になります。",
+   "options": [
+    "そぼ",
+    "そふ",
+    "そば",
+    "すぼ"
+   ],
+   "zh": "祖母今年九十歲。",
+   "en": "My grandmother turns ninety this year.",
+   "word": {
+    "id": "n4_264",
+    "kanji": "祖母",
+    "kana": "そぼ",
+    "meaning_zh": "祖母、奶奶",
+    "meaning_en": "grandmother",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n4_022",
+   "type": "read",
+   "sentence": "先生が使い方を【説明】してくれました。",
+   "options": [
+    "せつめい",
+    "せいめい",
+    "せつめ",
+    "せつみょう"
+   ],
+   "zh": "老師為我說明了用法。",
+   "en": "The teacher explained how to use it.",
+   "word": {
+    "id": "n4_022",
+    "kanji": "説明",
+    "kana": "せつめい",
+    "meaning_zh": "說明、解釋",
+    "meaning_en": "explanation",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "read_n4_476",
+   "type": "read",
+   "sentence": "土曜日は【都合】が悪いです。",
+   "options": [
+    "つごう",
+    "とごう",
+    "つあい",
+    "とあい"
+   ],
+   "zh": "星期六不方便。",
+   "en": "Saturday isn't convenient for me.",
+   "word": {
+    "id": "n4_476",
+    "kanji": "都合",
+    "kana": "つごう",
+    "meaning_zh": "方便、情況",
+    "meaning_en": "convenience, circumstances",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "write_n4_044",
+   "type": "write",
+   "sentence": "レストランを【よやく】しました。",
+   "options": [
+    "予約",
+    "予薬",
+    "予役",
+    "矛約"
+   ],
+   "zh": "預約了餐廳。",
+   "en": "I made a reservation at a restaurant.",
+   "word": {
+    "id": "n4_044",
+    "kanji": "予約",
+    "kana": "よやく",
+    "meaning_zh": "預約",
+    "meaning_en": "reservation/booking",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "write_n4_285",
+   "type": "write",
+   "sentence": "いすを二階へ【はこびました】。",
+   "options": [
+    "運びました",
+    "送びました",
+    "連びました",
+    "通びました"
+   ],
+   "zh": "把椅子搬到二樓了。",
+   "en": "I carried the chair up to the second floor.",
+   "word": {
+    "id": "n4_285",
+    "kanji": "運ぶ",
+    "kana": "はこぶ",
+    "meaning_zh": "搬運",
+    "meaning_en": "to carry",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n4_136",
+   "type": "write",
+   "sentence": "言葉の意味を辞書で【しらべました】。",
+   "options": [
+    "調べました",
+    "訪べました",
+    "試べました",
+    "説べました"
+   ],
+   "zh": "用字典查了單字的意思。",
+   "en": "I looked up the meaning of the word in a dictionary.",
+   "word": {
+    "id": "n4_136",
+    "kanji": "調べる",
+    "kana": "しらべる",
+    "meaning_zh": "調查",
+    "meaning_en": "to investigate/look into",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n4_049",
+   "type": "write",
+   "sentence": "この町は【こうつう】が便利です。",
+   "options": [
+    "交通",
+    "交道",
+    "校通",
+    "公通"
+   ],
+   "zh": "這個城鎮交通很方便。",
+   "en": "Transportation in this town is convenient.",
+   "word": {
+    "id": "n4_049",
+    "kanji": "交通",
+    "kana": "こうつう",
+    "meaning_zh": "交通",
+    "meaning_en": "traffic/transportation",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   }
+  },
+  {
+   "id": "write_n4_107",
+   "type": "write",
+   "sentence": "ここは子どもが【あんぜん】に遊べる公園です。",
+   "options": [
+    "安全",
+    "案全",
+    "安金",
+    "安前"
+   ],
+   "zh": "這是小孩可以安全玩耍的公園。",
+   "en": "This is a park where children can play safely.",
+   "word": {
+    "id": "n4_107",
+    "kanji": "安全",
+    "kana": "あんぜん",
+    "meaning_zh": "安全",
+    "meaning_en": "safe/safety",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "write_n4x_018",
+   "type": "write",
+   "sentence": "時間がないので【いそいで】ください。",
+   "options": [
+    "急いで",
+    "忙いで",
+    "速いで",
+    "早いで"
+   ],
+   "zh": "沒有時間了，請快一點。",
+   "en": "There's no time, so please hurry.",
+   "word": {
+    "id": "n4x_018",
+    "kanji": "急ぐ",
+    "kana": "いそぐ",
+    "meaning_zh": "趕快、急忙",
+    "meaning_en": "to hurry",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n4_196",
+   "type": "write",
+   "sentence": "【せかい】のいろいろな国へ行ってみたいです。",
+   "options": [
+    "世界",
+    "世階",
+    "正界",
+    "世回"
+   ],
+   "zh": "想去世界上各種國家看看。",
+   "en": "I want to visit many countries around the world.",
+   "word": {
+    "id": "n4_196",
+    "kanji": "世界",
+    "kana": "せかい",
+    "meaning_zh": "世界",
+    "meaning_en": "world",
+    "category": "其他常用",
+    "category_en": "General"
+   }
+  },
+  {
+   "id": "write_n4_363",
+   "type": "write",
+   "sentence": "子どもの【きょういく】は大切です。",
+   "options": [
+    "教育",
+    "教有",
+    "強育",
+    "教青"
+   ],
+   "zh": "孩子的教育很重要。",
+   "en": "Children's education is important.",
+   "word": {
+    "id": "n4_363",
+    "kanji": "教育",
+    "kana": "きょういく",
+    "meaning_zh": "教育",
+    "meaning_en": "education",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "write_n4_512",
+   "type": "write",
+   "sentence": "では、会議を【はじめます】。",
+   "options": [
+    "始めます",
+    "姉めます",
+    "治めます",
+    "好めます"
+   ],
+   "zh": "那麼，會議開始。",
+   "en": "Well then, let's begin the meeting.",
+   "word": {
+    "id": "n4_512",
+    "kanji": "始める",
+    "kana": "はじめる",
+    "meaning_zh": "開始（做…）",
+    "meaning_en": "to begin (something)",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n4_191",
+   "type": "write",
+   "sentence": "昨日、この道で【じこ】がありました。",
+   "options": [
+    "事故",
+    "自故",
+    "事古",
+    "事庫"
+   ],
+   "zh": "昨天這條路上發生了事故。",
+   "en": "There was an accident on this road yesterday.",
+   "word": {
+    "id": "n4_191",
+    "kanji": "事故",
+    "kana": "じこ",
+    "meaning_zh": "事故",
+    "meaning_en": "accident",
+    "category": "其他常用",
+    "category_en": "General"
+   }
+  },
+  {
+   "id": "write_n4_163",
+   "type": "write",
+   "sentence": "みなさんの【いけん】を聞かせてください。",
+   "options": [
+    "意見",
+    "意験",
+    "位見",
+    "意現"
+   ],
+   "zh": "請讓我聽聽大家的意見。",
+   "en": "Please let me hear everyone's opinions.",
+   "word": {
+    "id": "n4_163",
+    "kanji": "意見",
+    "kana": "いけん",
+    "meaning_zh": "意見",
+    "meaning_en": "opinion/view",
+    "category": "抽象概念",
+    "category_en": "Abstract Concepts"
+   }
+  },
+  {
+   "id": "write_n4_202",
+   "type": "write",
+   "sentence": "兄は大学で【いがく】を勉強しています。",
+   "options": [
+    "医学",
+    "区学",
+    "医字",
+    "匹学"
+   ],
+   "zh": "哥哥在大學讀醫學。",
+   "en": "My older brother studies medicine at university.",
+   "word": {
+    "id": "n4_202",
+    "kanji": "医学",
+    "kana": "いがく",
+    "meaning_zh": "醫學",
+    "meaning_en": "medicine (field of study)",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "write_n4_186",
+   "type": "write",
+   "sentence": "【もり】の中で小さい鳥を見ました。",
+   "options": [
+    "森",
+    "林",
+    "村",
+    "枝"
+   ],
+   "zh": "在森林裡看到了小鳥。",
+   "en": "I saw a small bird in the forest.",
+   "word": {
+    "id": "n4_186",
+    "kanji": "森",
+    "kana": "もり",
+    "meaning_zh": "森林",
+    "meaning_en": "forest",
+    "category": "自然季節",
+    "category_en": "Nature & Seasons"
+   }
+  },
+  {
+   "id": "write_n4_151",
+   "type": "write",
+   "sentence": "早く起きる【しゅうかん】をつけたいです。",
+   "options": [
+    "習慣",
+    "習関",
+    "週慣",
+    "終慣"
+   ],
+   "zh": "想養成早起的習慣。",
+   "en": "I want to get into the habit of waking up early.",
+   "word": {
+    "id": "n4_151",
+    "kanji": "習慣",
+    "kana": "しゅうかん",
+    "meaning_zh": "習慣",
+    "meaning_en": "habit/custom",
+    "category": "抽象概念",
+    "category_en": "Abstract Concepts"
+   }
+  },
+  {
+   "id": "write_n4_245",
+   "type": "write",
+   "sentence": "来週、大事な【しあい】があります。",
+   "options": [
+    "試合",
+    "試会",
+    "始合",
+    "試相"
+   ],
+   "zh": "下週有重要的比賽。",
+   "en": "I have an important match next week.",
+   "word": {
+    "id": "n4_245",
+    "kanji": "試合",
+    "kana": "しあい",
+    "meaning_zh": "比賽",
+    "meaning_en": "match, game",
+    "category": "其他常用",
+    "category_en": "General"
+   }
+  },
+  {
+   "id": "context_n4_006",
+   "type": "context",
+   "sentence": "走ったので、電車に（　　）。",
+   "options": [
+    "間に合いました",
+    "届きました",
+    "見つかりました",
+    "続きました"
+   ],
+   "zh": "因為用跑的，趕上了電車。",
+   "en": "I ran, so I made it in time for the train.",
+   "word": {
+    "id": "n4_006",
+    "kanji": "間に合う",
+    "kana": "まにあう",
+    "meaning_zh": "來得及、趕上",
+    "meaning_en": "to be in time/make it",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "趕上了",
+    "送到了",
+    "找到了",
+    "持續了"
+   ],
+   "options_en": [
+    "made it in time",
+    "was delivered",
+    "was found",
+    "continued"
+   ]
+  },
+  {
+   "id": "context_n4_099",
+   "type": "context",
+   "sentence": "どうぞ（　　）しないで、たくさん食べてください。",
+   "options": [
+    "えんりょ",
+    "れんらく",
+    "よやく",
+    "しょうち"
+   ],
+   "zh": "請別客氣，多吃一點。",
+   "en": "Please don't hold back, eat as much as you like.",
+   "word": {
+    "id": "n4_099",
+    "kanji": "遠慮",
+    "kana": "えんりょ",
+    "meaning_zh": "客氣、避免",
+    "meaning_en": "restraint/holding back",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "客氣",
+    "聯絡",
+    "預約",
+    "答應"
+   ],
+   "options_en": [
+    "holding back",
+    "contact",
+    "reservation",
+    "consent"
+   ]
+  },
+  {
+   "id": "context_n4_005",
+   "type": "context",
+   "sentence": "机の上が汚いので、（　　）ください。",
+   "options": [
+    "かたづけて",
+    "くらべて",
+    "そだてて",
+    "つたえて"
+   ],
+   "zh": "桌上很亂，請整理一下。",
+   "en": "The desk is messy, so please tidy it up.",
+   "word": {
+    "id": "n4_005",
+    "kanji": "片付ける",
+    "kana": "かたづける",
+    "meaning_zh": "收拾、整理",
+    "meaning_en": "to tidy up/clean up",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "整理",
+    "比較",
+    "培育",
+    "傳達"
+   ],
+   "options_en": [
+    "tidy up",
+    "compare",
+    "raise (a child)",
+    "tell"
+   ]
+  },
+  {
+   "id": "context_n4_086",
+   "type": "context",
+   "sentence": "夜遅く電話をすると、（　　）になりますよ。",
+   "options": [
+    "めいわく",
+    "たいくつ",
+    "ざんねん",
+    "ふくざつ"
+   ],
+   "zh": "太晚打電話會造成別人困擾喔。",
+   "en": "If you call late at night, you'll be a bother.",
+   "word": {
+    "id": "n4_086",
+    "kanji": "迷惑",
+    "kana": "めいわく",
+    "meaning_zh": "麻煩、困擾",
+    "meaning_en": "trouble/nuisance",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "麻煩、困擾",
+    "無聊",
+    "遺憾",
+    "複雜"
+   ],
+   "options_en": [
+    "a bother",
+    "boredom",
+    "a pity",
+    "complicated"
+   ]
+  },
+  {
+   "id": "context_n4_009",
+   "type": "context",
+   "sentence": "日本の生活にはもう（　　）か。",
+   "options": [
+    "なれました",
+    "さわりました",
+    "たりました",
+    "とまりました"
+   ],
+   "zh": "已經習慣日本的生活了嗎？",
+   "en": "Have you got used to life in Japan?",
+   "word": {
+    "id": "n4_009",
+    "kanji": "慣れる",
+    "kana": "なれる",
+    "meaning_zh": "適應、習慣於",
+    "meaning_en": "to get used to/adapt",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "習慣了",
+    "碰觸了",
+    "足夠了",
+    "住宿了"
+   ],
+   "options_en": [
+    "got used to",
+    "touched",
+    "was enough",
+    "stayed overnight"
+   ]
+  },
+  {
+   "id": "context_n4_065",
+   "type": "context",
+   "sentence": "千円を出して、二百円の（　　）をもらいました。",
+   "options": [
+    "おつり",
+    "おれい",
+    "おみやげ",
+    "おいわい"
+   ],
+   "zh": "付了一千圓，找回兩百圓。",
+   "en": "I paid 1,000 yen and got 200 yen in change.",
+   "word": {
+    "id": "n4_065",
+    "kanji": "お釣り",
+    "kana": "おつり",
+    "meaning_zh": "找零",
+    "meaning_en": "change (money)",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   },
+   "options_zh": [
+    "找的零錢",
+    "謝禮",
+    "伴手禮",
+    "賀禮"
+   ],
+   "options_en": [
+    "change (money)",
+    "a thank-you gift",
+    "a souvenir",
+    "a congratulatory gift"
+   ]
+  },
+  {
+   "id": "context_n4_081",
+   "type": "context",
+   "sentence": "友だちと会う（　　）をしたのに、忘れてしまいました。",
+   "options": [
+    "やくそく",
+    "しょうかい",
+    "あいさつ",
+    "あんない"
+   ],
+   "zh": "跟朋友約好見面，卻忘記了。",
+   "en": "I had made plans to meet a friend, but I forgot.",
+   "word": {
+    "id": "n4_081",
+    "kanji": "約束",
+    "kana": "やくそく",
+    "meaning_zh": "約定",
+    "meaning_en": "promise/appointment",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "約定",
+    "介紹",
+    "打招呼",
+    "帶路"
+   ],
+   "options_en": [
+    "a promise, plans",
+    "an introduction",
+    "a greeting",
+    "showing around"
+   ]
+  },
+  {
+   "id": "context_n4_014",
+   "type": "context",
+   "sentence": "急に雨が降って、服が（　　）しまいました。",
+   "options": [
+    "ぬれて",
+    "われて",
+    "おれて",
+    "ゆれて"
+   ],
+   "zh": "突然下雨，衣服淋濕了。",
+   "en": "It suddenly rained and my clothes got wet.",
+   "word": {
+    "id": "n4_014",
+    "kanji": "濡れる",
+    "kana": "ぬれる",
+    "meaning_zh": "淋濕",
+    "meaning_en": "to get wet",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "淋濕",
+    "破裂",
+    "折斷",
+    "搖晃"
+   ],
+   "options_en": [
+    "got wet",
+    "broke (glass)",
+    "snapped",
+    "shook"
+   ]
+  },
+  {
+   "id": "context_n4_386",
+   "type": "context",
+   "sentence": "エレベーターが（　　）しているので、階段を使ってください。",
+   "options": [
+    "こしょう",
+    "しゅっぱつ",
+    "ちゅうい",
+    "けんか"
+   ],
+   "zh": "電梯故障了，請走樓梯。",
+   "en": "The elevator is out of order, so please use the stairs.",
+   "word": {
+    "id": "n4_386",
+    "kanji": "故障",
+    "kana": "こしょう",
+    "meaning_zh": "故障",
+    "meaning_en": "breakdown, malfunction",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "故障",
+    "出發",
+    "注意",
+    "吵架"
+   ],
+   "options_en": [
+    "breakdown",
+    "departure",
+    "caution",
+    "a quarrel"
+   ]
+  },
+  {
+   "id": "context_n4_012",
+   "type": "context",
+   "sentence": "お茶を飲みたいので、お湯を（　　）ください。",
+   "options": [
+    "わかして",
+    "やいて",
+    "かわかして",
+    "こわして"
+   ],
+   "zh": "我想喝茶，請燒開水。",
+   "en": "I'd like some tea, so please boil some water.",
+   "word": {
+    "id": "n4_012",
+    "kanji": "沸かす",
+    "kana": "わかす",
+    "meaning_zh": "燒開（水）",
+    "meaning_en": "to boil (water)",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "燒開",
+    "烤",
+    "弄乾",
+    "弄壞"
+   ],
+   "options_en": [
+    "boil",
+    "bake, grill",
+    "dry",
+    "break"
+   ]
+  },
+  {
+   "id": "context_n4_501",
+   "type": "context",
+   "sentence": "明日は大事な会議があるので、（　　）早く来てください。",
+   "options": [
+    "なるべく",
+    "ずいぶん",
+    "たいてい",
+    "なかなか"
+   ],
+   "zh": "明天有重要的會議，請盡量早點來。",
+   "en": "There's an important meeting tomorrow, so please come as early as possible.",
+   "word": {
+    "id": "n4_501",
+    "kanji": "なるべく",
+    "kana": "なるべく",
+    "meaning_zh": "盡量",
+    "meaning_en": "as much as possible",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "盡量",
+    "相當",
+    "通常",
+    "（不）容易"
+   ],
+   "options_en": [
+    "as much as possible",
+    "quite",
+    "usually",
+    "(not) easily"
+   ]
+  },
+  {
+   "id": "context_n4_439",
+   "type": "context",
+   "sentence": "この問題は難しくて、（　　）分かりません。",
+   "options": [
+    "ぜんぜん",
+    "ぜひ",
+    "さっき",
+    "やっと"
+   ],
+   "zh": "這題很難，完全不懂。",
+   "en": "This question is hard; I don't understand it at all.",
+   "word": {
+    "id": "n4_439",
+    "kanji": "全然",
+    "kana": "ぜんぜん",
+    "meaning_zh": "完全（不）",
+    "meaning_en": "(not) at all",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "完全（不）",
+    "務必",
+    "剛才",
+    "終於"
+   ],
+   "options_en": [
+    "(not) at all",
+    "by all means",
+    "a while ago",
+    "finally"
+   ]
+  },
+  {
+   "id": "context_n4_437",
+   "type": "context",
+   "sentence": "今度、（　　）うちに遊びに来てください。",
+   "options": [
+    "ぜひ",
+    "とうとう",
+    "ほとんど",
+    "すっかり"
+   ],
+   "zh": "下次請務必來我家玩。",
+   "en": "Please do come and visit us sometime.",
+   "word": {
+    "id": "n4_437",
+    "kanji": "ぜひ",
+    "kana": "ぜひ",
+    "meaning_zh": "務必、一定",
+    "meaning_en": "by all means",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "務必",
+    "終於",
+    "幾乎",
+    "完全"
+   ],
+   "options_en": [
+    "by all means",
+    "at last",
+    "almost",
+    "completely"
+   ]
+  },
+  {
+   "id": "context_n4_565",
+   "type": "context",
+   "sentence": "三時間待って、（　　）バスが来ました。",
+   "options": [
+    "やっと",
+    "もし",
+    "ちっとも",
+    "なるべく"
+   ],
+   "zh": "等了三個小時，公車終於來了。",
+   "en": "After I waited three hours, the bus finally came.",
+   "word": {
+    "id": "n4_565",
+    "kanji": "やっと",
+    "kana": "やっと",
+    "meaning_zh": "終於",
+    "meaning_en": "at last",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "終於",
+    "如果",
+    "一點也（不）",
+    "盡量"
+   ],
+   "options_en": [
+    "finally",
+    "if",
+    "(not) at all",
+    "as much as possible"
+   ]
+  },
+  {
+   "id": "context_n4_490",
+   "type": "context",
+   "sentence": "京都で三日間、古い旅館に（　　）。",
+   "options": [
+    "とまりました",
+    "のりかえました",
+    "ひっこしました",
+    "はこびました"
+   ],
+   "zh": "在京都的老旅館住了三天。",
+   "en": "I stayed at an old inn in Kyoto for three days.",
+   "word": {
+    "id": "n4_490",
+    "kanji": "泊まる",
+    "kana": "とまる",
+    "meaning_zh": "住宿、過夜",
+    "meaning_en": "to stay (overnight)",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "住宿了",
+    "轉車了",
+    "搬家了",
+    "搬運了"
+   ],
+   "options_en": [
+    "stayed overnight",
+    "changed trains",
+    "moved house",
+    "carried"
+   ]
+  },
+  {
+   "id": "context_n4_018",
+   "type": "context",
+   "sentence": "ここにごみを（　　）ください。ごみ箱はあちらです。",
+   "options": [
+    "すてないで",
+    "ひろわないで",
+    "つつまないで",
+    "かざらないで"
+   ],
+   "zh": "請不要在這裡丟垃圾。垃圾桶在那邊。",
+   "en": "Please don't throw trash away here. The trash can is over there.",
+   "word": {
+    "id": "n4_018",
+    "kanji": "捨てる",
+    "kana": "すてる",
+    "meaning_zh": "丟棄",
+    "meaning_en": "to throw away/discard",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "不要丟",
+    "不要撿",
+    "不要包",
+    "不要裝飾"
+   ],
+   "options_en": [
+    "don't throw away",
+    "don't pick up",
+    "don't wrap",
+    "don't decorate"
+   ]
+  },
+  {
+   "id": "context_n4_070",
+   "type": "context",
+   "sentence": "字が読めません。もっと（　　）に書いてください。",
+   "options": [
+    "ていねい",
+    "あんぜん",
+    "とくべつ",
+    "ふくざつ"
+   ],
+   "zh": "字看不懂。請寫得更工整一點。",
+   "en": "I can't read the writing. Please write more neatly.",
+   "word": {
+    "id": "n4_070",
+    "kanji": "丁寧",
+    "kana": "ていねい",
+    "meaning_zh": "客氣、仔細",
+    "meaning_en": "polite/careful",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   },
+   "options_zh": [
+    "仔細、工整",
+    "安全",
+    "特別",
+    "複雜"
+   ],
+   "options_en": [
+    "neatly, carefully",
+    "safely",
+    "specially",
+    "in a complicated way"
+   ]
+  },
+  {
+   "id": "context_n4_082",
+   "type": "context",
+   "sentence": "病院にいる友だちの（　　）に行きました。",
+   "options": [
+    "おみまい",
+    "おまつり",
+    "はなみ",
+    "あいさつ"
+   ],
+   "zh": "去探望住院的朋友。",
+   "en": "I went to visit a friend who is in the hospital.",
+   "word": {
+    "id": "n4_082",
+    "kanji": "お見舞い",
+    "kana": "おみまい",
+    "meaning_zh": "探病",
+    "meaning_en": "visiting the sick",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "探病",
+    "祭典",
+    "賞花",
+    "打招呼"
+   ],
+   "options_en": [
+    "visiting a sick person",
+    "a festival",
+    "cherry-blossom viewing",
+    "a greeting"
+   ]
+  },
+  {
+   "id": "context_n4_019",
+   "type": "context",
+   "sentence": "道で財布を（　　）ので、交番に届けました。",
+   "options": [
+    "ひろった",
+    "すてた",
+    "うった",
+    "かざった"
+   ],
+   "zh": "在路上撿到錢包，所以送到了派出所。",
+   "en": "I found a wallet on the street, so I took it to a police box.",
+   "word": {
+    "id": "n4_019",
+    "kanji": "拾う",
+    "kana": "ひろう",
+    "meaning_zh": "撿起",
+    "meaning_en": "to pick up",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "撿到",
+    "丟掉",
+    "賣掉",
+    "裝飾"
+   ],
+   "options_en": [
+    "picked up",
+    "threw away",
+    "sold",
+    "decorated"
+   ]
+  },
+  {
+   "id": "context_n4_564",
+   "type": "context",
+   "sentence": "毎日運動をしたので、三キロ（　　）。",
+   "options": [
+    "やせました",
+    "やけました",
+    "こわれました",
+    "ゆれました"
+   ],
+   "zh": "因為每天運動，瘦了三公斤。",
+   "en": "I exercised every day, so I lost three kilos.",
+   "word": {
+    "id": "n4_564",
+    "kanji": "痩せる",
+    "kana": "やせる",
+    "meaning_zh": "變瘦",
+    "meaning_en": "to lose weight",
+    "category": "健康",
+    "category_en": "Health"
+   },
+   "options_zh": [
+    "變瘦了",
+    "燒了",
+    "壞了",
+    "搖晃了"
+   ],
+   "options_en": [
+    "lost weight",
+    "burned",
+    "broke",
+    "shook"
+   ]
+  },
+  {
+   "id": "context_n4_130",
+   "type": "context",
+   "sentence": "仕事が忙しくても、日本語の勉強を（　　）つもりです。",
+   "options": [
+    "つづける",
+    "とどける",
+    "まちがえる",
+    "みつける"
+   ],
+   "zh": "就算工作忙，也打算繼續學日文。",
+   "en": "Even if work is busy, I plan to keep studying Japanese.",
+   "word": {
+    "id": "n4_130",
+    "kanji": "続ける",
+    "kana": "つづける",
+    "meaning_zh": "繼續",
+    "meaning_en": "to continue",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "持續",
+    "送達",
+    "弄錯",
+    "找到"
+   ],
+   "options_en": [
+    "continue",
+    "deliver",
+    "make a mistake",
+    "find"
+   ]
+  },
+  {
+   "id": "context_n4_035",
+   "type": "context",
+   "sentence": "留学のことを両親に（　　）しました。",
+   "options": [
+    "そうだん",
+    "けんぶつ",
+    "しょうたい",
+    "ちゅうもん"
+   ],
+   "zh": "和父母商量了留學的事。",
+   "en": "I talked with my parents about studying abroad.",
+   "word": {
+    "id": "n4_035",
+    "kanji": "相談",
+    "kana": "そうだん",
+    "meaning_zh": "商量、諮詢",
+    "meaning_en": "consultation/discussion",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   },
+   "options_zh": [
+    "商量",
+    "參觀",
+    "邀請",
+    "點餐、訂購"
+   ],
+   "options_en": [
+    "discussion, asking advice",
+    "sightseeing",
+    "invitation",
+    "an order"
+   ]
+  },
+  {
+   "id": "context_n4_227",
+   "type": "context",
+   "sentence": "会社では、日本人と話す（　　）があまりありません。",
+   "options": [
+    "きかい",
+    "つごう",
+    "しゅみ",
+    "せいかつ"
+   ],
+   "zh": "在公司沒什麼機會和日本人說話。",
+   "en": "At work I don't have many chances to talk with Japanese people.",
+   "word": {
+    "id": "n4_227",
+    "kanji": "機会",
+    "kana": "きかい",
+    "meaning_zh": "機會",
+    "meaning_en": "opportunity",
+    "category": "抽象概念",
+    "category_en": "Abstract Concepts"
+   },
+   "options_zh": [
+    "機會",
+    "方便與否",
+    "興趣",
+    "生活"
+   ],
+   "options_en": [
+    "a chance",
+    "convenience",
+    "a hobby",
+    "daily life"
+   ]
+  },
+  {
+   "id": "context_n4_096",
+   "type": "context",
+   "sentence": "授業中に友だちと話していて、先生に（　　）。",
+   "options": [
+    "しかられました",
+    "ほめられました",
+    "ふまれました",
+    "ぬすまれました"
+   ],
+   "zh": "上課時跟朋友聊天，被老師罵了。",
+   "en": "I was talking with a friend in class and got scolded by the teacher.",
+   "word": {
+    "id": "n4_096",
+    "kanji": "叱る",
+    "kana": "しかる",
+    "meaning_zh": "責罵",
+    "meaning_en": "to scold",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "被罵了",
+    "被稱讚了",
+    "被踩了",
+    "被偷了"
+   ],
+   "options_en": [
+    "was scolded",
+    "was praised",
+    "was stepped on",
+    "was robbed"
+   ]
+  },
+  {
+   "id": "para_n4_585",
+   "type": "para",
+   "sentence": "【父は今、留守です。】",
+   "options": [
+    "父は今、家にいません。",
+    "父は今、いそがしいです。",
+    "父は今、寝ています。",
+    "父は今、仕事を休んでいます。"
+   ],
+   "zh": "父親現在不在家。",
+   "en": "My father is out now.",
+   "word": {
+    "id": "n4_585",
+    "kanji": "留守",
+    "kana": "るす",
+    "meaning_zh": "不在家",
+    "meaning_en": "being away from home",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "父親現在不在家。",
+    "父親現在很忙。",
+    "父親現在在睡覺。",
+    "父親現在請假沒上班。"
+   ],
+   "options_en": [
+    "My father is not at home now.",
+    "My father is busy now.",
+    "My father is sleeping now.",
+    "My father is taking time off work now."
+   ]
+  },
+  {
+   "id": "para_n4_097",
+   "type": "para",
+   "sentence": "【田中さんは先生にあやまりました。】",
+   "options": [
+    "田中さんは先生に「すみません」と言いました。",
+    "田中さんは先生に「ありがとうございます」と言いました。",
+    "田中さんは先生に「おめでとうございます」と言いました。",
+    "田中さんは先生に「さようなら」と言いました。"
+   ],
+   "zh": "田中向老師道歉了。",
+   "en": "Tanaka apologized to the teacher.",
+   "word": {
+    "id": "n4_097",
+    "kanji": "謝る",
+    "kana": "あやまる",
+    "meaning_zh": "道歉",
+    "meaning_en": "to apologize",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "田中對老師說「對不起」。",
+    "田中對老師說「謝謝」。",
+    "田中對老師說「恭喜」。",
+    "田中對老師說「再見」。"
+   ],
+   "options_en": [
+    "Tanaka said \"I'm sorry\" to the teacher.",
+    "Tanaka said \"Thank you\" to the teacher.",
+    "Tanaka said \"Congratulations\" to the teacher.",
+    "Tanaka said \"Goodbye\" to the teacher."
+   ]
+  },
+  {
+   "id": "para_n4_394",
+   "type": "para",
+   "sentence": "【このバスはこんでいます。】",
+   "options": [
+    "このバスは人が多いです。",
+    "このバスは人が少ないです。",
+    "このバスは遅れています。",
+    "このバスは速いです。"
+   ],
+   "zh": "這班公車很擠。",
+   "en": "This bus is crowded.",
+   "word": {
+    "id": "n4_394",
+    "kanji": "込む",
+    "kana": "こむ",
+    "meaning_zh": "擁擠",
+    "meaning_en": "to be crowded",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "這班公車人很多。",
+    "這班公車人很少。",
+    "這班公車誤點了。",
+    "這班公車很快。"
+   ],
+   "options_en": [
+    "There are many people on this bus.",
+    "There are few people on this bus.",
+    "This bus is running late.",
+    "This bus is fast."
+   ]
+  },
+  {
+   "id": "para_n4_095",
+   "type": "para",
+   "sentence": "【先生は山田さんをほめました。】",
+   "options": [
+    "先生は山田さんに「よくできましたね」と言いました。",
+    "先生は山田さんに「もっと勉強しなさい」と言いました。",
+    "先生は山田さんに「早く帰りなさい」と言いました。",
+    "先生は山田さんに「気をつけてください」と言いました。"
+   ],
+   "zh": "老師稱讚了山田。",
+   "en": "The teacher praised Yamada.",
+   "word": {
+    "id": "n4_095",
+    "kanji": "褒める",
+    "kana": "ほめる",
+    "meaning_zh": "稱讚",
+    "meaning_en": "to praise/compliment",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "老師對山田說「做得很好」。",
+    "老師對山田說「再多讀點書」。",
+    "老師對山田說「快點回家」。",
+    "老師對山田說「請小心」。"
+   ],
+   "options_en": [
+    "The teacher said \"Well done\" to Yamada.",
+    "The teacher said \"Study more\" to Yamada.",
+    "The teacher said \"Go home soon\" to Yamada.",
+    "The teacher said \"Please be careful\" to Yamada."
+   ]
+  },
+  {
+   "id": "para_n4_281",
+   "type": "para",
+   "sentence": "【けさ、寝坊しました。】",
+   "options": [
+    "けさ、起きるのが遅かったです。",
+    "けさ、起きるのが早かったです。",
+    "けさ、とても眠かったです。",
+    "けさ、部屋で休みました。"
+   ],
+   "zh": "今天早上睡過頭了。",
+   "en": "I overslept this morning.",
+   "word": {
+    "id": "n4_281",
+    "kanji": "寝坊",
+    "kana": "ねぼう",
+    "meaning_zh": "睡過頭",
+    "meaning_en": "oversleeping",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "今天早上起得很晚。",
+    "今天早上起得很早。",
+    "今天早上很睏。",
+    "今天早上在房間休息。"
+   ],
+   "options_en": [
+    "I got up late this morning.",
+    "I got up early this morning.",
+    "I was very sleepy this morning.",
+    "I rested in my room this morning."
+   ]
+  },
+  {
+   "id": "para_n4_317",
+   "type": "para",
+   "sentence": "【一時間以内に帰ります。】",
+   "options": [
+    "一時間たつ前に帰ります。",
+    "一時間たってから帰ります。",
+    "一時間前に帰りました。",
+    "一時間だけ帰ります。"
+   ],
+   "zh": "一小時以內會回來。",
+   "en": "I'll be back within an hour.",
+   "word": {
+    "id": "n4_317",
+    "kanji": "以内",
+    "kana": "いない",
+    "meaning_zh": "以內",
+    "meaning_en": "within",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "在一小時過去之前回來。",
+    "過了一小時之後才回來。",
+    "一小時前回來了。",
+    "只回來一小時。"
+   ],
+   "options_en": [
+    "I'll be back before an hour has passed.",
+    "I'll be back after an hour has passed.",
+    "I came back an hour ago.",
+    "I'll come back for just an hour."
+   ]
+  },
+  {
+   "id": "para_n4_332",
+   "type": "para",
+   "sentence": "【会議に遅れました。】",
+   "options": [
+    "会議が始まったあとで着きました。",
+    "会議が始まる前に着きました。",
+    "会議があることを忘れました。",
+    "会議の日をまちがえました。"
+   ],
+   "zh": "開會遲到了。",
+   "en": "I was late for the meeting.",
+   "word": {
+    "id": "n4_332",
+    "kanji": "遅れる",
+    "kana": "おくれる",
+    "meaning_zh": "遲到、晚了",
+    "meaning_en": "to be late",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "會議開始之後才到。",
+    "會議開始之前就到了。",
+    "忘了有會議。",
+    "搞錯會議的日期。"
+   ],
+   "options_en": [
+    "I arrived after the meeting had started.",
+    "I arrived before the meeting started.",
+    "I forgot there was a meeting.",
+    "I got the day of the meeting wrong."
+   ]
+  },
+  {
+   "id": "para_n4_108",
+   "type": "para",
+   "sentence": "【この川で泳ぐのは危険です。】",
+   "options": [
+    "この川で泳ぐのはあぶないです。",
+    "この川で泳ぐのはむずかしいです。",
+    "この川で泳ぐのはおもしろいです。",
+    "この川で泳ぐのははずかしいです。"
+   ],
+   "zh": "在這條河游泳很危險。",
+   "en": "It's dangerous to swim in this river.",
+   "word": {
+    "id": "n4_108",
+    "kanji": "危険",
+    "kana": "きけん",
+    "meaning_zh": "危險",
+    "meaning_en": "dangerous/hazardous",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "在這條河游泳很危險。",
+    "在這條河游泳很難。",
+    "在這條河游泳很有趣。",
+    "在這條河游泳很丟臉。"
+   ],
+   "options_en": [
+    "Swimming in this river is not safe.",
+    "Swimming in this river is difficult.",
+    "Swimming in this river is fun.",
+    "Swimming in this river is embarrassing."
+   ]
+  },
+  {
+   "id": "para_n4_091",
+   "type": "para",
+   "sentence": "【友だちを食事にさそいました。】",
+   "options": [
+    "友だちに「いっしょに食べませんか」と言いました。",
+    "友だちに「何を食べましたか」と言いました。",
+    "友だちに「たくさん食べてください」と言いました。",
+    "友だちに「もう食べましたか」と言いました。"
+   ],
+   "zh": "邀朋友一起吃飯。",
+   "en": "I invited a friend to a meal.",
+   "word": {
+    "id": "n4_091",
+    "kanji": "誘う",
+    "kana": "さそう",
+    "meaning_zh": "邀請",
+    "meaning_en": "to invite",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "對朋友說「要不要一起吃飯？」",
+    "對朋友說「你吃了什麼？」",
+    "對朋友說「請多吃一點」。",
+    "對朋友說「已經吃過了嗎？」"
+   ],
+   "options_en": [
+    "I said to my friend, \"Would you like to eat together?\"",
+    "I said to my friend, \"What did you eat?\"",
+    "I said to my friend, \"Please eat a lot.\"",
+    "I said to my friend, \"Have you eaten already?\""
+   ]
+  },
+  {
+   "id": "para_n4_132",
+   "type": "para",
+   "sentence": "【この町の人口は増えています。】",
+   "options": [
+    "この町に住む人が多くなっています。",
+    "この町に住む人が少なくなっています。",
+    "この町に来る人が少なくなっています。",
+    "この町で働く人が若くなっています。"
+   ],
+   "zh": "這個城鎮的人口正在增加。",
+   "en": "The population of this town is growing.",
+   "word": {
+    "id": "n4_132",
+    "kanji": "増える",
+    "kana": "ふえる",
+    "meaning_zh": "增加",
+    "meaning_en": "to increase",
+    "category": "動詞進階",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "住在這個城鎮的人變多。",
+    "住在這個城鎮的人變少。",
+    "來這個城鎮的人變少。",
+    "在這個城鎮工作的人變年輕。"
+   ],
+   "options_en": [
+    "More people are living in this town.",
+    "Fewer people are living in this town.",
+    "Fewer people are coming to this town.",
+    "The people working in this town are getting younger."
+   ]
+  },
+  {
+   "id": "para_n4_045",
+   "type": "para",
+   "sentence": "【新宿で乗り換えました。】",
+   "options": [
+    "新宿で電車を降りて、別の電車に乗りました。",
+    "新宿で電車を降りて、家まで歩きました。",
+    "新宿で電車に乗って、東京で降りました。",
+    "新宿で電車を待って、友だちに会いました。"
+   ],
+   "zh": "在新宿轉車了。",
+   "en": "I changed trains at Shinjuku.",
+   "word": {
+    "id": "n4_045",
+    "kanji": "乗り換える",
+    "kana": "のりかえる",
+    "meaning_zh": "轉乘",
+    "meaning_en": "to transfer/change trains",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "在新宿下車，搭上另一班電車。",
+    "在新宿下車，走路回家。",
+    "在新宿上車，在東京下車。",
+    "在新宿等電車，和朋友見面。"
+   ],
+   "options_en": [
+    "I got off the train at Shinjuku and got on another one.",
+    "I got off the train at Shinjuku and walked home.",
+    "I got on the train at Shinjuku and got off at Tokyo.",
+    "I waited for the train at Shinjuku and met a friend."
+   ]
+  },
+  {
+   "id": "para_n4_085",
+   "type": "para",
+   "sentence": "【母は毎日、犬の世話をしています。】",
+   "options": [
+    "母は毎日、犬に食べ物をやったり散歩をさせたりしています。",
+    "母は毎日、犬の写真をとったり絵をかいたりしています。",
+    "母は毎日、犬の本を読んだりテレビを見たりしています。",
+    "母は毎日、犬の話をしたり歌を歌ったりしています。"
+   ],
+   "zh": "媽媽每天照顧狗。",
+   "en": "My mother takes care of the dog every day.",
+   "word": {
+    "id": "n4_085",
+    "kanji": "世話",
+    "kana": "せわ",
+    "meaning_zh": "照顧",
+    "meaning_en": "care/looking after",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "媽媽每天餵狗、帶狗散步。",
+    "媽媽每天拍狗的照片、畫狗。",
+    "媽媽每天看關於狗的書、看電視。",
+    "媽媽每天聊狗的事、唱歌。"
+   ],
+   "options_en": [
+    "My mother feeds and walks the dog every day.",
+    "My mother takes photos and draws pictures of the dog every day.",
+    "My mother reads books about dogs and watches TV every day.",
+    "My mother talks about dogs and sings songs every day."
+   ]
+  }
+ ],
+ "N3": [
+  {
+   "id": "read_n3_536",
+   "type": "read",
+   "sentence": "彼は【感情】をあまり顔に出さない人だ。",
+   "options": [
+    "かんじょう",
+    "かんじょ",
+    "がんじょう",
+    "かんしょう"
+   ],
+   "zh": "他是不太把情緒表現在臉上的人。",
+   "en": "He is a person who rarely shows his emotions on his face.",
+   "word": {
+    "id": "n3_536",
+    "kanji": "感情",
+    "kana": "かんじょう",
+    "meaning_zh": "情感、感情",
+    "meaning_en": "emotion, feelings",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n3_955",
+   "type": "read",
+   "sentence": "ここは道が【平ら】なので、自転車で走りやすい。",
+   "options": [
+    "たいら",
+    "だいら",
+    "ひらら",
+    "たらい"
+   ],
+   "zh": "這裡路很平坦，騎腳踏車很好騎。",
+   "en": "The road here is flat, so it's easy to ride a bicycle.",
+   "word": {
+    "id": "n3_955",
+    "kanji": "平ら",
+    "kana": "たいら",
+    "meaning_zh": "平坦",
+    "meaning_en": "flat, level",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n3_271",
+   "type": "read",
+   "sentence": "彼女は子どものころからの【親友】です。",
+   "options": [
+    "しんゆう",
+    "しんゆ",
+    "じんゆう",
+    "しんよう"
+   ],
+   "zh": "她是我從小到大的摯友。",
+   "en": "She has been my best friend since childhood.",
+   "word": {
+    "id": "n3_271",
+    "kanji": "親友",
+    "kana": "しんゆう",
+    "meaning_zh": "好朋友、摯友",
+    "meaning_en": "close friend",
+    "category": "人間関係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n3_641",
+   "type": "read",
+   "sentence": "この病院には【現在】、50人の医者がいる。",
+   "options": [
+    "げんざい",
+    "げんさい",
+    "けんざい",
+    "げんじつ"
+   ],
+   "zh": "這家醫院現在有五十位醫生。",
+   "en": "This hospital currently has fifty doctors.",
+   "word": {
+    "id": "n3_641",
+    "kanji": "現在",
+    "kana": "げんざい",
+    "meaning_zh": "現在",
+    "meaning_en": "the present",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n3_130",
+   "type": "read",
+   "sentence": "駅で電車の【時刻表】を見た。",
+   "options": [
+    "じこくひょう",
+    "じこくびょう",
+    "じごくひょう",
+    "じっこくひょう"
+   ],
+   "zh": "在車站看了電車時刻表。",
+   "en": "I looked at the train timetable at the station.",
+   "word": {
+    "id": "n3_130",
+    "kanji": "時刻表",
+    "kana": "じこくひょう",
+    "meaning_zh": "時刻表",
+    "meaning_en": "timetable/schedule",
+    "category": "交通",
+    "category_en": "Transportation"
+   }
+  },
+  {
+   "id": "read_n3_433",
+   "type": "read",
+   "sentence": "母の誕生日に花を【贈った】。",
+   "options": [
+    "おくった",
+    "くばった",
+    "ゆずった",
+    "いのった"
+   ],
+   "zh": "母親生日時送了花。",
+   "en": "I gave my mother flowers for her birthday.",
+   "word": {
+    "id": "n3_433",
+    "kanji": "贈る",
+    "kana": "おくる",
+    "meaning_zh": "贈送",
+    "meaning_en": "to give (as a gift)",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n3_1259",
+   "type": "read",
+   "sentence": "事故を【防ぐ】ために、信号を増やした。",
+   "options": [
+    "ふせぐ",
+    "さわぐ",
+    "いそぐ",
+    "かせぐ"
+   ],
+   "zh": "為了防止事故，增設了紅綠燈。",
+   "en": "More traffic lights were installed to prevent accidents.",
+   "word": {
+    "id": "n3_1259",
+    "kanji": "防ぐ",
+    "kana": "ふせぐ",
+    "meaning_zh": "防止、防禦",
+    "meaning_en": "to prevent, to defend",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "read_n3_186",
+   "type": "read",
+   "sentence": "先生の【許可】をもらって、早く帰った。",
+   "options": [
+    "きょか",
+    "きょうか",
+    "ぎょか",
+    "きょが"
+   ],
+   "zh": "得到老師的許可，提早回家了。",
+   "en": "I got the teacher's permission and went home early.",
+   "word": {
+    "id": "n3_186",
+    "kanji": "許可",
+    "kana": "きょか",
+    "meaning_zh": "許可",
+    "meaning_en": "permission",
+    "category": "その他",
+    "category_en": "General"
+   }
+  },
+  {
+   "id": "read_n3_151",
+   "type": "read",
+   "sentence": "兄と弟は【性格】が全然違う。",
+   "options": [
+    "せいかく",
+    "せかく",
+    "しょうかく",
+    "せいがく"
+   ],
+   "zh": "哥哥和弟弟的個性完全不同。",
+   "en": "The two brothers have completely different personalities.",
+   "word": {
+    "id": "n3_151",
+    "kanji": "性格",
+    "kana": "せいかく",
+    "meaning_zh": "性格",
+    "meaning_en": "personality",
+    "category": "人間関係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "read_n3_884",
+   "type": "read",
+   "sentence": "台所はいつも【清潔】にしておきましょう。",
+   "options": [
+    "せいけつ",
+    "せけつ",
+    "せいげつ",
+    "しょうけつ"
+   ],
+   "zh": "廚房要隨時保持乾淨。",
+   "en": "Let's always keep the kitchen clean.",
+   "word": {
+    "id": "n3_884",
+    "kanji": "清潔",
+    "kana": "せいけつ",
+    "meaning_zh": "清潔、乾淨",
+    "meaning_en": "clean",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   }
+  },
+  {
+   "id": "read_n3_267",
+   "type": "read",
+   "sentence": "みんなが彼の話を【疑って】いる。",
+   "options": [
+    "うたがって",
+    "あらそって",
+    "したがって",
+    "きらって"
+   ],
+   "zh": "大家都懷疑他說的話。",
+   "en": "Everyone doubts his story.",
+   "word": {
+    "id": "n3_267",
+    "kanji": "疑う",
+    "kana": "うたがう",
+    "meaning_zh": "懷疑",
+    "meaning_en": "to doubt",
+    "category": "感情",
+    "category_en": "Emotions"
+   }
+  },
+  {
+   "id": "read_n3_248",
+   "type": "read",
+   "sentence": "太陽が海に【沈んで】いく。",
+   "options": [
+    "しずんで",
+    "すすんで",
+    "なやんで",
+    "ちぢんで"
+   ],
+   "zh": "太陽漸漸沉入海中。",
+   "en": "The sun is sinking into the sea.",
+   "word": {
+    "id": "n3_248",
+    "kanji": "沈む",
+    "kana": "しずむ",
+    "meaning_zh": "沉沒、下沉",
+    "meaning_en": "to sink",
+    "category": "自然",
+    "category_en": "Nature"
+   }
+  },
+  {
+   "id": "read_n3_065",
+   "type": "read",
+   "sentence": "助けてくれた人に【感謝】している。",
+   "options": [
+    "かんしゃ",
+    "かんじゃ",
+    "がんしゃ",
+    "かんさ"
+   ],
+   "zh": "我很感謝幫助我的人。",
+   "en": "I'm grateful to the people who helped me.",
+   "word": {
+    "id": "n3_065",
+    "kanji": "感謝",
+    "kana": "かんしゃ",
+    "meaning_zh": "感謝",
+    "meaning_en": "gratitude/appreciation",
+    "category": "感情",
+    "category_en": "Emotions"
+   }
+  },
+  {
+   "id": "read_n3_044",
+   "type": "read",
+   "sentence": "来週の大会に【参加】するつもりだ。",
+   "options": [
+    "さんか",
+    "さんが",
+    "ざんか",
+    "さか"
+   ],
+   "zh": "我打算參加下週的大賽。",
+   "en": "I plan to take part in next week's tournament.",
+   "word": {
+    "id": "n3_044",
+    "kanji": "参加",
+    "kana": "さんか",
+    "meaning_zh": "參加",
+    "meaning_en": "participation",
+    "category": "仕事",
+    "category_en": "Work"
+   }
+  },
+  {
+   "id": "read_n3_491",
+   "type": "read",
+   "sentence": "【過去】のことはもう忘れたほうがいい。",
+   "options": [
+    "かこ",
+    "かこう",
+    "がこ",
+    "かきょ"
+   ],
+   "zh": "過去的事還是忘了比較好。",
+   "en": "It's better to forget the past now.",
+   "word": {
+    "id": "n3_491",
+    "kanji": "過去",
+    "kana": "かこ",
+    "meaning_zh": "過去",
+    "meaning_en": "the past",
+    "category": "時間",
+    "category_en": "Time"
+   }
+  },
+  {
+   "id": "read_n3_966",
+   "type": "read",
+   "sentence": "チームは最後まであきらめずに【戦った】。",
+   "options": [
+    "たたかった",
+    "あらそった",
+    "うしなった",
+    "したがった"
+   ],
+   "zh": "隊伍到最後都沒有放棄，奮戰到底。",
+   "en": "The team fought to the very end without giving up.",
+   "word": {
+    "id": "n3_966",
+    "kanji": "戦う",
+    "kana": "たたかう",
+    "meaning_zh": "戰鬥",
+    "meaning_en": "to fight",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   }
+  },
+  {
+   "id": "write_n3_222",
+   "type": "write",
+   "sentence": "ホームに【れっしゃ】が入ってきた。",
+   "options": [
+    "列車",
+    "例車",
+    "烈車",
+    "列社"
+   ],
+   "zh": "列車駛進了月台。",
+   "en": "A train came in to the platform.",
+   "word": {
+    "id": "n3_222",
+    "kanji": "列車",
+    "kana": "れっしゃ",
+    "meaning_zh": "列車、火車",
+    "meaning_en": "train",
+    "category": "交通",
+    "category_en": "Transportation"
+   }
+  },
+  {
+   "id": "write_n3_1378",
+   "type": "write",
+   "sentence": "今度の劇で、王様の【やく】をすることになった。",
+   "options": [
+    "役",
+    "訳",
+    "約",
+    "薬"
+   ],
+   "zh": "這次的戲，我要演國王的角色。",
+   "en": "I'm going to play the role of the king in the next play.",
+   "word": {
+    "id": "n3_1378",
+    "kanji": "役",
+    "kana": "やく",
+    "meaning_zh": "角色、職務；用處",
+    "meaning_en": "role, position; use",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "write_n3_1019",
+   "type": "write",
+   "sentence": "町の【ちゅうしん】に大きな公園がある。",
+   "options": [
+    "中心",
+    "仲心",
+    "中真",
+    "仲真"
+   ],
+   "zh": "城鎮的中心有一座大公園。",
+   "en": "There is a big park in the center of town.",
+   "word": {
+    "id": "n3_1019",
+    "kanji": "中心",
+    "kana": "ちゅうしん",
+    "meaning_zh": "中心",
+    "meaning_en": "center, core",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "write_n3_891",
+   "type": "write",
+   "sentence": "子どもの【せいちょう】を写真に残している。",
+   "options": [
+    "成長",
+    "成張",
+    "正長",
+    "正張"
+   ],
+   "zh": "用照片記錄孩子的成長。",
+   "en": "I keep a record of my child's growth in photos.",
+   "word": {
+    "id": "n3_891",
+    "kanji": "成長",
+    "kana": "せいちょう",
+    "meaning_zh": "成長",
+    "meaning_en": "growth",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "write_n3_640",
+   "type": "write",
+   "sentence": "父は【けんこう】のために毎朝走っている。",
+   "options": [
+    "健康",
+    "建康",
+    "健庫",
+    "建庫"
+   ],
+   "zh": "父親為了健康每天早上跑步。",
+   "en": "My father runs every morning for his health.",
+   "word": {
+    "id": "n3_640",
+    "kanji": "健康",
+    "kana": "けんこう",
+    "meaning_zh": "健康",
+    "meaning_en": "health",
+    "category": "健康",
+    "category_en": "Health"
+   }
+  },
+  {
+   "id": "write_n3_1025",
+   "type": "write",
+   "sentence": "旅行のために、毎月少しずつ【ちょきん】している。",
+   "options": [
+    "貯金",
+    "預金",
+    "貯銀",
+    "預銀"
+   ],
+   "zh": "為了旅行，每個月都存一點錢。",
+   "en": "I'm saving a little money every month for a trip.",
+   "word": {
+    "id": "n3_1025",
+    "kanji": "貯金",
+    "kana": "ちょきん",
+    "meaning_zh": "存款",
+    "meaning_en": "savings",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   }
+  },
+  {
+   "id": "write_n3_184",
+   "type": "write",
+   "sentence": "彼は100メートル走で新しい【きろく】を出した。",
+   "options": [
+    "記録",
+    "記緑",
+    "起録",
+    "起緑"
+   ],
+   "zh": "他在一百公尺賽跑創下新紀錄。",
+   "en": "He set a new record in the 100-meter dash.",
+   "word": {
+    "id": "n3_184",
+    "kanji": "記録",
+    "kana": "きろく",
+    "meaning_zh": "記錄",
+    "meaning_en": "record",
+    "category": "その他",
+    "category_en": "General"
+   }
+  },
+  {
+   "id": "write_n3_1008",
+   "type": "write",
+   "sentence": "電車が止まって、授業に【ちこく】した。",
+   "options": [
+    "遅刻",
+    "遅告",
+    "違刻",
+    "違告"
+   ],
+   "zh": "電車停駛，上課遲到了。",
+   "en": "The train stopped and I was late for class.",
+   "word": {
+    "id": "n3_1008",
+    "kanji": "遅刻",
+    "kana": "ちこく",
+    "meaning_zh": "遲到",
+    "meaning_en": "being late",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "write_n3_163",
+   "type": "write",
+   "sentence": "彼は先生に対する【たいど】が悪い。",
+   "options": [
+    "態度",
+    "能度",
+    "態席",
+    "能席"
+   ],
+   "zh": "他對老師的態度很差。",
+   "en": "He has a bad attitude toward the teacher.",
+   "word": {
+    "id": "n3_163",
+    "kanji": "態度",
+    "kana": "たいど",
+    "meaning_zh": "態度",
+    "meaning_en": "attitude/manner",
+    "category": "人間関係",
+    "category_en": "Relationships"
+   }
+  },
+  {
+   "id": "write_n3_916",
+   "type": "write",
+   "sentence": "10年後の自分を【そうぞう】してみた。",
+   "options": [
+    "想像",
+    "相像",
+    "想象",
+    "相象"
+   ],
+   "zh": "試著想像了十年後的自己。",
+   "en": "I tried to imagine myself ten years from now.",
+   "word": {
+    "id": "n3_916",
+    "kanji": "想像",
+    "kana": "そうぞう",
+    "meaning_zh": "想像",
+    "meaning_en": "imagination",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   }
+  },
+  {
+   "id": "write_n3_1354",
+   "type": "write",
+   "sentence": "社長の【めいれい】で、海外へ行くことになった。",
+   "options": [
+    "命令",
+    "命礼",
+    "命冷",
+    "命例"
+   ],
+   "zh": "因為社長的命令，要去國外。",
+   "en": "On the president's orders, I'm going to be sent overseas.",
+   "word": {
+    "id": "n3_1354",
+    "kanji": "命令",
+    "kana": "めいれい",
+    "meaning_zh": "命令",
+    "meaning_en": "order, command",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   }
+  },
+  {
+   "id": "write_n3_173",
+   "type": "write",
+   "sentence": "旅行の前に、その国の【じょうほう】を集めた。",
+   "options": [
+    "情報",
+    "情法",
+    "状報",
+    "情訪"
+   ],
+   "zh": "旅行前蒐集了那個國家的資訊。",
+   "en": "I gathered information about the country before the trip.",
+   "word": {
+    "id": "n3_173",
+    "kanji": "情報",
+    "kana": "じょうほう",
+    "meaning_zh": "資訊",
+    "meaning_en": "information",
+    "category": "文化",
+    "category_en": "Culture"
+   }
+  },
+  {
+   "id": "context_n3_507",
+   "type": "context",
+   "sentence": "楽しみにしていた旅行が中止になって、（　　）した。",
+   "options": [
+    "がっかり",
+    "うっかり",
+    "すっきり",
+    "はっきり"
+   ],
+   "zh": "期待已久的旅行取消了，很失望。",
+   "en": "The trip I had been looking forward to was canceled, and I was disappointed.",
+   "word": {
+    "id": "n3_507",
+    "kanji": "がっかり",
+    "kana": "がっかり",
+    "meaning_zh": "失望",
+    "meaning_en": "disappointed",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "失望",
+    "不小心",
+    "清爽、暢快",
+    "清楚"
+   ],
+   "options_en": [
+    "disappointed",
+    "carelessly",
+    "refreshed",
+    "clearly"
+   ]
+  },
+  {
+   "id": "context_n3_654",
+   "type": "context",
+   "sentence": "この薬はよく眠れる（　　）があるので、寝る前に飲んでいる。",
+   "options": [
+    "効果",
+    "結果",
+    "成績",
+    "目的"
+   ],
+   "zh": "這種藥有助眠的效果，所以我睡前會吃。",
+   "en": "This medicine is effective for sleeping well, so I take it before bed.",
+   "word": {
+    "id": "n3_654",
+    "kanji": "効果",
+    "kana": "こうか",
+    "meaning_zh": "效果",
+    "meaning_en": "effect",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "效果",
+    "結果",
+    "成績",
+    "目的"
+   ],
+   "options_en": [
+    "effect",
+    "result",
+    "grades",
+    "purpose"
+   ]
+  },
+  {
+   "id": "context_n3_1287",
+   "type": "context",
+   "sentence": "会議の時間が3時から4時に（　　）された。",
+   "options": [
+    "変更",
+    "交換",
+    "完成",
+    "参加"
+   ],
+   "zh": "會議時間從三點改成了四點。",
+   "en": "The meeting time was changed from three to four.",
+   "word": {
+    "id": "n3_1287",
+    "kanji": "変更",
+    "kana": "へんこう",
+    "meaning_zh": "變更",
+    "meaning_en": "change",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   },
+   "options_zh": [
+    "變更",
+    "交換",
+    "完成",
+    "參加"
+   ],
+   "options_en": [
+    "change",
+    "exchange",
+    "completion",
+    "participation"
+   ]
+  },
+  {
+   "id": "context_n3_774",
+   "type": "context",
+   "sentence": "大切な書類は、なくさないように引き出しに（　　）ください。",
+   "options": [
+    "しまって",
+    "配って",
+    "任せて",
+    "断って"
+   ],
+   "zh": "重要文件請收進抽屜，以免弄丟。",
+   "en": "Please put important documents away in the drawer so you don't lose them.",
+   "word": {
+    "id": "n3_774",
+    "kanji": "しまう",
+    "kana": "しまう",
+    "meaning_zh": "收起來；（做）完",
+    "meaning_en": "to put away; to finish",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "收好",
+    "分發",
+    "交給別人處理",
+    "拒絕"
+   ],
+   "options_en": [
+    "put away",
+    "hand out",
+    "leave to someone",
+    "refuse"
+   ]
+  },
+  {
+   "id": "context_n3_925",
+   "type": "context",
+   "sentence": "赤ちゃんが寝ているので、ドアを（　　）閉めた。",
+   "options": [
+    "そっと",
+    "ざっと",
+    "ずっと",
+    "ほっと"
+   ],
+   "zh": "寶寶在睡覺，所以輕輕地關上了門。",
+   "en": "The baby was sleeping, so I closed the door gently.",
+   "word": {
+    "id": "n3_925",
+    "kanji": "そっと",
+    "kana": "そっと",
+    "meaning_zh": "悄悄地、輕輕地",
+    "meaning_en": "quietly, gently",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "輕輕地",
+    "粗略地",
+    "一直",
+    "鬆一口氣"
+   ],
+   "options_en": [
+    "gently, quietly",
+    "roughly",
+    "the whole time",
+    "with relief"
+   ]
+  },
+  {
+   "id": "context_n3_1376",
+   "type": "context",
+   "sentence": "父は料理がおいしくないと、すぐに（　　）を言う。",
+   "options": [
+    "文句",
+    "秘密",
+    "うわさ",
+    "お礼"
+   ],
+   "zh": "父親只要覺得菜不好吃，馬上就會抱怨。",
+   "en": "My father complains right away when the food isn't good.",
+   "word": {
+    "id": "n3_1376",
+    "kanji": "文句",
+    "kana": "もんく",
+    "meaning_zh": "抱怨；詞句",
+    "meaning_en": "complaint; phrase",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "抱怨",
+    "秘密",
+    "傳聞",
+    "道謝"
+   ],
+   "options_en": [
+    "a complaint",
+    "a secret",
+    "a rumor",
+    "thanks"
+   ]
+  },
+  {
+   "id": "context_n3_1274",
+   "type": "context",
+   "sentence": "電車が動き出すと、ホームにいた母が手を（　　）くれた。",
+   "options": [
+    "振って",
+    "押して",
+    "踏んで",
+    "折って"
+   ],
+   "zh": "電車一開動，月台上的母親就向我揮手。",
+   "en": "When the train started moving, my mother on the platform waved to me.",
+   "word": {
+    "id": "n3_1274",
+    "kanji": "振る",
+    "kana": "ふる",
+    "meaning_zh": "揮動、搖",
+    "meaning_en": "to wave, to shake",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "揮（手）",
+    "推、按",
+    "踩",
+    "折"
+   ],
+   "options_en": [
+    "wave",
+    "push",
+    "step on",
+    "fold"
+   ]
+  },
+  {
+   "id": "context_n3_1364",
+   "type": "context",
+   "sentence": "この荷物は重すぎて、一人では（　　）ことができない。",
+   "options": [
+    "持ち上げる",
+    "見上げる",
+    "仕上げる",
+    "申し上げる"
+   ],
+   "zh": "這件行李太重了，一個人抬不起來。",
+   "en": "This luggage is too heavy to lift alone.",
+   "word": {
+    "id": "n3_1364",
+    "kanji": "持ち上げる",
+    "kana": "もちあげる",
+    "meaning_zh": "舉起、抬起",
+    "meaning_en": "to lift",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "抬起來",
+    "仰望",
+    "完成（作品）",
+    "說（謙讓語）"
+   ],
+   "options_en": [
+    "lift up",
+    "look up at",
+    "finish (a work)",
+    "say (humble)"
+   ]
+  },
+  {
+   "id": "context_n3_1092",
+   "type": "context",
+   "sentence": "私の（　　）な科目は数学で、いつもいい点を取っている。",
+   "options": [
+    "得意",
+    "苦手",
+    "熱心",
+    "清潔"
+   ],
+   "zh": "我擅長的科目是數學，總是考得很好。",
+   "en": "My best subject is math, and I always get good marks.",
+   "word": {
+    "id": "n3_1092",
+    "kanji": "得意",
+    "kana": "とくい",
+    "meaning_zh": "擅長；得意",
+    "meaning_en": "good at; proud",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "擅長",
+    "不擅長",
+    "熱心",
+    "乾淨"
+   ],
+   "options_en": [
+    "good at",
+    "bad at",
+    "enthusiastic",
+    "clean"
+   ]
+  },
+  {
+   "id": "context_n3_304",
+   "type": "context",
+   "sentence": "今日は友達と海へ行く予定だったが、（　　）朝から雨が降っている。",
+   "options": [
+    "あいにく",
+    "ようやく",
+    "めったに",
+    "なるべく"
+   ],
+   "zh": "今天原本要和朋友去海邊，不巧從早上就在下雨。",
+   "en": "I was going to the beach with a friend today, but unfortunately it has been raining since morning.",
+   "word": {
+    "id": "n3_304",
+    "kanji": "あいにく",
+    "kana": "あいにく",
+    "meaning_zh": "不巧、偏偏",
+    "meaning_en": "unfortunately",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "不巧",
+    "終於",
+    "很少（接否定）",
+    "盡量"
+   ],
+   "options_en": [
+    "unfortunately",
+    "at last",
+    "rarely (with a negative)",
+    "as much as possible"
+   ]
+  },
+  {
+   "id": "context_n3_117",
+   "type": "context",
+   "sentence": "病気の（　　）のために、毎年注射をしてもらっている。",
+   "options": [
+    "予防",
+    "禁止",
+    "反対",
+    "中止"
+   ],
+   "zh": "為了預防生病，每年都會打針。",
+   "en": "I get a shot every year to prevent illness.",
+   "word": {
+    "id": "n3_117",
+    "kanji": "予防",
+    "kana": "よぼう",
+    "meaning_zh": "預防",
+    "meaning_en": "prevention",
+    "category": "健康",
+    "category_en": "Health"
+   },
+   "options_zh": [
+    "預防",
+    "禁止",
+    "反對",
+    "中止"
+   ],
+   "options_en": [
+    "prevention",
+    "prohibition",
+    "opposition",
+    "cancellation"
+   ]
+  },
+  {
+   "id": "context_n3_457",
+   "type": "context",
+   "sentence": "銀行でお金を（　　）から、買い物に行った。",
+   "options": [
+    "下ろして",
+    "下げて",
+    "外して",
+    "抜いて"
+   ],
+   "zh": "在銀行領了錢之後，去買東西。",
+   "en": "I withdrew money from the bank and then went shopping.",
+   "word": {
+    "id": "n3_457",
+    "kanji": "下ろす",
+    "kana": "おろす",
+    "meaning_zh": "放下、取下；提款",
+    "meaning_en": "to lower, to take down, to withdraw (money)",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "提（款）",
+    "降低",
+    "拆下",
+    "拔出"
+   ],
+   "options_en": [
+    "withdraw",
+    "lower",
+    "remove",
+    "pull out"
+   ]
+  },
+  {
+   "id": "context_n3_1409",
+   "type": "context",
+   "sentence": "車が多いから、道路を（　　）ときは気をつけなさい。",
+   "options": [
+    "横切る",
+    "締め切る",
+    "裏切る",
+    "区切る"
+   ],
+   "zh": "車很多，過馬路時要小心。",
+   "en": "There are a lot of cars, so be careful when you cross the road.",
+   "word": {
+    "id": "n3_1409",
+    "kanji": "横切る",
+    "kana": "よこぎる",
+    "meaning_zh": "橫越、穿過",
+    "meaning_en": "to cross",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "橫越",
+    "截止",
+    "背叛",
+    "隔開、分段"
+   ],
+   "options_en": [
+    "cross",
+    "close (a deadline)",
+    "betray",
+    "divide"
+   ]
+  },
+  {
+   "id": "context_n3_538",
+   "type": "context",
+   "sentence": "小さい子が一人で家族の料理を作っていると聞いて、（　　）した。",
+   "options": [
+    "感心",
+    "我慢",
+    "遠慮",
+    "記念"
+   ],
+   "zh": "聽說那麼小的孩子一個人做全家的飯，很佩服。",
+   "en": "I was impressed to hear that a small child cooks for the whole family alone.",
+   "word": {
+    "id": "n3_538",
+    "kanji": "感心",
+    "kana": "かんしん",
+    "meaning_zh": "欽佩、佩服",
+    "meaning_en": "admiration",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "佩服",
+    "忍耐",
+    "客氣",
+    "紀念"
+   ],
+   "options_en": [
+    "being impressed",
+    "patience",
+    "holding back",
+    "commemoration"
+   ]
+  },
+  {
+   "id": "context_n3_1068",
+   "type": "context",
+   "sentence": "この料理はおいしいが、作るのに（　　）がかかる。",
+   "options": [
+    "手間",
+    "手段",
+    "手術",
+    "手本"
+   ],
+   "zh": "這道菜很好吃，但做起來很費工。",
+   "en": "This dish is delicious, but it takes a lot of work to make.",
+   "word": {
+    "id": "n3_1068",
+    "kanji": "手間",
+    "kana": "てま",
+    "meaning_zh": "工夫、功夫",
+    "meaning_en": "time and effort",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "工夫",
+    "手段",
+    "手術",
+    "範本"
+   ],
+   "options_en": [
+    "time and effort",
+    "a means",
+    "surgery",
+    "a model"
+   ]
+  },
+  {
+   "id": "context_n3_061",
+   "type": "context",
+   "sentence": "歯がとても痛かったが、仕事が終わるまで（　　）した。",
+   "options": [
+    "我慢",
+    "遠慮",
+    "自慢",
+    "感謝"
+   ],
+   "zh": "牙齒非常痛，但一直忍到工作結束。",
+   "en": "My tooth hurt badly, but I put up with it until work was over.",
+   "word": {
+    "id": "n3_061",
+    "kanji": "我慢",
+    "kana": "がまん",
+    "meaning_zh": "忍耐、克制",
+    "meaning_en": "patience/endurance",
+    "category": "感情",
+    "category_en": "Emotions"
+   },
+   "options_zh": [
+    "忍耐",
+    "客氣",
+    "自誇",
+    "感謝"
+   ],
+   "options_en": [
+    "putting up with",
+    "holding back",
+    "boasting",
+    "gratitude"
+   ]
+  },
+  {
+   "id": "context_n3_308",
+   "type": "context",
+   "sentence": "お金がなかったので、留学するのを（　　）。",
+   "options": [
+    "諦めた",
+    "認めた",
+    "確かめた",
+    "慰めた"
+   ],
+   "zh": "因為沒有錢，放棄了留學。",
+   "en": "I had no money, so I gave up on studying abroad.",
+   "word": {
+    "id": "n3_308",
+    "kanji": "諦める",
+    "kana": "あきらめる",
+    "meaning_zh": "放棄、死心",
+    "meaning_en": "to give up",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "放棄了",
+    "承認了",
+    "確認了",
+    "安慰了"
+   ],
+   "options_en": [
+    "gave up",
+    "admitted",
+    "confirmed",
+    "comforted"
+   ]
+  },
+  {
+   "id": "context_n3_041",
+   "type": "context",
+   "sentence": "友達に食事に誘われたが、忙しかったので（　　）。",
+   "options": [
+    "断った",
+    "疑った",
+    "頼った",
+    "争った"
+   ],
+   "zh": "朋友約我吃飯，但因為很忙就拒絕了。",
+   "en": "A friend invited me to a meal, but I was busy, so I declined.",
+   "word": {
+    "id": "n3_041",
+    "kanji": "断る",
+    "kana": "ことわる",
+    "meaning_zh": "拒絕",
+    "meaning_en": "to refuse/decline",
+    "category": "仕事",
+    "category_en": "Work"
+   },
+   "options_zh": [
+    "拒絕了",
+    "懷疑了",
+    "依賴了",
+    "爭奪了"
+   ],
+   "options_en": [
+    "declined",
+    "doubted",
+    "relied on",
+    "competed"
+   ]
+  },
+  {
+   "id": "context_n3_027",
+   "type": "context",
+   "sentence": "初めて会ったとき、彼は静かな人だという（　　）を受けた。",
+   "options": [
+    "印象",
+    "想像",
+    "影響",
+    "現象"
+   ],
+   "zh": "第一次見面時，他給我的印象是個安靜的人。",
+   "en": "When we first met, he gave me the impression of being a quiet person.",
+   "word": {
+    "id": "n3_027",
+    "kanji": "印象",
+    "kana": "いんしょう",
+    "meaning_zh": "印象",
+    "meaning_en": "impression",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "印象",
+    "想像",
+    "影響",
+    "現象"
+   ],
+   "options_en": [
+    "impression",
+    "imagination",
+    "influence",
+    "phenomenon"
+   ]
+  },
+  {
+   "id": "context_n3_121",
+   "type": "context",
+   "sentence": "道路が（　　）していて、空港に着くのが1時間も遅れた。",
+   "options": [
+    "渋滞",
+    "集中",
+    "往復",
+    "発達"
+   ],
+   "zh": "路上塞車，晚了一個小時才到機場。",
+   "en": "The roads were jammed, and I got to the airport an hour late.",
+   "word": {
+    "id": "n3_121",
+    "kanji": "渋滞",
+    "kana": "じゅうたい",
+    "meaning_zh": "塞車",
+    "meaning_en": "traffic jam",
+    "category": "交通",
+    "category_en": "Transportation"
+   },
+   "options_zh": [
+    "塞車",
+    "集中",
+    "往返",
+    "發達"
+   ],
+   "options_en": [
+    "traffic jam",
+    "concentration",
+    "round trip",
+    "development"
+   ]
+  },
+  {
+   "id": "context_n3_1101",
+   "type": "context",
+   "sentence": "今まで晴れていたのに、（　　）大雨が降り出した。",
+   "options": [
+    "突然",
+    "普段",
+    "全然",
+    "当然"
+   ],
+   "zh": "剛剛明明還是晴天，卻突然下起大雨。",
+   "en": "It had been sunny until now, but suddenly it started pouring.",
+   "word": {
+    "id": "n3_1101",
+    "kanji": "突然",
+    "kana": "とつぜん",
+    "meaning_zh": "突然",
+    "meaning_en": "suddenly",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "突然",
+    "平常",
+    "完全（不）",
+    "當然"
+   ],
+   "options_en": [
+    "suddenly",
+    "usually",
+    "(not) at all",
+    "naturally"
+   ]
+  },
+  {
+   "id": "context_n3_1026",
+   "type": "context",
+   "sentence": "電話ではなく、（　　）会って話したいことがある。",
+   "options": [
+    "直接",
+    "正確",
+    "全然",
+    "同時"
+   ],
+   "zh": "有件事我不想在電話裡說，想直接見面談。",
+   "en": "There's something I want to talk about in person, not on the phone.",
+   "word": {
+    "id": "n3_1026",
+    "kanji": "直接",
+    "kana": "ちょくせつ",
+    "meaning_zh": "直接",
+    "meaning_en": "direct",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "直接",
+    "正確",
+    "完全（不）",
+    "同時"
+   ],
+   "options_en": [
+    "directly",
+    "accurately",
+    "(not) at all",
+    "at the same time"
+   ]
+  },
+  {
+   "id": "context_n3_064",
+   "type": "context",
+   "sentence": "新しい選手は、多くのファンから活躍を（　　）されている。",
+   "options": [
+    "期待",
+    "予約",
+    "招待",
+    "記念"
+   ],
+   "zh": "許多粉絲都期待新選手的表現。",
+   "en": "Many fans have high hopes for the new player.",
+   "word": {
+    "id": "n3_064",
+    "kanji": "期待",
+    "kana": "きたい",
+    "meaning_zh": "期待",
+    "meaning_en": "expectation/hope",
+    "category": "感情",
+    "category_en": "Emotions"
+   },
+   "options_zh": [
+    "期待",
+    "預約",
+    "招待",
+    "紀念"
+   ],
+   "options_en": [
+    "expectation",
+    "reservation",
+    "invitation",
+    "commemoration"
+   ]
+  },
+  {
+   "id": "context_n3_791",
+   "type": "context",
+   "sentence": "テレビの音がうるさくて、勉強に（　　）できない。",
+   "options": [
+    "集中",
+    "中止",
+    "共通",
+    "完成"
+   ],
+   "zh": "電視聲音太吵，沒辦法專心讀書。",
+   "en": "The TV is so loud that I can't concentrate on studying.",
+   "word": {
+    "id": "n3_791",
+    "kanji": "集中",
+    "kana": "しゅうちゅう",
+    "meaning_zh": "集中",
+    "meaning_en": "concentration",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   },
+   "options_zh": [
+    "集中",
+    "中止",
+    "共通",
+    "完成"
+   ],
+   "options_en": [
+    "concentration",
+    "cancellation",
+    "in common",
+    "completion"
+   ]
+  },
+  {
+   "id": "context_n3_207",
+   "type": "context",
+   "sentence": "この市場では、朝とれたばかりの（　　）な魚が買える。",
+   "options": [
+    "新鮮",
+    "親切",
+    "清潔",
+    "盛ん"
+   ],
+   "zh": "在這個市場可以買到早上剛捕的新鮮魚。",
+   "en": "At this market you can buy fresh fish caught this morning.",
+   "word": {
+    "id": "n3_207",
+    "kanji": "新鮮",
+    "kana": "しんせん",
+    "meaning_zh": "新鮮",
+    "meaning_en": "fresh",
+    "category": "買物食事",
+    "category_en": "Shopping & Food"
+   },
+   "options_zh": [
+    "新鮮",
+    "親切",
+    "乾淨",
+    "興盛"
+   ],
+   "options_en": [
+    "fresh",
+    "kind",
+    "clean",
+    "thriving"
+   ]
+  },
+  {
+   "id": "context_n3_971",
+   "type": "context",
+   "sentence": "日本に来てから、もう5年が（　　）。",
+   "options": [
+    "経った",
+    "通った",
+    "移った",
+    "渡った"
+   ],
+   "zh": "來到日本已經過了五年。",
+   "en": "Five years have already passed since I came to Japan.",
+   "word": {
+    "id": "n3_971",
+    "kanji": "経つ",
+    "kana": "たつ",
+    "meaning_zh": "（時間）經過",
+    "meaning_en": "(time) to pass",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "經過了",
+    "通過了",
+    "移動了",
+    "渡過了（橋、河）"
+   ],
+   "options_en": [
+    "passed (time)",
+    "passed through",
+    "moved",
+    "crossed"
+   ]
+  },
+  {
+   "id": "context_n3_158",
+   "type": "context",
+   "sentence": "試合に負けて泣いていたら、先輩が「次は勝てるよ」と（　　）くれた。",
+   "options": [
+    "励まして",
+    "断って",
+    "疑って",
+    "叱って"
+   ],
+   "zh": "比賽輸了在哭的時候，學長姐鼓勵我說「下次會贏的」。",
+   "en": "I was crying after losing the match, and an older teammate encouraged me, saying \"You'll win next time.\"",
+   "word": {
+    "id": "n3_158",
+    "kanji": "励ます",
+    "kana": "はげます",
+    "meaning_zh": "鼓勵",
+    "meaning_en": "to encourage",
+    "category": "人間関係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "鼓勵",
+    "拒絕",
+    "懷疑",
+    "責罵"
+   ],
+   "options_en": [
+    "encourage",
+    "refuse",
+    "doubt",
+    "scold"
+   ]
+  },
+  {
+   "id": "context_n3_1359",
+   "type": "context",
+   "sentence": "毎日料理をするのは（　　）なので、外で食べることが多い。",
+   "options": [
+    "面倒",
+    "得意",
+    "熱心",
+    "盛ん"
+   ],
+   "zh": "每天做飯很麻煩，所以常在外面吃。",
+   "en": "Cooking every day is a hassle, so I often eat out.",
+   "word": {
+    "id": "n3_1359",
+    "kanji": "面倒",
+    "kana": "めんどう",
+    "meaning_zh": "麻煩、費事",
+    "meaning_en": "trouble, bother",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "麻煩",
+    "擅長",
+    "熱心",
+    "興盛"
+   ],
+   "options_en": [
+    "a hassle",
+    "good at",
+    "enthusiastic",
+    "thriving"
+   ]
+  },
+  {
+   "id": "para_n3_697",
+   "type": "para",
+   "sentence": "朝の電車はとても【混雑していた】。",
+   "options": [
+    "人が多かった",
+    "遅れていた",
+    "うるさかった",
+    "暑かった"
+   ],
+   "zh": "早上的電車非常擁擠。",
+   "en": "The morning train was very crowded.",
+   "word": {
+    "id": "n3_697",
+    "kanji": "混雑",
+    "kana": "こんざつ",
+    "meaning_zh": "擁擠",
+    "meaning_en": "congestion, crowding",
+    "category": "交通旅行",
+    "category_en": "Transport & Travel"
+   },
+   "options_zh": [
+    "人很多",
+    "誤點了",
+    "很吵",
+    "很熱"
+   ],
+   "options_en": [
+    "there were many people",
+    "it was running late",
+    "it was noisy",
+    "it was hot"
+   ]
+  },
+  {
+   "id": "para_n3_1159",
+   "type": "para",
+   "sentence": "この島は【年中】暖かい。",
+   "options": [
+    "いつも",
+    "とても",
+    "ときどき",
+    "たぶん"
+   ],
+   "zh": "這座島一年到頭都很溫暖。",
+   "en": "This island is warm all year round.",
+   "word": {
+    "id": "n3_1159",
+    "kanji": "年中",
+    "kana": "ねんじゅう",
+    "meaning_zh": "整年、一年到頭",
+    "meaning_en": "all year round",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "總是",
+    "非常",
+    "有時候",
+    "大概"
+   ],
+   "options_en": [
+    "always",
+    "very",
+    "sometimes",
+    "probably"
+   ]
+  },
+  {
+   "id": "para_n3_440",
+   "type": "para",
+   "sentence": "昨日、【恐ろしい】夢を見た。",
+   "options": [
+    "怖い",
+    "楽しい",
+    "悲しい",
+    "不思議な"
+   ],
+   "zh": "昨天做了可怕的夢。",
+   "en": "I had a frightening dream yesterday.",
+   "word": {
+    "id": "n3_440",
+    "kanji": "恐ろしい",
+    "kana": "おそろしい",
+    "meaning_zh": "可怕的",
+    "meaning_en": "terrible, frightening",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "可怕的",
+    "快樂的",
+    "悲傷的",
+    "不可思議的"
+   ],
+   "options_en": [
+    "scary",
+    "fun",
+    "sad",
+    "mysterious"
+   ]
+  },
+  {
+   "id": "para_n3_498",
+   "type": "para",
+   "sentence": "この犬はとても【賢い】。",
+   "options": [
+    "頭がいい",
+    "気が強い",
+    "足が速い",
+    "おとなしい"
+   ],
+   "zh": "這隻狗非常聰明。",
+   "en": "This dog is very clever.",
+   "word": {
+    "id": "n3_498",
+    "kanji": "賢い",
+    "kana": "かしこい",
+    "meaning_zh": "聰明的",
+    "meaning_en": "smart, wise",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "聰明",
+    "個性強悍",
+    "跑得快",
+    "溫馴"
+   ],
+   "options_en": [
+    "smart",
+    "strong-willed",
+    "a fast runner",
+    "gentle"
+   ]
+  },
+  {
+   "id": "para_n3_634",
+   "type": "para",
+   "sentence": "この車の【欠点】は何ですか。",
+   "options": [
+    "よくないところ",
+    "ほかと違うところ",
+    "便利なところ",
+    "新しいところ"
+   ],
+   "zh": "這輛車的缺點是什麼？",
+   "en": "What are the drawbacks of this car?",
+   "word": {
+    "id": "n3_634",
+    "kanji": "欠点",
+    "kana": "けってん",
+    "meaning_zh": "缺點",
+    "meaning_en": "fault, weakness",
+    "category": "人間關係",
+    "category_en": "Relationships"
+   },
+   "options_zh": [
+    "不好的地方",
+    "和別的不同的地方",
+    "方便的地方",
+    "新的地方"
+   ],
+   "options_en": [
+    "points that are not good",
+    "points that differ from others",
+    "convenient points",
+    "new points"
+   ]
+  },
+  {
+   "id": "para_n3_455",
+   "type": "para",
+   "sentence": "駅まで【およそ】20分かかる。",
+   "options": [
+    "だいたい",
+    "たった",
+    "ちょうど",
+    "少なくとも"
+   ],
+   "zh": "到車站大約要二十分鐘。",
+   "en": "It takes about twenty minutes to the station.",
+   "word": {
+    "id": "n3_455",
+    "kanji": "およそ",
+    "kana": "およそ",
+    "meaning_zh": "大約",
+    "meaning_en": "about, roughly",
+    "category": "形容詞副詞",
+    "category_en": "Adjectives"
+   },
+   "options_zh": [
+    "大約",
+    "只有",
+    "剛好",
+    "至少"
+   ],
+   "options_en": [
+    "roughly",
+    "only",
+    "exactly",
+    "at least"
+   ]
+  },
+  {
+   "id": "para_n3_003",
+   "type": "para",
+   "sentence": "会議の時間をもう一度【確認して】ください。",
+   "options": [
+    "確かめて",
+    "伝えて",
+    "考えて",
+    "決めて"
+   ],
+   "zh": "請再確認一次會議時間。",
+   "en": "Please confirm the meeting time once more.",
+   "word": {
+    "id": "n3_003",
+    "kanji": "確認",
+    "kana": "かくにん",
+    "meaning_zh": "確認、確定",
+    "meaning_en": "confirmation",
+    "category": "日常生活",
+    "category_en": "Daily Life"
+   },
+   "options_zh": [
+    "確認",
+    "傳達",
+    "考慮",
+    "決定"
+   ],
+   "options_en": [
+    "check",
+    "tell",
+    "think about",
+    "decide"
+   ]
+  },
+  {
+   "id": "para_n3_1321",
+   "type": "para",
+   "sentence": "兄は大学で経済を【学んでいる】。",
+   "options": [
+    "勉強している",
+    "教えている",
+    "説明している",
+    "心配している"
+   ],
+   "zh": "哥哥在大學學經濟。",
+   "en": "My older brother is learning economics at university.",
+   "word": {
+    "id": "n3_1321",
+    "kanji": "学ぶ",
+    "kana": "まなぶ",
+    "meaning_zh": "學習",
+    "meaning_en": "to learn",
+    "category": "職場學校",
+    "category_en": "Work & School"
+   },
+   "options_zh": [
+    "正在學習",
+    "正在教",
+    "正在說明",
+    "正在擔心"
+   ],
+   "options_en": [
+    "studying",
+    "teaching",
+    "explaining",
+    "worrying about"
+   ]
+  },
+  {
+   "id": "para_n3_1263",
+   "type": "para",
+   "sentence": "【普段】は7時に起きます。",
+   "options": [
+    "いつも",
+    "たまに",
+    "最近",
+    "今度"
+   ],
+   "zh": "平常七點起床。",
+   "en": "I usually get up at seven.",
+   "word": {
+    "id": "n3_1263",
+    "kanji": "普段",
+    "kana": "ふだん",
+    "meaning_zh": "平常",
+    "meaning_en": "usually",
+    "category": "時間",
+    "category_en": "Time"
+   },
+   "options_zh": [
+    "平常總是",
+    "偶爾",
+    "最近",
+    "下次"
+   ],
+   "options_en": [
+    "usually, always",
+    "once in a while",
+    "recently",
+    "next time"
+   ]
+  },
+  {
+   "id": "para_n3_048",
+   "type": "para",
+   "sentence": "新しい駅が【完成した】。",
+   "options": [
+    "できあがった",
+    "見つかった",
+    "有名になった",
+    "壊れた"
+   ],
+   "zh": "新的車站完工了。",
+   "en": "The new station was completed.",
+   "word": {
+    "id": "n3_048",
+    "kanji": "完成",
+    "kana": "かんせい",
+    "meaning_zh": "完成",
+    "meaning_en": "completion",
+    "category": "仕事",
+    "category_en": "Work"
+   },
+   "options_zh": [
+    "蓋好了",
+    "找到了",
+    "變有名了",
+    "壞掉了"
+   ],
+   "options_en": [
+    "was finished",
+    "was found",
+    "became famous",
+    "broke"
+   ]
+  },
+  {
+   "id": "para_n3_035",
+   "type": "para",
+   "sentence": "彼は試験に合格するために【努力した】。",
+   "options": [
+    "がんばった",
+    "なやんだ",
+    "あわてた",
+    "よろこんだ"
+   ],
+   "zh": "他為了通過考試而努力。",
+   "en": "He made an effort to pass the exam.",
+   "word": {
+    "id": "n3_035",
+    "kanji": "努力",
+    "kana": "どりょく",
+    "meaning_zh": "努力",
+    "meaning_en": "effort",
+    "category": "仕事",
+    "category_en": "Work"
+   },
+   "options_zh": [
+    "努力了",
+    "煩惱了",
+    "慌張了",
+    "高興了"
+   ],
+   "options_en": [
+    "worked hard",
+    "worried",
+    "panicked",
+    "was glad"
+   ]
+  },
+  {
+   "id": "para_n3_415",
+   "type": "para",
+   "sentence": "社長の許可を【得た】。",
+   "options": [
+    "もらった",
+    "ことわった",
+    "さがした",
+    "わすれた"
+   ],
+   "zh": "得到了社長的許可。",
+   "en": "I obtained the president's permission.",
+   "word": {
+    "id": "n3_415",
+    "kanji": "得る",
+    "kana": "える",
+    "meaning_zh": "得到",
+    "meaning_en": "to get, to gain",
+    "category": "基本動詞",
+    "category_en": "Verbs"
+   },
+   "options_zh": [
+    "得到了",
+    "拒絕了",
+    "尋找了",
+    "忘記了"
+   ],
+   "options_en": [
+    "received",
+    "turned down",
+    "looked for",
+    "forgot"
+   ]
+  }
+ ]
+}

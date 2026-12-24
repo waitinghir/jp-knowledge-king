@@ -9,4 +9,5 @@ if git diff --cached --name-only | grep -q '^data/.*\.json$'; then
     echo "Commit blocked: fix the errors above (zh AND en)."
     exit 1
   }
+  python3 scripts/mock_exam/build.py --check || exit 1
 fi

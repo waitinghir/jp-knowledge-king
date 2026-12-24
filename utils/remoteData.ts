@@ -2,7 +2,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import localThemes from '../data/themes.json';
 import localPushCopy from '../data/push-copy.json';
+import localMockExam from '../data/mock-exam.json';
 import type { Lang } from './i18n';
+import type { MockItem, MockLevel } from './mockExam';
 
 // Daily themes and reminder copy are read from GitHub main (like the word
 // bank), so they can change without an app update. Fallback order:
@@ -52,6 +54,19 @@ function validPushCopy(d: unknown): PushCopy | null {
   return PUSH_KINDS.every((k) => Array.isArray(c[k]) && c[k].length > 0 && c[k].every(isLine)) ? c : null;
 }
 
+const MOCK_BANK_LEVELS: MockLevel[] = ['N5', 'N4', 'N3'];
+const isMockItem = (q: MockItem) =>
+  typeof q?.id === 'string' && ['read', 'write', 'context', 'para'].includes(q.type) &&
+  typeof q.sentence === 'string' && Array.isArray(q.options) && q.options.length === 4 &&
+  [q.options_zh, q.options_en].every((o) => o === undefined || (Array.isArray(o) && o.length === 4)) &&
+  !!q.zh && !!q.en && !!q.word?.id && !!q.word.kanji && !!q.word.kana && !!q.word.category && !!q.word.category_en;
+
+function validMockExam(d: unknown): Record<MockLevel, MockItem[]> | null {
+  const b = d as Record<MockLevel, MockItem[]>;
+  // enough for one full test per level, every question complete
+  return b && MOCK_BANK_LEVELS.every((l) => Array.isArray(b[l]) && b[l].length >= 30 && b[l].every(isMockItem)) ? b : null;
+}
+
 const memo: Record<string, { at: number; value: Promise<unknown> }> = {};
 
 function load<T>(file: string, local: unknown, valid: (d: unknown) => T | null): Promise<T> {
@@ -87,5 +102,13 @@ function load<T>(file: string, local: unknown, valid: (d: unknown) => T | null):
 
 export const loadThemes = () => load('themes.json', localThemes, validThemes);
 export const loadPushCopy = () => load('push-copy.json', localPushCopy, validPushCopy);
+/** Mock exam questions; the bundled ones when the network takes over 3 seconds, so "Start" never hangs. */
+export const loadMockItems = () =>
+  Promise.race([
+    load('mock-exam.json', localMockExam, validMockExam),
+    new Promise<Record<MockLevel, MockItem[]>>((done) => {
+      setTimeout(() => done(validMockExam(localMockExam)!), 3000);
+    }),
+  ]);
 
 export const themeName = (t: Theme, lang: Lang) => (lang === 'en' ? t.name_en : t.name_zh);

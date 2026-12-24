@@ -123,6 +123,22 @@ GREAT FOR
 
 ---
 
+## 1.8.6 版本更新說明
+
+**繁體中文**
+```
+・新增 N5、N4、N3 單字模擬考：30 題、限時 25 分鐘，考完看分數和弱點分析，還能針對答錯的題目專練
+・可以設定你的 JLPT 目標
+・小幅改善與錯誤修正
+```
+
+**English**
+```
+- New JLPT vocabulary mock tests for N5, N4 and N3: 30 questions in 25 minutes, with your score, your weak spots and practice for what you missed
+- Set your JLPT goal
+- Minor improvements and bug fixes
+```
+
 ## 1.8.5 版本更新說明
 
 **繁體中文**

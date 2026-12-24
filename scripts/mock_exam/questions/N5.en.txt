@@ -1,0 +1,70 @@
+[read]
+新しい|I bought new shoes yesterday.
+電車|I go to work by train.
+先週|Last week I saw a movie with a friend.
+右|The bank is to the right of the station.
+花|There are pretty flowers in the garden.
+食べる|I ate bread this morning.
+外国|I want to live in a foreign country someday.
+来月|I'm going back to my country next month.
+魚|My father likes fish.
+時間|I don't have time today.
+高い|That mountain is very high.
+八日|A friend is coming on the eighth of this month.
+小さい|I want a small bag.
+会社|My father's company is in front of the station.
+学校|I walk to school every day.
+飲む|Let's have coffee together.
+雨|It has been raining since yesterday.
+午後|The test starts at one in the afternoon.
+名前|Please write your name here.
+古い|This watch is old, but it's a good one.
+北|Towns in the north are very cold in winter.
+
+[write]
+水|I want to drink cold water.
+車|That red car is my older brother's.
+山|I climbed a mountain on Sunday.
+書く|I wrote a letter to a friend yesterday.
+毎日|I study Japanese every day.
+人|There are many people in the classroom.
+白い|My older sister is wearing a white shirt.
+駅|I met a friend at the station.
+安い|The vegetables at this shop are very cheap.
+買う|I bought a new bag at that shop.
+大きい|My older brother has a big bag.
+天気|The weather is nice today, isn't it?
+立つ|The person standing over there is a teacher.
+耳|My ear hurts, so I'm going to the hospital.
+新聞|My father reads the newspaper every morning.
+
+[context]
+履く|I put on my shoes and then go outside.|put on (shoes, trousers);put on (a top);put on (glasses);put on (a hat)
+弾く|My younger sister plays the piano every day.|plays (an instrument);reads;sings;dances
+差す|It's raining, so I'll go with an umbrella up.|hold up (an umbrella);put on (a top);put on (shoes, trousers);take off
+消す|Please turn off the light when you leave the room.|turn off (a light);shut (a door, a window);give back;take off
+狭い|This room is small, so two beds won't fit.|small, narrow;spacious;low;short
+冷蔵庫|Please put the milk in the refrigerator.|refrigerator;bookshelf;envelope;wallet
+厚い|This book is thick, so it takes time to read.|thick;thin;slender;round
+忙しい|I was busy with work last week and didn't have a single day off.|busy;cool;near;easy
+乗る|I take the eight o'clock train every morning.|get on, ride;arrive;cross;walk
+借りる|I wanted to read, so I borrowed three books from the library.|borrowed;lent;sold;taught
+もう|A: "Have you had lunch?" B: "Yes, I've already eaten."|already;not yet;not very;more
+だんだん|It's already November. It will gradually get colder from now on.|gradually;exactly;straight;always
+風邪|I caught a cold, so I'm taking today off school.|a cold;illness;medicine;head
+階段|There's no elevator, so I take the stairs to the third floor.|stairs;hallway;entrance;window
+曲がる|Please turn right at the next corner.|turn;cross;stop;climb
+ちょうど|It's exactly twelve o'clock now.|exactly;gradually;very;very, tough
+脱ぐ|In Japanese homes you take off your shoes before going in.|take off;turn off;get off;shut
+番号|Please tell me your phone number.|number;question;time;word
+
+[para]
+昨夜|I watched TV last night.|I watched TV yesterday evening.;I watched TV yesterday morning.;I watched TV the night before last.;I watched TV this morning.
+両親|My parents live in Tokyo.|My father and mother live in Tokyo.;My older and younger brothers live in Tokyo.;My older and younger sisters live in Tokyo.;My uncle and aunt live in Tokyo.
+暇|I'm free today.|I'm not busy today.;It's not cold today.;It's not fun today.;It doesn't hurt today.
+不味い|This dish tastes bad.|This dish isn't tasty.;This dish isn't expensive.;There isn't much of this dish.;This dish isn't spicy.
+貸す|Tanaka lent Yamada a book.|Yamada borrowed a book from Tanaka.;Tanaka borrowed a book from Yamada.;Yamada lent Tanaka a book.;Tanaka returned a book to Yamada.
+八百屋|That shop is a greengrocer's.|That shop sells vegetables.;That shop sells meat.;That shop sells medicine.;That shop sells books.
+誕生日|My birthday is June 15.|I was born on June 15.;I got married on June 15.;I came to Japan on June 15.;I went back to my country on June 15.
+食堂|This is a dining hall.|People eat meals here.;People read books here.;People buy stamps here.;People wash clothes here.
+易しい|This test is easy.|This test isn't difficult.;This test isn't long.;This test isn't interesting.;This test isn't new.

@@ -19,6 +19,9 @@ import { answerProps, answerReminderAsk, reminderAskAfterBattle } from '../../ut
 import ReminderAsk from '../../components/ReminderAsk';
 import WinCelebration, { type CloseHow } from '../../components/WinCelebration';
 import MissionStamp from '../../components/MissionStamp';
+import MockEntry from '../../components/MockEntry';
+import { loadExamGoal, mockLevelFor } from '../../utils/examGoal';
+import type { MockLevel } from '../../utils/mockExam';
 import { playSound } from '../../utils/sound';
 import { getLang, useStrings } from '../../utils/i18n';
 import { useDaily } from '../../utils/useDaily';
@@ -43,6 +46,11 @@ export default function ResultScreen() {
   const today = useDaily();
   const [askReminder, setAskReminder] = useState(false);
   const [kanaHint, setKanaHint] = useState(false);
+  // 1.8.6: way into the mock exam, for players who said they take the JLPT (or "later")
+  const [mockLevel, setMockLevel] = useState<MockLevel | null>(null);
+  useEffect(() => {
+    loadExamGoal().then((g) => setMockLevel(mockLevelFor(g, params.wordLevel ?? 'all')));
+  }, []);
   const [updatedPlayer, setUpdatedPlayer] = useState<PlayerData | null>(null);
   // 1.8.4: full-screen moment after every win; prompts wait until it closes
   const [celebrating, setCelebrating] = useState(false);
@@ -434,6 +442,8 @@ export default function ResultScreen() {
               </>
             )}
           </View>
+
+          {mockLevel && <MockEntry level={mockLevel} where="result" s={s} />}
         </Animated.View>
       </ScrollView>
 
