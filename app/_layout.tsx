@@ -18,7 +18,10 @@ async function logPushOpen(r: Notifications.NotificationResponse | null) {
     const id = r.notification.request.identifier;
     if ((await AsyncStorage.getItem(OPENED_KEY)) === id) return;
     await AsyncStorage.setItem(OPENED_KEY, id);
-    logEvent('open_from_push', { copy: String(r.notification.request.content.data?.copy ?? 'unknown') });
+    logEvent('open_from_push', {
+      copy: String(r.notification.request.content.data?.copy ?? 'unknown'),
+      quiet: r.notification.request.content.data?.quiet === true,
+    });
   } catch {
     // ignore
   }
