@@ -12,3 +12,8 @@
 - Second answers came from: homophones of kana options (ふきます = 拭きます, おります = 居ります, かさ = 笠), a different speaker (a librarian can say 図書館で貸しました: add a reason that fixes who speaks), and adverbs that work as a guess (きっと).
 - Our bank's level is not always the exam teachers' level: 地図, おなかがすく, たいてい felt N5; たいくつ felt N3.
 - The new N3 para items with one-word options were guessed 1/8 without the sentence, so equally plausible options work. N5/N4 context and para are still guessed about 60-75%.
+
+## English review (2026-12-25, all 203 items, plus 12 planted wrong translations)
+- Roles: two bilingual teachers (half each, with the Japanese) and one American copy editor (English only). All 12 planted errors caught.
+- No real item had a wrong meaning. 19 were reworded: British usage (timetable, trousers, good marks, off school, have got used to) and stiff sentences copied from the Japanese word order.
+- Write American English, and keep the tested word visible in the translation.

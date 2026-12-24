@@ -40,27 +40,27 @@
 
 [context]
 間に合う|I ran, so I made it in time for the train.|made it in time;was delivered;was found;continued
-遠慮|Please don't hold back, eat as much as you like.|holding back;contact;reservation;consent
+遠慮|Please don't hold back. Eat as much as you like.|holding back;contact;reservation;consent
 片付ける|The desk is messy, so please tidy it up.|tidy up;compare;raise (a child);tell
 迷惑|If you call late at night, you'll be a bother.|a bother;boredom;a pity;complicated
-慣れる|Have you got used to life in Japan?|got used to;touched;was enough;stayed overnight
+慣れる|Have you gotten used to life in Japan yet?|got used to;touched;was enough;stayed overnight
 お釣り|I paid 1,000 yen and got 200 yen in change.|change (money);a thank-you gift;a souvenir;a congratulatory gift
 約束|I had made plans to meet a friend, but I forgot.|a promise, plans;an introduction;a greeting;showing around
-濡れる|It suddenly rained and my clothes got wet.|got wet;broke (glass);snapped;shook
+濡れる|It suddenly started raining, and my clothes got wet.|got wet;broke (glass);snapped;shook
 故障|The elevator is out of order, so please use the stairs.|breakdown;departure;caution;a quarrel
 沸かす|I'd like some tea, so please boil some water.|boil;bake, grill;dry;break
 なるべく|There's an important meeting tomorrow, so please come as early as possible.|as much as possible;quite;usually;(not) easily
 全然|This question is hard; I don't understand it at all.|(not) at all;by all means;a while ago;finally
 ぜひ|Please do come and visit us sometime.|by all means;at last;almost;completely
 やっと|After I waited three hours, the bus finally came.|finally;if;(not) at all;as much as possible
-泊まる|I stayed at an old inn in Kyoto for three days.|stayed overnight;changed trains;moved house;carried
+泊まる|I stayed at an old inn in Kyoto for three days.|stayed overnight;changed trains;moved (to a new home);carried
 捨てる|Please don't throw trash away here. The trash can is over there.|don't throw away;don't pick up;don't wrap;don't decorate
 丁寧|I can't read the writing. Please write more neatly.|neatly, carefully;safely;specially;in a complicated way
 お見舞い|I went to visit a friend who is in the hospital.|visiting a sick person;a festival;cherry-blossom viewing;a greeting
 拾う|I found a wallet on the street, so I took it to a police box.|picked up;threw away;sold;decorated
 痩せる|I exercised every day, so I lost three kilos.|lost weight;burned;broke;shook
 続ける|Even if work is busy, I plan to keep studying Japanese.|continue;deliver;make a mistake;find
-相談|I talked with my parents about studying abroad.|discussion, asking advice;sightseeing;invitation;an order
+相談|I talked with my parents about studying abroad.|discussion, asking for advice;sightseeing;invitation;an order
 機会|At work I don't have many chances to talk with Japanese people.|a chance;convenience;a hobby;daily life
 叱る|I was talking with a friend in class and got scolded by the teacher.|was scolded;was praised;was stepped on;was robbed
 
@@ -68,7 +68,7 @@
 留守|My father is out now.|My father is not at home now.;My father is busy now.;My father is sleeping now.;My father is taking time off work now.
 謝る|Tanaka apologized to the teacher.|Tanaka said "I'm sorry" to the teacher.;Tanaka said "Thank you" to the teacher.;Tanaka said "Congratulations" to the teacher.;Tanaka said "Goodbye" to the teacher.
 込む|This bus is crowded.|There are many people on this bus.;There are few people on this bus.;This bus is running late.;This bus is fast.
-褒める|The teacher praised Yamada.|The teacher said "Well done" to Yamada.;The teacher said "Study more" to Yamada.;The teacher said "Go home soon" to Yamada.;The teacher said "Please be careful" to Yamada.
+褒める|The teacher praised Yamada.|The teacher said "Well done" to Yamada.;The teacher said "Study more" to Yamada.;The teacher said "Go home early" to Yamada.;The teacher said "Please be careful" to Yamada.
 寝坊|I overslept this morning.|I got up late this morning.;I got up early this morning.;I was very sleepy this morning.;I rested in my room this morning.
 以内|I'll be back within an hour.|I'll be back before an hour has passed.;I'll be back after an hour has passed.;I came back an hour ago.;I'll come back for just an hour.
 遅れる|I was late for the meeting.|I arrived after the meeting had started.;I arrived before the meeting started.;I forgot there was a meeting.;I got the day of the meeting wrong.

@@ -39,9 +39,9 @@
 新聞|My father reads the newspaper every morning.
 
 [context]
-履く|I put on my shoes and then go outside.|put on (shoes, trousers);put on (a top);put on (glasses);put on (a hat)
+履く|I put on my shoes and then go outside.|put on (shoes, pants);put on (a top);put on (glasses);put on (a hat)
 弾く|My younger sister plays the piano every day.|plays (an instrument);reads;sings;dances
-差す|It's raining, so I'll go with an umbrella up.|hold up (an umbrella);put on (a top);put on (shoes, trousers);take off
+差す|It's raining, so I'll use an umbrella.|hold up (an umbrella);put on (a top);put on (shoes, pants);take off
 消す|Please turn off the light when you leave the room.|turn off (a light);shut (a door, a window);give back;take off
 狭い|This room is small, so two beds won't fit.|small, narrow;spacious;low;short
 冷蔵庫|Please put the milk in the refrigerator.|refrigerator;bookshelf;envelope;wallet
@@ -51,7 +51,7 @@
 借りる|I wanted to read, so I borrowed three books from the library.|borrowed;lent;sold;taught
 もう|A: "Have you had lunch?" B: "Yes, I've already eaten."|already;not yet;not very;more
 だんだん|It's already November. It will gradually get colder from now on.|gradually;exactly;straight;always
-風邪|I caught a cold, so I'm taking today off school.|a cold;illness;medicine;head
+風邪|I caught a cold, so I'm taking the day off from school.|a cold;illness;medicine;head
 階段|There's no elevator, so I take the stairs to the third floor.|stairs;hallway;entrance;window
 曲がる|Please turn right at the next corner.|turn;cross;stop;climb
 ちょうど|It's exactly twelve o'clock now.|exactly;gradually;very;very, tough
@@ -64,7 +64,7 @@
 暇|I'm free today.|I'm not busy today.;It's not cold today.;It's not fun today.;It doesn't hurt today.
 不味い|This dish tastes bad.|This dish isn't tasty.;This dish isn't expensive.;There isn't much of this dish.;This dish isn't spicy.
 貸す|Tanaka lent Yamada a book.|Yamada borrowed a book from Tanaka.;Tanaka borrowed a book from Yamada.;Yamada lent Tanaka a book.;Tanaka returned a book to Yamada.
-八百屋|That shop is a greengrocer's.|That shop sells vegetables.;That shop sells meat.;That shop sells medicine.;That shop sells books.
+八百屋|That shop is a greengrocer (a vegetable shop).|That shop sells vegetables.;That shop sells meat.;That shop sells medicine.;That shop sells books.
 誕生日|My birthday is June 15.|I was born on June 15.;I got married on June 15.;I came to Japan on June 15.;I went back to my country on June 15.
 食堂|This is a dining hall.|People eat meals here.;People read books here.;People buy stamps here.;People wash clothes here.
 易しい|This test is easy.|This test isn't difficult.;This test isn't long.;This test isn't interesting.;This test isn't new.

@@ -3,7 +3,7 @@
 平ら|The road here is flat, so it's easy to ride a bicycle.
 親友|She has been my best friend since childhood.
 現在|This hospital currently has fifty doctors.
-時刻表|I looked at the train timetable at the station.
+時刻表|I looked at the train schedule at the station.
 贈る|I gave my mother flowers for her birthday.
 防ぐ|More traffic lights were installed to prevent accidents.
 許可|I got the teacher's permission and went home early.
@@ -17,7 +17,7 @@
 戦う|The team fought to the very end without giving up.
 
 [write]
-列車|A train came in to the platform.
+列車|A train arrived at the platform.
 役|I'm going to play the role of the king in the next play.
 中心|There is a big park in the center of town.
 成長|I keep a record of my child's growth in photos.
@@ -32,18 +32,18 @@
 
 [context]
 がっかり|The trip I had been looking forward to was canceled, and I was disappointed.|disappointed;carelessly;refreshed;clearly
-効果|This medicine is effective for sleeping well, so I take it before bed.|effect;result;grades;purpose
+効果|This medicine has a good effect on my sleep, so I take it before bed.|effect;result;grades;purpose
 変更|The meeting time was changed from three to four.|change;exchange;completion;participation
 しまう|Please put important documents away in the drawer so you don't lose them.|put away;hand out;leave to someone;refuse
 そっと|The baby was sleeping, so I closed the door gently.|gently, quietly;roughly;the whole time;with relief
 文句|My father complains right away when the food isn't good.|a complaint;a secret;a rumor;thanks
-振る|When the train started moving, my mother on the platform waved to me.|wave;push;step on;fold
-持ち上げる|This luggage is too heavy to lift alone.|lift up;look up at;finish (a work);say (humble)
-得意|My best subject is math, and I always get good marks.|good at;bad at;enthusiastic;clean
+振る|When the train started moving, my mother waved to me from the platform.|wave;push;step on;fold
+持ち上げる|This luggage is too heavy to lift alone.|lift up;look up at;finish (a task);say (humble)
+得意|My best subject is math, and I always get good grades.|good at;bad at;enthusiastic;clean
 あいにく|I was going to the beach with a friend today, but unfortunately it has been raining since morning.|unfortunately;at last;rarely (with a negative);as much as possible
 予防|I get a shot every year to prevent illness.|prevention;prohibition;opposition;cancellation
 下ろす|I withdrew money from the bank and then went shopping.|withdraw;lower;remove;pull out
-横切る|There are a lot of cars, so be careful when you cross the road.|cross;close (a deadline);betray;divide
+横切る|There are a lot of cars, so be careful when you cross the road.|cross;close (applications);betray;divide
 感心|I was impressed to hear that a small child cooks for the whole family alone.|being impressed;patience;holding back;commemoration
 手間|This dish is delicious, but it takes a lot of work to make.|time and effort;a means;surgery;a model
 我慢|My tooth hurt badly, but I put up with it until work was over.|putting up with;holding back;boasting;gratitude
@@ -51,7 +51,7 @@
 断る|A friend invited me to a meal, but I was busy, so I declined.|declined;doubted;relied on;competed
 印象|When we first met, he gave me the impression of being a quiet person.|impression;imagination;influence;phenomenon
 渋滞|The roads were jammed, and I got to the airport an hour late.|traffic jam;concentration;round trip;development
-突然|It had been sunny until now, but suddenly it started pouring.|suddenly;usually;(not) at all;naturally
+突然|It had been sunny until then, but suddenly it started pouring.|suddenly;usually;(not) at all;naturally
 直接|There's something I want to talk about in person, not on the phone.|directly;accurately;(not) at all;at the same time
 期待|Many fans have high hopes for the new player.|expectation;reservation;invitation;commemoration
 集中|The TV is so loud that I can't concentrate on studying.|concentration;cancellation;in common;completion
@@ -68,7 +68,7 @@
 欠点|What are the drawbacks of this car?|points that are not good;points that differ from others;convenient points;new points
 およそ|It takes about twenty minutes to the station.|roughly;only;exactly;at least
 確認|Please confirm the meeting time once more.|check;tell;think about;decide
-学ぶ|My older brother is learning economics at university.|studying;teaching;explaining;worrying about
+学ぶ|My older brother is learning about economics in college.|studying;teaching;explaining;worrying about
 普段|I usually get up at seven.|usually, always;once in a while;recently;next time
 完成|The new station was completed.|was finished;was found;became famous;broke
 努力|He made an effort to pass the exam.|worked hard;worried;panicked;was glad

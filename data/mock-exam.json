@@ -820,7 +820,7 @@
     "戴（帽子）"
    ],
    "options_en": [
-    "put on (shoes, trousers)",
+    "put on (shoes, pants)",
     "put on (a top)",
     "put on (glasses)",
     "put on (a hat)"
@@ -871,7 +871,7 @@
     "ぬいで"
    ],
    "zh": "因為在下雨，要撐傘去。",
-   "en": "It's raining, so I'll go with an umbrella up.",
+   "en": "It's raining, so I'll use an umbrella.",
    "word": {
     "id": "n5_427",
     "kanji": "差す",
@@ -890,7 +890,7 @@
    "options_en": [
     "hold up (an umbrella)",
     "put on (a top)",
-    "put on (shoes, trousers)",
+    "put on (shoes, pants)",
     "take off"
    ]
   },
@@ -1211,7 +1211,7 @@
     "あたま"
    ],
    "zh": "因為感冒，今天向學校請假。",
-   "en": "I caught a cold, so I'm taking today off school.",
+   "en": "I caught a cold, so I'm taking the day off from school.",
    "word": {
     "id": "n5_388",
     "kanji": "風邪",
@@ -1585,7 +1585,7 @@
     "あの店は本を売っています。"
    ],
    "zh": "那家店是蔬果店。",
-   "en": "That shop is a greengrocer's.",
+   "en": "That shop is a greengrocer (a vegetable shop).",
    "word": {
     "id": "n5_142",
     "kanji": "八百屋",
@@ -2549,7 +2549,7 @@
     "しょうち"
    ],
    "zh": "請別客氣，多吃一點。",
-   "en": "Please don't hold back, eat as much as you like.",
+   "en": "Please don't hold back. Eat as much as you like.",
    "word": {
     "id": "n4_099",
     "kanji": "遠慮",
@@ -2651,7 +2651,7 @@
     "とまりました"
    ],
    "zh": "已經習慣日本的生活了嗎？",
-   "en": "Have you got used to life in Japan?",
+   "en": "Have you gotten used to life in Japan yet?",
    "word": {
     "id": "n4_009",
     "kanji": "慣れる",
@@ -2753,7 +2753,7 @@
     "ゆれて"
    ],
    "zh": "突然下雨，衣服淋濕了。",
-   "en": "It suddenly rained and my clothes got wet.",
+   "en": "It suddenly started raining, and my clothes got wet.",
    "word": {
     "id": "n4_014",
     "kanji": "濡れる",
@@ -3010,7 +3010,7 @@
    "options_en": [
     "stayed overnight",
     "changed trains",
-    "moved house",
+    "moved (to a new home)",
     "carried"
    ]
   },
@@ -3246,7 +3246,7 @@
     "點餐、訂購"
    ],
    "options_en": [
-    "discussion, asking advice",
+    "discussion, asking for advice",
     "sightseeing",
     "invitation",
     "an order"
@@ -3452,7 +3452,7 @@
    "options_en": [
     "The teacher said \"Well done\" to Yamada.",
     "The teacher said \"Study more\" to Yamada.",
-    "The teacher said \"Go home soon\" to Yamada.",
+    "The teacher said \"Go home early\" to Yamada.",
     "The teacher said \"Please be careful\" to Yamada."
    ]
   },
@@ -3829,7 +3829,7 @@
     "じっこくひょう"
    ],
    "zh": "在車站看了電車時刻表。",
-   "en": "I looked at the train timetable at the station.",
+   "en": "I looked at the train schedule at the station.",
    "word": {
     "id": "n3_130",
     "kanji": "時刻表",
@@ -4093,7 +4093,7 @@
     "列社"
    ],
    "zh": "列車駛進了月台。",
-   "en": "A train came in to the platform.",
+   "en": "A train arrived at the platform.",
    "word": {
     "id": "n3_222",
     "kanji": "列車",
@@ -4391,7 +4391,7 @@
     "目的"
    ],
    "zh": "這種藥有助眠的效果，所以我睡前會吃。",
-   "en": "This medicine is effective for sleeping well, so I take it before bed.",
+   "en": "This medicine has a good effect on my sleep, so I take it before bed.",
    "word": {
     "id": "n3_654",
     "kanji": "効果",
@@ -4561,7 +4561,7 @@
     "折って"
    ],
    "zh": "電車一開動，月台上的母親就向我揮手。",
-   "en": "When the train started moving, my mother on the platform waved to me.",
+   "en": "When the train started moving, my mother waved to me from the platform.",
    "word": {
     "id": "n3_1274",
     "kanji": "振る",
@@ -4614,7 +4614,7 @@
    "options_en": [
     "lift up",
     "look up at",
-    "finish (a work)",
+    "finish (a task)",
     "say (humble)"
    ]
   },
@@ -4629,7 +4629,7 @@
     "清潔"
    ],
    "zh": "我擅長的科目是數學，總是考得很好。",
-   "en": "My best subject is math, and I always get good marks.",
+   "en": "My best subject is math, and I always get good grades.",
    "word": {
     "id": "n3_1092",
     "kanji": "得意",
@@ -4783,7 +4783,7 @@
    ],
    "options_en": [
     "cross",
-    "close (a deadline)",
+    "close (applications)",
     "betray",
     "divide"
    ]
@@ -5037,7 +5037,7 @@
     "当然"
    ],
    "zh": "剛剛明明還是晴天，卻突然下起大雨。",
-   "en": "It had been sunny until now, but suddenly it started pouring.",
+   "en": "It had been sunny until then, but suddenly it started pouring.",
    "word": {
     "id": "n3_1101",
     "kanji": "突然",
@@ -5547,7 +5547,7 @@
     "心配している"
    ],
    "zh": "哥哥在大學學經濟。",
-   "en": "My older brother is learning economics at university.",
+   "en": "My older brother is learning about economics in college.",
    "word": {
     "id": "n3_1321",
     "kanji": "学ぶ",
