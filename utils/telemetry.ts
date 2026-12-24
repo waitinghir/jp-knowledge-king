@@ -96,6 +96,31 @@ export async function reportQuestion(
   }
 }
 
+/** Report one mock exam question (same table, word_id = the question id). */
+export async function reportMockQuestion(
+  examId: string,
+  q: { id: string; options: string[]; chosen: string | null },
+  lang: Lang,
+  reason: ReportReason,
+): Promise<boolean> {
+  try {
+    const { error } = await supabase.from('question_reports').insert({
+      battle_id: examId,
+      device_id: await getDeviceId(),
+      app_version: APP_VERSION,
+      lang,
+      word_id: q.id,
+      options: q.options,
+      answer: q.options[0],
+      chosen: q.chosen,
+      reason,
+    });
+    return !error;
+  } catch {
+    return false;
+  }
+}
+
 // ── 1.8.0 app events (funnel + daily loop) ─────────────────────────────────
 
 export type AppEvent =
@@ -108,6 +133,7 @@ export type AppEvent =
   | 'reminder_ask_shown'
   | 'reminder_answer'
   | 'reminder_permission'
+  | 'reminder_quiet'
   | 'open_from_push'
   | 'push_delivered'
   | 'missions_completed'
@@ -118,6 +144,14 @@ export type AppEvent =
   | 'tab_view'
   | 'celebration_shown'
   | 'celebration_closed'
+  // 1.8.6: JLPT question and mock exam
+  | 'exam_ask_shown'
+  | 'exam_answer'
+  | 'mock_entry_seen'
+  | 'mock_start'
+  | 'mock_finish'
+  | 'mock_quit'
+  | 'mock_drill'
   | 'today_celebration';
 
 /** Fire-and-forget event log; never throws, never blocks. */

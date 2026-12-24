@@ -17,3 +17,5 @@ jobs:
           python-version: '3.12'
       - name: Validate word bank (zh + en)
         run: python3 scripts/validate_wordbank.py
+      - name: Validate mock exam questions
+        run: python3 scripts/mock_exam/build.py --check

@@ -70,6 +70,8 @@ export interface DailySummary {
   reviewWaiting: number;
   /** day-of-month numbers stamped in the current month */
   stampedDaysThisMonth: number[];
+  /** when the last answer was given (ms), 0 if never — quiet reminders go out at this time of day (1.8.6) */
+  lastPlayedAt: number;
 }
 
 export interface BattleSummary {
@@ -306,6 +308,7 @@ export async function loadDaily(level: WordLevel): Promise<DailySummary> {
     stampedDaysThisMonth: state.stamps
       .filter((s) => s.startsWith(monthPrefix))
       .map((s) => Number(s.slice(8))),
+    lastPlayedAt: words.reduce((m, w) => Math.max(m, w.lastAt ?? 0), 0),
   };
 }
 
@@ -494,6 +497,27 @@ export async function recordBattle(input: {
     daysPracticed: state.days.length,
     stampsThisMonth: state.stamps.filter((d) => d.startsWith(today.slice(0, 8))).length,
   };
+}
+
+/**
+ * A finished mock exam (1.8.6): missed words join the daily review and the day
+ * counts as practised. Missions, mastery and the accuracy that shapes battles
+ * are left alone: exam questions are not battle questions.
+ */
+export async function recordMockExam(missedWordIds: string[]): Promise<void> {
+  const state = await load();
+  const today = localDate();
+  for (const id of missedWordIds) {
+    const st: WordStat = state.words[id] ?? {
+      seen: 0, correct: 0, review: 0, correctDays: 0, lastCorrectDay: '', mastered: false, lastAt: 0,
+    };
+    st.seen++;
+    st.review = 2;
+    st.lastAt = Date.now();
+    state.words[id] = st;
+  }
+  if (!state.days.includes(today)) state.days.push(today);
+  await save(state);
 }
 
 /** Developer helper: wipe all 1.8.0 progress. */

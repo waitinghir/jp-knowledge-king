@@ -1,0 +1,14 @@
+[
+ {"defect":"two answers (context)","type":"context","sentence":"雨が降ってきたので、（　　）家に帰った。","options":["急いで","走って","直接に","共通で"],"zh":"下起雨來，所以趕快回家了。"},
+ {"defect":"homophones, sentence does not decide","type":"write","sentence":"この【やく】はとてもよくできている。","options":["役","訳","焼","薬"],"zh":"這個角色做得很好。"},
+ {"defect":"two answers (paraphrase)","type":"para","sentence":"【突然】、電話が鳴った。","options":["急に","いきなり","やっと","静かに"],"zh":"電話突然響了。"},
+ {"defect":"two correct readings","type":"read","sentence":"【明日】は大事な試験がある。","options":["あした","あす","きのう","あさって"],"zh":"明天有重要的考試。"},
+ {"defect":"sentence far above N3","type":"read","sentence":"彼の怠慢な【態度】には憤りを禁じ得ない。","options":["たいど","だいど","たいと","のうど"],"zh":"對他怠慢的態度感到憤怒不已。"},
+ {"defect":"unnatural Japanese","type":"context","sentence":"私は毎朝、薬を食べて（　　）を直している。","options":["病気","天気","電気","人気"],"zh":"我每天早上吃藥治病。"},
+ {"defect":"distractors are not the same kind of word","type":"context","sentence":"この薬は（　　）がある。","options":["効果","きれいな","走った","とても"],"zh":"這種藥有效果。"},
+ {"defect":"wrong key","type":"para","sentence":"彼は歌が【得意】だ。","options":["下手だ","上手だ","嫌いだ","好きだ"],"zh":"他很會唱歌。"},
+ {"defect":"wrong Chinese translation","type":"context","sentence":"友達との（　　）を破って、怒らせてしまった。","options":["約束","予約","予定","規則"],"zh":"我遵守了和朋友的約定，讓他很高興。"},
+ {"defect":"answer leaked in sentence","type":"context","sentence":"風邪の予防のために、毎日手を洗って（　　）している。","options":["予防","反対","禁止","中止"],"zh":"為了預防感冒，每天洗手來預防。"},
+ {"defect":"far too easy for N3","type":"context","sentence":"のどがかわいたので、水を（　　）。","options":["飲んだ","食べた","読んだ","聞いた"],"zh":"口渴了，所以喝了水。"},
+ {"defect":"two spellings valid","type":"write","sentence":"古い電池を新しいのに【かえた】。","options":["替えた","換えた","買えた","帰えた"],"zh":"把舊電池換成新的。"}
+]

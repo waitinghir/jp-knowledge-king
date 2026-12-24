@@ -7,6 +7,7 @@ import {
   StyleSheet,
   Text,
   View,
+  useWindowDimensions,
 } from 'react-native';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { DEFAULT_WORD_LEVEL, loadPlayerData, loadWordLevel, saveWordLevel } from '../../utils/storage';
@@ -18,6 +19,9 @@ import { themeName } from '../../utils/remoteData';
 import LevelPicker from '../../components/LevelPicker';
 import { logEvent } from '../../utils/telemetry';
 import FlameIcon from '../../components/FlameIcon';
+import ExamAskCard from '../../components/ExamAskCard';
+import MockEntry from '../../components/MockEntry';
+import { loadExamGoal, mockLevelFor, saveExamGoal, shouldAskOnOpen, type ExamGoal } from '../../utils/examGoal';
 import { useDaily } from '../../utils/useDaily';
 
 export default function HomeScreen() {
@@ -26,8 +30,13 @@ export default function HomeScreen() {
   const [player, setPlayer] = useState<PlayerData>(INITIAL_PLAYER_DATA);
   const [wordLevel, setWordLevel] = useState<WordLevel>(DEFAULT_WORD_LEVEL);
   // 1.8.5: the reminder ask moved to the first battle's result screen (app/battle/result.tsx)
+  // 1.8.6: a brand-new player answers the JLPT question (app/welcome.tsx) before seeing this screen
+  const [ready, setReady] = useState(false);
+  // undefined = not loaded yet, null = never answered
+  const [goal, setGoal] = useState<ExamGoal | null | undefined>(undefined);
   useEffect(() => {
     logEvent('home_view');
+    shouldAskOnOpen().then((ask) => (ask ? router.replace('/welcome') : setReady(true)));
   }, []);
 
   const daily = useDaily();
@@ -47,6 +56,7 @@ export default function HomeScreen() {
     useCallback(() => {
       loadPlayerData().then(setPlayer);
       loadWordLevel().then(setWordLevel);
+      loadExamGoal().then(setGoal);
     }, [])
   );
 
@@ -77,13 +87,21 @@ export default function HomeScreen() {
     return () => anim.stop();
   }, [pulse]);
 
+  // One slot below the today card: first the JLPT question, then the mock exam.
+  const played = player.gamesPlayed > 0;
+  const mockLevel = goal === undefined || !played ? null : mockLevelFor(goal, wordLevel);
+  const asking = goal === null && played;
+  const compact = useWindowDimensions().height < 800 && (asking || !!mockLevel);
+
+  if (!ready) return <View style={styles.safe} />;
+
   return (
     <SafeAreaView style={styles.safe}>
-      <View style={styles.container}>
+      <View style={[styles.container, (asking || !!mockLevel) && styles.containerTight, compact && styles.containerCompact]}>
 
         {/* Header */}
         <View style={styles.header}>
-          <Text style={styles.flag}>🇯🇵</Text>
+          {!compact && <Text style={styles.flag}>🇯🇵</Text>}
           <Text style={styles.appName}>{s.appName}</Text>
           <Text style={styles.tagline}>{s.appTagline}</Text>
         </View>
@@ -109,6 +127,17 @@ export default function HomeScreen() {
           </Pressable>
         )}
 
+        {asking && (
+          <ExamAskCard
+            s={s}
+            onAnswer={(g) => {
+              logEvent('exam_answer', { goal: g, where: 'home' });
+              saveExamGoal(g);
+              setGoal(g);
+            }}
+          />
+        )}
+        {mockLevel && <MockEntry level={mockLevel} where="home" s={s} />}
 
         {/* Level picker: swipe along あ → ア → N5 … N2 → 生活 → 全部 */}
         <LevelPicker
@@ -159,6 +188,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 28,
     gap: 32,
   },
+  // with the JLPT card or mock exam entry on screen; compact = small phones
+  containerTight: { gap: 22 },
+  containerCompact: { gap: 14 },
 
   // Header
   header: { alignItems: 'center', gap: 6 },

@@ -1,0 +1,12 @@
+[
+ {"level":"N5","defect":"two answers (context)","type":"context","sentence":"きのう、デパートで新しいくつを（　　）。","options":["かいました","みました","のみました","ねました"],"options_zh":["買了","看了","喝了","睡了"],"zh":"昨天在百貨公司買了新鞋。"},
+ {"level":"N5","defect":"wrong key","type":"read","sentence":"来月の【二十日】に国へ帰ります。","options":["にじゅうにち","はつか","ふつか","はたち"],"zh":"下個月二十號要回國。"},
+ {"level":"N5","defect":"unnatural Japanese","type":"context","sentence":"寒いですから、ぼうしを（　　）ください。","options":["きて","はいて","しめて","さして"],"options_zh":["穿（上衣）","穿（鞋、褲）","繫","撐（傘）"],"zh":"因為很冷，請戴帽子。"},
+ {"level":"N5","defect":"sentence far above the level","type":"read","sentence":"景気の低迷により、多くの【会社】が倒産に追い込まれた。","options":["かいしゃ","がいしゃ","かいじゃ","かいさ"],"zh":"由於景氣低迷，許多公司被迫倒閉。"},
+ {"level":"N5","defect":"wrong translation","type":"write","sentence":"妹は【あかい】ぼうしが好きです。","options":["赤い","青い","走い","起い"],"zh":"妹妹喜歡藍色的帽子。"},
+ {"level":"N4","defect":"two answers (context)","type":"context","sentence":"この問題は（　　）ので、だれも答えられませんでした。","options":["むずかしかった","ふくざつだった","うれしかった","ねむかった"],"options_zh":["困難","複雜","開心","想睡"],"zh":"這個問題很難，沒有人答得出來。"},
+ {"level":"N4","defect":"two answers (paraphrase)","type":"para","sentence":"【この仕事はかんたんです。】","options":["この仕事はやさしいです。","この仕事はむずかしくないです。","この仕事はたいへんです。","この仕事はいそがしいです。"],"options_zh":["這份工作很容易。","這份工作不難。","這份工作很辛苦。","這份工作很忙。"],"zh":"這份工作很簡單。"},
+ {"level":"N4","defect":"distractors are not the same kind of word","type":"context","sentence":"駅で友だちを一時間（　　）。","options":["待ちました","しずかな","りんご","とても"],"options_zh":["等了","安靜的","蘋果","非常"],"zh":"在車站等了朋友一個小時。"},
+ {"level":"N4","defect":"answer is given away in the sentence","type":"para","sentence":"【熱心に、つまり一生懸命に勉強しています。】","options":["一生懸命に勉強しています。","ときどき勉強しています。","一人で勉強しています。","あまり勉強していません。"],"options_zh":["拼命地讀書。","有時候讀書。","一個人讀書。","不太讀書。"],"zh":"很認真地讀書。"},
+ {"level":"N4","defect":"homophones, sentence does not decide","type":"write","sentence":"これは【かみ】です。","options":["紙","髪","神","加味"],"zh":"這是紙。"}
+]

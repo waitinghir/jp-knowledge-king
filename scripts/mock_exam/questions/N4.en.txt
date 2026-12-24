@@ -1,0 +1,79 @@
+[read]
+準備|I'm getting ready for the party.
+経験|I have experience working abroad.
+文化|I'm interested in foreign cultures.
+景色|The view from the top of the mountain was wonderful.
+受付|Please write your name at the reception desk.
+集まる|Please gather in front of the station at eight.
+値段|Please tell me the price of this bag.
+台風|The trains stopped because of the typhoon.
+自由|You are free to write about anything in the essay.
+特別|Today is a special day for me.
+届ける|The shop staff delivered the package to my home.
+歴史|I'm studying the history of Japan.
+必要|I bought the things I need for the trip.
+工場|My father works at a car factory.
+笑う|Everyone is laughing happily.
+動く|This clock isn't working.
+産業|I looked into the industries of this town.
+屋上|I went up to the roof of the building.
+祖母|My grandmother turns ninety this year.
+説明|The teacher explained how to use it.
+都合|Saturday isn't convenient for me.
+
+[write]
+予約|I made a reservation at a restaurant.
+運ぶ|I carried the chair up to the second floor.
+調べる|I looked up the meaning of the word in a dictionary.
+交通|Transportation in this town is convenient.
+安全|This is a park where children can play safely.
+急ぐ|There's no time, so please hurry.
+世界|I want to visit many countries around the world.
+教育|Children's education is important.
+始める|Well then, let's begin the meeting.
+事故|There was an accident on this road yesterday.
+意見|Please let me hear everyone's opinions.
+医学|My older brother studies medicine at university.
+森|I saw a small bird in the forest.
+習慣|I want to get into the habit of waking up early.
+試合|I have an important match next week.
+
+[context]
+間に合う|I ran, so I made it in time for the train.|made it in time;was delivered;was found;continued
+遠慮|Please don't hold back, eat as much as you like.|holding back;contact;reservation;consent
+片付ける|The desk is messy, so please tidy it up.|tidy up;compare;raise (a child);tell
+迷惑|If you call late at night, you'll be a bother.|a bother;boredom;a pity;complicated
+慣れる|Have you got used to life in Japan?|got used to;touched;was enough;stayed overnight
+お釣り|I paid 1,000 yen and got 200 yen in change.|change (money);a thank-you gift;a souvenir;a congratulatory gift
+約束|I had made plans to meet a friend, but I forgot.|a promise, plans;an introduction;a greeting;showing around
+濡れる|It suddenly rained and my clothes got wet.|got wet;broke (glass);snapped;shook
+故障|The elevator is out of order, so please use the stairs.|breakdown;departure;caution;a quarrel
+沸かす|I'd like some tea, so please boil some water.|boil;bake, grill;dry;break
+なるべく|There's an important meeting tomorrow, so please come as early as possible.|as much as possible;quite;usually;(not) easily
+全然|This question is hard; I don't understand it at all.|(not) at all;by all means;a while ago;finally
+ぜひ|Please do come and visit us sometime.|by all means;at last;almost;completely
+やっと|After I waited three hours, the bus finally came.|finally;if;(not) at all;as much as possible
+泊まる|I stayed at an old inn in Kyoto for three days.|stayed overnight;changed trains;moved house;carried
+捨てる|Please don't throw trash away here. The trash can is over there.|don't throw away;don't pick up;don't wrap;don't decorate
+丁寧|I can't read the writing. Please write more neatly.|neatly, carefully;safely;specially;in a complicated way
+お見舞い|I went to visit a friend who is in the hospital.|visiting a sick person;a festival;cherry-blossom viewing;a greeting
+拾う|I found a wallet on the street, so I took it to a police box.|picked up;threw away;sold;decorated
+痩せる|I exercised every day, so I lost three kilos.|lost weight;burned;broke;shook
+続ける|Even if work is busy, I plan to keep studying Japanese.|continue;deliver;make a mistake;find
+相談|I talked with my parents about studying abroad.|discussion, asking advice;sightseeing;invitation;an order
+機会|At work I don't have many chances to talk with Japanese people.|a chance;convenience;a hobby;daily life
+叱る|I was talking with a friend in class and got scolded by the teacher.|was scolded;was praised;was stepped on;was robbed
+
+[para]
+留守|My father is out now.|My father is not at home now.;My father is busy now.;My father is sleeping now.;My father is taking time off work now.
+謝る|Tanaka apologized to the teacher.|Tanaka said "I'm sorry" to the teacher.;Tanaka said "Thank you" to the teacher.;Tanaka said "Congratulations" to the teacher.;Tanaka said "Goodbye" to the teacher.
+込む|This bus is crowded.|There are many people on this bus.;There are few people on this bus.;This bus is running late.;This bus is fast.
+褒める|The teacher praised Yamada.|The teacher said "Well done" to Yamada.;The teacher said "Study more" to Yamada.;The teacher said "Go home soon" to Yamada.;The teacher said "Please be careful" to Yamada.
+寝坊|I overslept this morning.|I got up late this morning.;I got up early this morning.;I was very sleepy this morning.;I rested in my room this morning.
+以内|I'll be back within an hour.|I'll be back before an hour has passed.;I'll be back after an hour has passed.;I came back an hour ago.;I'll come back for just an hour.
+遅れる|I was late for the meeting.|I arrived after the meeting had started.;I arrived before the meeting started.;I forgot there was a meeting.;I got the day of the meeting wrong.
+危険|It's dangerous to swim in this river.|Swimming in this river is not safe.;Swimming in this river is difficult.;Swimming in this river is fun.;Swimming in this river is embarrassing.
+誘う|I invited a friend to a meal.|I said to my friend, "Would you like to eat together?";I said to my friend, "What did you eat?";I said to my friend, "Please eat a lot.";I said to my friend, "Have you eaten already?"
+増える|The population of this town is growing.|More people are living in this town.;Fewer people are living in this town.;Fewer people are coming to this town.;The people working in this town are getting younger.
+乗り換える|I changed trains at Shinjuku.|I got off the train at Shinjuku and got on another one.;I got off the train at Shinjuku and walked home.;I got on the train at Shinjuku and got off at Tokyo.;I waited for the train at Shinjuku and met a friend.
+世話|My mother takes care of the dog every day.|My mother feeds and walks the dog every day.;My mother takes photos and draws pictures of the dog every day.;My mother reads books about dogs and watches TV every day.;My mother talks about dogs and sings songs every day.
