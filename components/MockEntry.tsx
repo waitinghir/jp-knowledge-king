@@ -12,15 +12,15 @@ interface Props {
   s: Strings;
 }
 
-/** The way into the mock exam, on the home screen and under a battle's result. */
+/** The way into the mock exam, on the home screen and on a battle's result page. */
 export default function MockEntry({ level, where, s }: Props) {
   const router = useRouter();
   const [done, setDone] = useState<{ count: number; best: number } | null>(null);
 
   const card = useRef<View>(null);
 
-  // "Seen" = really on screen: under a battle's result it sits below the question
-  // list, and most players never scroll that far.
+  // "Seen" = really on screen, not just rendered: on a small phone or a long
+  // result page it can start below the fold.
   useEffect(() => {
     const timer = setInterval(() => {
       card.current?.measureInWindow((_x, y, _w, h) => {
