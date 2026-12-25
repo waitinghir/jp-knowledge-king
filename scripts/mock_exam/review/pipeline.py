@@ -1,5 +1,6 @@
 """AI review of sentence questions.
   pipeline.py make  OUTDIR N5 N4 context_n3_012 ... [--planted] [--calib]   levels and/or single item ids; writes the papers (ROLES.md says who reads which)
+                                         or @FILE with one item id per line (split big batches: 130-150 items per paper)
   pipeline.py score OUTDIR               combine results/*.tsv into a verdict per question
 Planted questions have known defects: they measure whether the reviewers catch bad items."""
 import json
@@ -44,10 +45,12 @@ def mechanical(q, words):
 
 def make(out, picks, planted, calib):
     rnd = random.Random(7)
+    picks = [y for x in picks for y in (open(x[1:], encoding='utf-8').read().split() if x[0] == '@' else [x])]
     qs = [dict(q, src=q['id'], level=lv) for lv, items in load(f'{DATA}/mock-exam.json').items() for q in items if lv in picks or q['id'] in picks]
     if planted:
-        bad = (load(f'{HERE}/planted.json') if 'N3' in picks else []) + (load(f'{HERE}/planted_n5n4.json') if {'N5', 'N4'} & set(picks) else [])
-        qs += [dict(q, src=f'planted_{i:02}', level=q.get('level', 'N3')) for i, q in enumerate(bad, 1)]
+        bad = [dict(q, level=q.get('level', 'N3')) for f in ('planted', 'planted_n5n4') for q in load(f'{HERE}/{f}.json')]
+        here = {q['level'] for q in qs}
+        qs += [dict(q, src=f'planted_{i:02}') for i, q in enumerate(bad, 1) if q['level'] in here]
     if calib:
         qs += [dict(q, src=f'calib_{i:02}', level='N3') for i, q in enumerate(load(f'{HERE}/calibration.json'), 1)]
     rnd.shuffle(qs)

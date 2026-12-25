@@ -17,3 +17,14 @@
 - Roles: two bilingual teachers (half each, with the Japanese) and one American copy editor (English only). All 12 planted errors caught.
 - No real item had a wrong meaning. 19 were reworded: British usage (timetable, trousers, good marks, off school, have got used to) and stiff sentences copied from the Japanese word order.
 - Write American English, and keep the tested word visible in the translation.
+
+## Third run (2026-12-25, 812 new items: N5 252, N4 288, N3 272; six papers, 37 reviewers)
+- Every planted defect in the Japanese papers was caught (translation errors as FIX). English: 29 of 30; the one missed was "two" changed to "three". 726 of 812 real items had no blocking flag in the first round.
+- 66 items were changed and reviewed again by six fresh reviewers: 63 passed, all 22 planted defects caught. One more distractor was replaced after that (とても in とてもおもしろくない). Kept on purpose: 咲く and 困る, only called easy for N4.
+- Weak flags were read one by one and kept when only one native reader could stretch a second answer, or when the only problem was a sure guess without the sentence.
+- Most second answers were a distractor that also fits the story, not a synonym: 湖が（浅い）から泳がない, 花が（ひらきます）, 荷物が（おくれました）, 家で（ぼんやり）過ごす, 朝まで（しっかり）眠った. Test every distractor by telling a story in which it is true; if that takes one step, replace it.
+- Transitive pairs (決まる/決める, 壊す/壊れる) need を or が in the sentence, never は or a bare て-clause.
+- Real words with the same reading or meaning still slip in: 科長 for 課長, 成品 for 製品, うみ for 湖.
+- The bank level is not the exam level: 計画, 運転, 空気, 安心, 研究, 入院, 人気 are too easy for N3; 引退, 覚悟, 直ちに too hard; 泥棒 (kanji), 正確, 退屈, 信じる too hard for N4.
+- N5/N4 para is still guessed most of the time without the sentence (N5 29 of 36): wrong options need to be as ordinary as the right one.
+- English: do not copy the Japanese (used to ... before, good use of our important time), avoid he/she/ma'am when the Japanese does not say, avoid British words (greengrocer, eyes tested).
