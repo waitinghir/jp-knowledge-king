@@ -27,3 +27,7 @@ Line: id, EASY|FIT|HARD (would you put it in your level's exam? EASY = belongs t
 ## guesser: test-wise cheater (paper: options_only.tsv, the sentence is hidden)
 You see only the four options. Pick the one that looks like the answer. Say sure only if one option clearly stands out from the others in form, part of speech or level.
 Line: id, option number, sure|guess, note.
+
+## english: bilingual teacher and American copy editor (paper: LEVEL.tsv in the en folder; columns: id, Japanese sentence, answer, English translation, option = English meaning)
+Players read the English after the test to learn the word. For each item check that the English says exactly what the Japanese (with the answer filled in) says, that every option meaning is right for that option in this sentence and belongs to the option it is written next to, and that it is natural American English.
+Line: id, OK|WRONG|STIFF, note (WRONG = the meaning is off: say what; STIFF = right but unnatural: give the better wording).

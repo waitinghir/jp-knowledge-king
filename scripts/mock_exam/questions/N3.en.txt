@@ -15,6 +15,70 @@
 参加|I plan to take part in next week's tournament.
 過去|It's better to forget the past now.
 戦う|The team fought to the very end without giving up.
+方法|Is there a good way to memorize kanji?
+様子|My child is acting differently from usual.
+全体|We decided to discuss this problem as a whole class.
+責任|You should take responsibility for what you have done.
+協力|Let's all work together and finish this quickly.
+成功|The experiment failed many times, but it finally succeeded.
+失敗|Even if you fail once, you can just try again.
+提案|I proposed a new plan at the meeting.
+報告|I reported to my teacher on what I had looked into.
+喜ぶ|My grandmother was delighted when I gave her a present.
+緊張|I always get nervous when I speak in front of a lot of people.
+出身|I'm originally from Hokkaido.
+不安|It's my first trip abroad, so I'm a little anxious.
+政府|The government announced a new system.
+環境|Children need a quiet environment.
+解決|We solved the problem by talking it over.
+影響|Flights were grounded because of the typhoon.
+変化|This town has changed a lot in ten years.
+増加|The number of foreign tourists is increasing.
+気候|This region has a pleasant climate all year round.
+自然|There is still a lot of nature left in this village.
+植物|This plant grows even without much water.
+海岸|I took a walk along the coast early in the morning.
+検査|I had my eyes examined at the hospital.
+表情|My mother had a worried expression on her face.
+体重|I've been gaining weight lately, and it's bothering me.
+往復|It takes forty minutes to get to the station and back.
+方向|I ended up walking in the opposite direction from the station.
+距離|The distance from my house to the office is five kilometers.
+知識|He has a wealth of knowledge about history.
+理解|I understood the teacher's explanation well.
+服装|Please come tomorrow in clothes that are easy to move in.
+調査|They are investigating the cause of the accident.
+発表|The exam results will be announced next week.
+合格|My older sister passed the exam on her first try.
+能力|I want a job where I can make use of my abilities.
+基礎|The basics are important in learning a foreign language.
+相手|Our opponent in the next match is very strong.
+伝統|This festival has a three-hundred-year tradition.
+流行|Bright-colored clothes are in fashion this year.
+広告|I found out about this store from an ad in the newspaper.
+記事|I read an article about earthquakes in the newspaper.
+条件|This company has good working conditions.
+禁止|Taking photos here is prohibited.
+目標|My goal this year is to keep a diary every day.
+汗|I got sweaty from running.
+煙|White smoke is coming out of the window.
+転ぶ|I fell on a snowy road and hurt my leg.
+幸せ|I am happiest when I am with my family.
+材料|I went to buy the ingredients for curry.
+商品|Everything in this store is 100 yen.
+道路|They are doing construction on the road in front of my house.
+地球|The earth revolves around the sun.
+涙|I watched the movie and couldn't stop crying.
+悩む|I'm struggling to decide which university to go to.
+夫婦|A young married couple lives next door.
+修理|I had my broken bicycle repaired.
+成績|I studied hard, and my grades went up.
+暗記|I memorized as many as a hundred words.
+預ける|I left my luggage at the hotel's front desk.
+現れる|He didn't show up even after the time we had agreed on.
+意外|The exam was surprisingly easy.
+移動|I moved the desk to the next room.
+以前|I used to live in this town.
 
 [write]
 列車|A train arrived at the platform.
@@ -29,6 +93,54 @@
 想像|I tried to imagine myself ten years from now.
 命令|On the president's orders, I'm going to be sent overseas.
 情報|I gathered information about the country before the trip.
+住民|This town has about three thousand residents.
+結果|I saw the result of the game on TV.
+実際|It's more beautiful in real life than in the photo.
+進む|The construction is moving along as planned.
+減る|The population of this village is getting smaller every year.
+温度|Please lower the room temperature a little.
+製品|This company's products sell well.
+土地|Land near the station is expensive.
+費用|The trip cost 50,000 yen in all.
+到着|The plane arrived earlier than scheduled.
+発車|The bus will be departing shortly.
+留学|I'm planning to study in Canada next year.
+放送|That program is broadcast every Monday.
+話題|Everyone is talking about this movie right now.
+販売|These tickets are sold at the station.
+笑顔|Seeing her smile cheers me up.
+数える|I counted the apples in the box.
+教科書|Please open your textbook to page thirty.
+無料|Children six and under get in free.
+食品|Food is sold on the first basement floor.
+海外|He has worked overseas.
+頭痛|I've had a headache since morning, so I took some medicine.
+苦しい|I ate too much, and my stomach is uncomfortably full.
+給料|I get paid on the 25th of every month.
+作業|If the three of us work on it, we'll be done in no time.
+単語|I learn ten new words every day.
+進学|After high school, I want to go on to university.
+黒板|The teacher wrote a kanji on the blackboard.
+位置|I checked the location of the station on the map.
+市場|I went to the market early in the morning to buy fish.
+印刷|I printed my New Year's cards at home.
+動かす|It's too heavy for one person to move.
+移す|I moved the refrigerator into the next room.
+売れる|This game is selling very well right now.
+開始|The exam will begin at nine o'clock.
+外出|It was raining hard, so I decided not to go out.
+係|Please ask the person in charge at the reception desk.
+確実|This way, we'll definitely be on time.
+学習|I bought a desk for my child to study at.
+帰宅|My father comes home around eight every night.
+基本|Let's start by practicing the basics.
+希望|He hopes to work overseas.
+機械|Please show me how to use this machine.
+記入|Please fill in your name and address on this form.
+疑問|After hearing his explanation, I still had one question.
+選手|He is a famous soccer player.
+平均|The class average on the test was seventy points.
+首都|The capital of France is Paris.
 
 [context]
 がっかり|The trip I had been looking forward to was canceled, and I was disappointed.|disappointed;carelessly;refreshed;clearly
@@ -59,6 +171,118 @@
 経つ|Five years have already passed since I came to Japan.|passed (time);passed through;moved;crossed
 励ます|I was crying after losing the match, and an older teammate encouraged me, saying "You'll win next time."|encourage;refuse;doubt;scold
 面倒|Cooking every day is a hassle, so I often eat out.|a hassle;good at;enthusiastic;thriving
+確かめる|Before going out, I checked once more whether I had turned off the gas.|checked;put together;recommended;gazed at
+申し込む|If you would like to come to the party, please sign up by Friday.|sign up;jump in;feel down;cut in line
+認める|He admitted that he had been wrong and apologized.|admit;demand;blame;recommend
+期限|This book is due tomorrow, so let's go return it today.|deadline;season, time;period;time of day
+実現|My childhood dream came true, and I was able to become a doctor.|coming true;discovery;expression;appearance
+満足|I'm happy when customers go home satisfied with the food.|satisfaction;stability;cheering on;completion
+後悔|I regret not studying more when I was young.|regret;opposition;holding back;putting up with
+信頼|He always keeps his promises, so everyone trusts him.|trust;sympathy;attention;criticism
+自信|I practiced a lot, so I'm confident about the next game.|confidence;boasting;freedom;oneself
+賛成|I think Tanaka-san's idea is very good, so I'm in favor of it.|in favor;against;regrettable;good at
+回復|I took some medicine and slept well, and now I've completely recovered.|recovery;round trip;rotation;reflecting on oneself
+食欲|The hot days continued, I lost my appetite, and I ended up losing a little weight.|appetite;food product;meal;dining table
+尊敬|I respect my grandfather, who is kind to everyone.|respect;prediction;being moved;expectation
+誤解|I didn't mean it that way, but my friend misunderstood me.|misunderstanding;understanding;solution;explanation
+許す|I apologized again and again, but she still won't forgive me.|forgive;scold;doubt;dislike
+支える|My family supported me the whole time I was sick.|support;count;remember;catch
+頼る|You're an adult now, so live on your own without relying on your parents.|not rely on;not go;not be inferior;not get angry
+親しい|He and I have been close since we were kids, so we can talk about anything.|close, friendly;strict;poor;intense
+割合|This class has a higher percentage of girls than boys.|proportion;case;condition;convenience
+義務|Paying taxes is a citizen's duty.|duty;freedom;right;habit
+役割|In our group, my role is to pull everyone's opinions together.|role;proportion;order, turn;sample
+握手|After the match, the two players firmly shook hands.|handshake;signal;toast;applause
+隠す|I hid the test under my desk so my mother wouldn't find it.|hid;spent (time);forgave;expressed
+腐る|I left the meat in a hot room, and it went bad.|go bad, rot;decrease;freeze;cloud over
+癖|My younger brother has a habit of scratching his head when he doesn't know what to do.|habit;wound;dream;role
+両替|I exchanged Japanese yen for dollars at the airport.|currency exchange;taking turns;change;quotation
+香り|This flower has a lovely scent.|scent;light;decoration;lamp light
+迷子|A child got lost in the department store and was crying, looking for his mother.|lost child;being out;absorbed;naked
+燃える|Old wooden houses burn down quickly when there's a fire.|burn;get cold;increase;plant
+凍る|It was so cold this morning that the pond had frozen over.|freeze;rot;be left over;fold
+診察|The doctor examined me, looking at my throat and taking my temperature.|medical examination;observation;police;sightseeing
+勇気|It takes courage to talk to a stranger.|courage;seriousness;weather;popularity
+感動|I was so moved by the final scene of this novel that I cried.|being moved;gratitude;activity;action
+裏切る|A friend I trusted told my secret, and I felt betrayed.|be betrayed;be helped;be praised;be invited
+就職|My older brother graduated from university and got a job at a bank.|getting a job;going on to higher education;school entrance;leaving the hospital
+配達|This store delivers what you buy to your home.|delivery;passing through;development;guiding
+飽きる|It's the same food every day, so I'm sick of it.|get tired of;get up;live;run out
+当たる|The ball my younger brother threw hit the window, and the glass broke.|hit;touch;sit;turn
+扱う|This breaks easily, so please handle it carefully.|handle;pay;learn;get lost
+跡|There were tracks in the snow where someone had walked.|track, mark;shape;shadow;line
+表す|This word is used to express gratitude.|express;appear;look for;correct
+息|How many seconds can you hold your breath underwater?|breath;voice;sweat;sound
+維持|I walk every day to maintain my health.|maintaining;support;instructions;movement
+意識|I hit my head hard and was unconscious for a while.|consciousness;knowledge;common sense;recognition
+異常|This summer was abnormally hot, with some days over 40 degrees.|abnormal;normal;more than;ordinary
+依頼|The company asked a famous artist to do the picture for its poster.|request, commission;trust;since;forecast
+訓練|At school, we had a drill on how to escape safely in an earthquake.|drill, training;manufacturing;publication;debt
+失う|We're collecting money for people who lost their homes in the fire.|lost;saved;doubted;paid
+奪う|The criminal robbed the clerk of the money and ran away.|snatch, rob;save;hand out;count
+演奏|My older sister played the piano at the concert.|musical performance;acting;speech;appearing (in a show)
+追い付く|I ran and finally caught up with my friend, who had left ahead of me.|caught up;calmed down;noticed;came up with
+穏やか|There's no wind today, and the sea is very calm.|calm;vivid;rich;certain
+思い出|I have many happy childhood memories of this town.|memories;idea;wish;sudden idea
+中止|Today's game was called off because of heavy rain.|cancellation;passage;occupation;improvement
+隠れる|When a stranger comes, the cat hides under the bed.|hide;get used to;touch;fall over
+囲む|We all gathered around the teacher and took a photo.|surround;advance;fly;step on
+稼ぐ|I work at night, too, to earn money to study abroad.|earn;prevent;swim;pour
+記憶|I hit my head, so I have no memory at all of what happened during the accident.|memory;filling in;article;commemoration
+効く|This medicine works well for headaches, so try taking it.|be effective;arrive;stick;open
+機嫌|My father has been in a bad mood since this morning and won't talk to anyone.|mood;deadline;personality;climate
+器用|She is good with her hands and makes little dolls beautifully.|skillful with one's hands;suitable;advantageous;rapid
+繰り返す|Let's write it down so we don't repeat the same mistake.|not repeat;not take back;not turn away;not talk back
+加える|The soup was bland, so I added a little salt.|added;conveyed;held;caught
+詳しい|Tanaka-san knows the most about this machine, so let's ask.|knowledgeable, detailed;close;correct;intense
+交換|I exchanged presents with my friends at the party.|exchange;change (of plan);interaction;switchover
+合計|If you add up the prices of the three items, it comes to 5,000 yen in total.|total;average;design;statistics
+公平|I divided the cake fairly so there wouldn't be a fight.|fair;peace;horizontal;unconcerned
+避ける|We left early in the morning to avoid the hours when the roads are crowded.|avoid;attach;receive;help
+参考|I used this book as a reference when I wrote my report.|reference;participation;consideration;thinking
+支払う|You can also pay for your purchases by card.|pay;discuss;go out with;suit
+順番|If you are buying a ticket, please stand in line and wait your turn.|turn, order;taking turns;scene;program
+常識|Washing your hands before a meal is common sense.|common sense;knowledge;consciousness;organization
+冗談|He is always telling jokes and making everyone laugh.|joke;consultation;complaint;thanks
+推薦|The book my teacher recommended was very interesting.|recommendation;prevention;holding back;invitation
+救う|The doctor saved the life of a person injured in the accident.|saved;lost;learned;washed
+整理|I deleted the e-mails I didn't need and organized my mailbox.|organizing;repair;geography;cooking
+設備|This hotel is new and has all the facilities, such as a pool.|facilities;preparation;maintenance;defense
+備える|I bought water and food to be ready for an earthquake.|prepare for;add;change;support
+黙る|When he was asked something awkward, he fell silent.|fall silent;be in a photo;be left over;gain weight
+試す|Before buying the new shoes, I tried them on.|try out;erase;lend;push
+調子|The engine isn't running well, and the car sometimes stops.|condition;deadline;rhythm;appearance
+積もる|The snow that has been falling since last night has piled up to thirty centimeters.|piled up;returned;clouded over;was in trouble
+提出|Please hand in your homework before class starts tomorrow.|handing in;going out;entering a competition;export
+通り過ぎる|I was lost in thought and walked right past my friend's house.|pass by;work too much;eat too much;say too much
+流れる|A big river runs through the middle of this town.|flow;be apart;be broken;be dirty
+納得|Even after hearing the reason, I just couldn't accept it.|being convinced;preparation;success;good at
+怠ける|Stop being lazy and hurry up and do your homework.|be lazy;help;avoid;divide
+似合う|That red sweater looks good on you.|suit;be in time;go out with;discuss
+苦手|I can't handle spicy food, so I can only eat mild curry.|not good with;good at;absorbed in;satisfied
+握る|The child gripped his mother's hand tightly and wouldn't let go.|grip;cut;tear;hand out
+残す|I was so full that I left half of my rice.|leave;try;move;correct
+激しい|It rained so hard last night that the sound on the window woke me up.|violent, heavy;close;detailed;equal
+外す|It was hot, so I undid one of my shirt buttons.|undid;dropped;knocked over;returned
+引っ張る|The child tugged at my clothes and said, "Buy me that."|pull;take on;move (house);draw out
+無事|I was worried because of the typhoon, but my whole family was safe.|safe;impossible;free of charge;ignoring
+不足|When you don't get enough sleep, you start to feel unwell.|lack;dissatisfaction;disadvantage;inconvenience
+震える|It was so cold outside that I was shivering.|shivered;counted;burned;disappeared
+雰囲気|This place is quiet and has a relaxed atmosphere.|atmosphere;electricity;business conditions;weather
+任せる|This job is too hard for a newcomer, so I plan to leave it to someone with experience.|entrust;finish;match;inform
+魅力|The charm of this town is its beautiful sea and delicious fish.|charm;physical strength;ability;effort
+夢中|My younger brother is so absorbed in his game that he doesn't notice when you call his name.|absorbed;center;in one's heart;concentration
+破る|He broke his promise and told someone else the secret.|break;grip;hand out;keep
+優勝|Our team won every game and took the championship.|winning the championship;excellence;passing (a test);injury
+譲る|I gave up my seat to an elderly person on the train.|gave up, yielded;tore;gripped;handled
+酔う|My father can't hold his liquor; he gets drunk on one glass of beer.|get drunk;get lost;invite;celebrate
+分ける|Please separate your trash into burnable and non-burnable when you put it out.|separate;avoid;attach;open
+ぐっすり|I was tired yesterday, so I slept soundly until morning.|(sleep) soundly;refreshed;carelessly;packed tightly
+じっと|If you move, the photo won't come out well, so please hold still.|still, motionless;surely;finally;gently
+そっくり|Those two look exactly alike, so I always mix them up.|exactly alike;slowly;surprised;refreshing
+のんびり|On my days off, I want to take it easy at home without going anywhere.|leisurely;exactly, perfectly;clearly;unexpectedly (meeting)
+ますます|It's winter now, and it will probably get colder and colder.|more and more;quite, not easily;going to the trouble;so-so
+わざと|My older brother lost the game on purpose to make our little brother happy.|on purpose;going to the trouble;by chance;carelessly
 
 [para]
 混雑|The morning train was very crowded.|there were many people;it was running late;it was noisy;it was hot
@@ -73,3 +297,51 @@
 完成|The new station was completed.|was finished;was found;became famous;broke
 努力|He made an effort to pass the exam.|worked hard;worried;panicked;was glad
 得る|I obtained the president's permission.|received;turned down;looked for;forgot
+済ませる|I finished my homework and then went out to play.|finish;help with;show;collect
+改善|The company improved its working environment.|made better;looked into;showed;protected
+到着|The package arrived yesterday.|got here;sent;went missing;delivered
+明らか|It is obvious that he is lying.|is clear;is rare;is a pity;is wrong
+辺り|There are many good restaurants around here.|nearby area;street;building;market
+誤り|There are two errors in this sentence.|mistakes;questions;kanji;meanings
+新た|The company announced a fresh plan.|new;detailed;big;special
+暮らす|My grandmother lives by herself.|is living (one's daily life);is working;is traveling;is taking a walk
+延期|The game was postponed because of rain.|moved to another day;canceled;suddenly started;ended partway through
+幼い|I often played in this park when I was a small child.|little;young;busy;energetic
+開始|The meeting commenced at ten o'clock.|began;ended;was decided;changed
+快適|This room is very comfortable.|pleasant to be in;inexpensive;sunny;with a good view
+決定|The date of the trip has been finalized.|was decided;changed;drew near;passed
+困難|Carrying out this plan will be hard.|difficult;easy;important;dangerous
+様々|People from various countries live in this town.|many different;faraway;nearby;wealthy
+重要|Today's meeting is very important.|matters a lot;long;complicated;boring
+手段|Is there any other means of getting to the hospital?|way;time;reason;place
+順調|My new job is going smoothly.|going well;very busy;a little boring;still unfamiliar
+使用|This room is currently in use.|is being used;is closed;can be rented;is being cleaned
+常に|He has a book with him at all times.|always;occasionally;several;with care
+全て|Every bit of the work is done.|all;finally;half;early
+優れる|This is an outstanding piece of work.|good;old;famous;rare
+少しも|I wasn't the least bit surprised to hear the news.|at all;very much;that much;nobody
+先日|I saw my teacher the other day.|recently, not long ago;just now;last night;a very long time ago
+多少|He understands Japanese to some extent.|a little;well;all of it;already
+近頃|I haven't been sleeping well these days.|recently;since yesterday;sometimes;during summer
+不平|He is always grumbling.|complaints;jokes;lies;opinions
+再び|He came back to Japan again.|once more;at last;alone;suddenly
+約|There were approximately five hundred people in the hall.|about;in all;at least;exactly
+愉快|It was a really delightful day.|fun;busy;quiet;tough
+利口|This dog is very smart.|intelligent;big;strong;a fast runner
+僅か|It's a mere five minutes to the station on foot.|only;about;exactly;always
+価格|I want to know the price of this car.|cost;name;weight;color
+同僚|I had dinner with a coworker yesterday.|someone from the same company;someone from the same school;someone from the same household;someone from the same country
+たびたび|He is frequently late for meetings.|many times;once in a while;a little;considerably
+きつい|This job is very demanding.|tough;fun;easy;important
+たまたま|I happened to meet my teacher at the station.|by chance;for the first time in a while;again;a little while ago
+黙る|He kept silent the whole time.|didn't say anything;didn't eat anything;didn't know anything;didn't do anything
+独身|My older brother is still single.|not married;not working;not graduated;not back
+帰宅|My father returned home at ten.|came back to the house;left the office;made a phone call;slept in his room
+休暇|I'm planning to take a week's vacation next month.|time off;class;reservation;order
+修正|I revised my essay after my teacher told me to.|corrected;read;handed in;wrote
+衝突|Two cars collided at the intersection.|crashed into each other;stopped;turned;passed each other
+訪問|I'm going to pay a visit to my professor's home next week.|call on;look for;clean;introduce
+正午|The meeting ended at noon.|twelve in the daytime;twelve at night;three in the afternoon;ten in the morning
+おしゃべり|I was chatting in class and got scolded by the teacher.|talking;sleeping;eating;playing
+やがて|The rain will stop before long.|in a while;all the time;definitely;suddenly
+一層|The wind grew even stronger.|more;a little;suddenly;again

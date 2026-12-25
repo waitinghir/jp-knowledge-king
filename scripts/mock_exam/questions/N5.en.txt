@@ -20,6 +20,90 @@
 名前|Please write your name here.
 古い|This watch is old, but it's a good one.
 北|Towns in the north are very cold in winter.
+赤い|My older sister likes red hats.
+黒い|The black bag is mine.
+夏|Summers in Japan are very hot.
+冬|It snows a lot in my town in winter.
+空|The sky is very blue today.
+海|I swam in the sea last summer.
+池|There are a lot of fish in this pond.
+鳥|There is a small bird in the tree.
+犬|Our dog is big.
+動物|What kind of animals do you like?
+南|Countries in the south are warm even in winter.
+東|There is a big park east of the station.
+西|In the evening, the western sky turned red.
+寒い|It is very cold this morning.
+頭|I have a headache, so I'll go to bed early today.
+足|I walked a lot, so my feet hurt.
+手|Let's wash our hands before eating.
+口|Please open your mouth wide.
+体|My father is a very big man.
+薬|You take this medicine three times a day.
+病気|My mother is sick in bed.
+医者|My older brother is a doctor.
+病院|The hospital is open from nine to six.
+兄|My older brother is studying at a university in Tokyo.
+姉|My older sister works at a bank.
+弟|My younger brother is three years younger than me.
+家族|There are five people in my family.
+大人|It's 1,000 yen for adults and 500 yen for children.
+部屋|My room is on the second floor.
+台所|My mother is in the kitchen now.
+庭|There are three trees in the yard.
+窓|It's hot, so let's open the window.
+机|There is a book on the desk.
+電話|I'll make a phone call later.
+時計|I got a watch from my father for my birthday.
+傘|It's raining, so let's take an umbrella.
+財布|There is no money in my wallet.
+帽子|The child is wearing a yellow hat.
+靴|I put on my new shoes and went out.
+洋服|I bought clothes at a department store.
+上着|It was hot, so I took off my jacket.
+掃除|I clean my room on Sundays.
+洗濯|The weather is nice today, so I'll do the laundry.
+写真|Please show me the photos from your trip.
+歌|Do you know this song?
+音楽|Every night I listen to music before going to bed.
+映画|Would you like to go see a movie on Saturday?
+雑誌|I read a magazine on the train.
+手紙|A letter came from my mother back home.
+切手|I bought stamps at the post office.
+葉書|I sent my friend a postcard when I was traveling.
+野菜|Let's eat vegetables every day.
+果物|Which fruit do you like best?
+牛肉|Beef is cheap at this supermarket.
+牛乳|I drink milk every morning.
+紅茶|Excuse me, two black teas, please.
+砂糖|Do you take sugar in your coffee?
+地下鉄|I go to my university by subway.
+自転車|I went to the park by bicycle.
+飛行機|I'm flying back to my country next week.
+切符|Please buy your ticket over there.
+荷物|This luggage is heavy.
+旅行|I'm going on a trip with my family next month.
+銀行|There is a bank in front of the station.
+図書館|I studied at the library for three hours.
+大使館|I'm going to the embassy tomorrow.
+村|There is a small village in the mountains.
+国|What country are you from?
+左|Please turn left at the next corner.
+教室|There are ten students in the classroom.
+宿題|Yesterday's homework was difficult.
+質問|I asked the teacher a question after the test.
+辞書|May I use a dictionary during the test?
+鉛筆|Please write your name in pencil.
+英語|My older brother teaches English at a university.
+作文|I wrote an essay about my family.
+練習|I practice kanji every day.
+意味|I don't understand the meaning of this word.
+短い|I wrote a short letter to my friend.
+低い|This mountain is lower than that one.
+重い|This bag is very heavy.
+便利|This town has a lot of stores, so it's convenient.
+有名|This restaurant is famous for its curry.
+大切|Time is precious, so let's use it wisely.
 
 [write]
 水|I want to drink cold water.
@@ -37,6 +121,66 @@
 立つ|The person standing over there is a teacher.
 耳|My ear hurts, so I'm going to the hospital.
 新聞|My father reads the newspaper every morning.
+休み|There's no school tomorrow.
+男の子|There are two boys in the park.
+女の子|That girl is my younger sister's friend.
+外国人|There is a foreign teacher at this school.
+外|It's cold, so I don't want to go outside.
+大学|My younger sister will start college next year.
+学生|My older brother is an office worker, but I'm a student.
+先生|The teacher is in the classroom now.
+仕事|My father goes to work early in the morning.
+長い|This river is very long.
+広い|This park is very big.
+強い|The wind is strong today.
+少し|That was tiring, wasn't it? Let's rest a little.
+今日|I'm going shopping with a friend today.
+今朝|I got up at seven this morning.
+夕方|It started raining in the early evening.
+夜|I watch TV at home at night.
+午前|School starts at 8:30 in the morning.
+去年|I came to Japan last year.
+来年|I want to go to Japan next year.
+今週|I'm very busy this week.
+毎朝|I eat bread every morning.
+月曜日|There is a test on Monday.
+水曜日|The library is closed on Wednesdays.
+歩く|It's ten minutes to the station on foot.
+走る|The train was coming, so I ran to the station.
+入れる|I put a book in my bag.
+出す|I took a book out of my bag.
+教える|Excuse me, please tell me the way to the station.
+読む|Please read page three.
+使う|Please use this pen.
+持つ|Please bring a boxed lunch tomorrow.
+来る|A friend came to my house yesterday.
+言う|Excuse me, please say that again.
+会う|I met my teacher at the station yesterday.
+明るい|This room has big windows and is bright.
+秋|Food is delicious in fall.
+開ける|It's hot. Please open the window.
+後ろ|There is a bookshelf behind the teacher.
+上|There is an apple on the table.
+下|I rested a little under a tree.
+中|What is in this box?
+前|I'll be waiting in front of the station.
+何|What did you eat for lunch?
+風|The wind was strong yesterday.
+川|The children are playing in the river.
+木|There is a big tree in the yard.
+聞く|I listen to the radio every morning.
+昨日|I went to bed early yesterday.
+今月|I'm going to buy a new car this month.
+雪|It snowed last night.
+電気|It's dark, so please turn on the light.
+春|Spring has come. The flowers are pretty.
+目|My eyesight is bad, so I wear glasses.
+待つ|Please wait here a moment.
+話す|I talked with my mother on the phone yesterday.
+買い物|I went shopping with my mother at a department store.
+見る|I'm going to see a movie with a friend on Saturday.
+半分|I ate half of the cake.
+料理|My mother's cooking is delicious.
 
 [context]
 履く|I put on my shoes and then go outside.|put on (shoes, pants);put on (a top);put on (glasses);put on (a hat)
@@ -57,6 +201,78 @@
 ちょうど|It's exactly twelve o'clock now.|exactly;gradually;very;very, tough
 脱ぐ|In Japanese homes you take off your shoes before going in.|take off;turn off;get off;shut
 番号|Please tell me your phone number.|number;question;time;word
+涼しい|It was hot during the day, but it got cool at night.|cool;hot;busy;bright
+暖かい|It's warm today, so you don't need a jacket.|warm;cold (weather);cold (to touch);far
+元気|I was sick last week, but I'm fine now.|well, healthy;quiet;convenient;famous
+結婚|My older sister got married last year and now has one child.|marriage;question;practice;cleaning
+鍵|I don't have the key, so I can't get into the room.|key;umbrella;chopsticks;stamp
+靴下|I put on my socks and then my shoes.|socks;hat;glasses;jacket
+石鹸|Please wash your hands with soap.|soap;pencil;stamp;sugar
+封筒|I put the letter in an envelope and put a stamp on it.|envelope;refrigerator;vase;wallet
+静か|Everyone is studying, so please be quiet.|quiet;lively;convenient;good at
+賑やか|This town is lively, with lots of people and shops.|lively;quiet;free (not busy);bad at
+飲み物|What would you like to drink, coffee or tea?|drink;food;fruit;shopping
+甘い|This cake has a lot of sugar in it and is very sweet.|sweet;spicy;thin, weak;lukewarm
+辛い|This curry is so spicy that my mouth hurts.|spicy;sweet;weak, thin;round
+交番|I didn't know the way, so I asked a police officer at the police box.|police box;classroom;coffee shop;movie theater
+隣|There is a flower shop next to my house.|next door;entrance;hallway;front door
+近い|School is close to my house, so I walk there.|close;far;spacious;narrow
+遠い|The office is far from my house, so it takes two hours by train.|far;close;long;old
+上手|Yamada-san is good at singing, so everyone wants to listen.|good at;bad at;free (not busy);hard, tough
+下手|I'm bad at drawing, so I don't want to show people.|bad at;good at;famous;healthy
+軽い|This bag is light, so even a child can carry it.|light;heavy;expensive, high;old
+危ない|Please don't play here. There are a lot of cars, so it's dangerous.|dangerous;dirty;boring;few
+汚い|This room is very dirty, so let's clean it.|dirty;few;cool;bright
+冷たい|It's hot, so I want to drink cold water.|cold (to touch);hot;cold (weather);cool (weather)
+薄い|This coffee is a little weak. Did you put in a lot of water?|weak, thin;hot;sweet;heavy
+楽しい|Lots of friends came to yesterday's party, and it was a lot of fun.|fun;boring;painful;young
+嫌い|My younger brother dislikes fish and never eats it.|dislike;like;convenient;good at
+大丈夫|A: Does your head still hurt? B: No, I'm all right now.|all right;hard, tough;unpleasant;illness
+同じ|Tanaka-san and I go to the same school. We see each other in the classroom every day.|same;different;short;bad
+一緒|On my days off, my friends and I always hang out together.|together;famous;important;splendid
+初めて|Last year I flew on a plane for the first time. I had never been on one before.|for the first time;gradually;straight;probably
+時々|I usually eat at home, but I sometimes eat at a restaurant.|sometimes;gradually;not yet, still;exactly
+覚える|I learn five new kanji every day.|memorize;take (a shower);get up;be born
+座る|Please sit in that chair.|sit;listen;walk;swim
+生まれる|I was born in Tokyo in 1998.|was born;answered;closed (something);began
+磨く|I brush my teeth before going to bed.|brush;take (a shower);hang, make (a call);close
+見せる|Excuse me, please show me that bag. I'd like to buy it.|show;look;listen;read
+呼ぶ|Excuse me, please call a taxi. I want to go to the hospital.|call;play;drink;rest
+渡す|I handed my homework to the teacher in the classroom this morning.|handed over;crossed;stopped;took (time)
+渡る|I cross this bridge to get to the station.|cross;hand over;sit;take (a shower)
+疲れる|I walked a lot yesterday and got very tired.|got tired;began;rested;ended
+並ぶ|A lot of people are lined up in front of the store.|line up;arrange;blow;clear up
+並べる|Please set out the plates on the table.|arrange, set out;line up;stop;climb
+働く|My father works at a big bank.|work;cry;take (a shower);blow
+始まる|The movie starts at three and ends at five.|start;start (something);be born;close
+閉める|It's cold, so please close the window.|close;open;turn off;take off
+違う|A: Is this your umbrella? B: No, it isn't. Mine is black.|that's not right;understand;there is;need
+売る|That store sells old books.|sell;stop;sit;exist
+起きる|I get up at six every morning and leave home at seven.|get up;go to sleep;be born;close
+浴びる|I take a shower in the morning and then go to work.|take (a shower);wash;enter;wear
+要る|You need a passport when you go abroad.|need;there is (person);take;cut
+置く|Please put your bag on that desk.|put;sit;ride;arrive
+押す|Please press this button. The door will open.|press;pull;cut;call, read
+降りる|I'll get off the train at the next station.|get off;get on;enter;arrive
+返す|Today I returned the book I borrowed from the library.|returned (something);went home;got off;stopped
+切る|I cut the bread with a knife.|cut;drink;close;put on (a hat)
+着る|It's cold, so I'll put on a jacket and go out.|wear (tops);wear (shoes, pants);wear (a hat);fasten, tie
+締める|My father puts on a tie and goes to work every morning.|tie, fasten;wear (shoes, pants);wear (a hat);push
+吸う|Please don't smoke here.|don't smoke;don't take (a shower);don't read;don't pull, play
+住む|My older brother lives in Osaka now.|live;play;work;rest
+背|Tanaka-san is tall: 190 centimeters.|height;hand;mouth;face
+付ける|It's dark, isn't it? Please turn on the light.|turn on;turn off;close;wear
+止まる|Excuse me, does this train stop at the next station?|stop;cross;walk;open
+撮る|What pretty flowers! Let's take a picture here.|let's take (a photo);let's hang;let's turn on;let's open
+無くす|I lost my wallet on the train. I don't have any money now.|lost;stopped;got tired;answered
+習う|I take piano lessons from a teacher once a week.|learn, take lessons;sing;sit;answer
+登る|I climbed a high mountain with a friend on Sunday.|climbed;answered;lined up;got on
+箸|Japanese people eat with chopsticks.|chopsticks;umbrella;box;key
+貼る|I'm mailing a letter, so please put a stamp here.|stick on;close;get on;put on (a hat)
+ゆっくり|Excuse me, please speak a little more slowly. You're too fast for me to understand.|slowly;gradually;exactly;straight
+あまり|This book isn't very interesting.|not very;for the first time;exactly;a lot
+かかる|It takes an hour by train from my house to school.|take (time);hang, make (a call);stop;arrive
+まっすぐ|Please go straight along this street. The bank is on the left.|straight;gradually;exactly;very
 
 [para]
 昨夜|I watched TV last night.|I watched TV yesterday evening.;I watched TV yesterday morning.;I watched TV the night before last.;I watched TV this morning.
@@ -68,3 +284,39 @@
 誕生日|My birthday is June 15.|I was born on June 15.;I got married on June 15.;I came to Japan on June 15.;I went back to my country on June 15.
 食堂|This is a dining hall.|People eat meals here.;People read books here.;People buy stamps here.;People wash clothes here.
 易しい|This test is easy.|This test isn't difficult.;This test isn't long.;This test isn't interesting.;This test isn't new.
+おととし|I got married the year before last.|I got married two years ago.;I got married three years ago.;I got married a year ago.;I got married last month.
+あさって|There is a test the day after tomorrow.|There is a test the day after tomorrow.;There is a test the day after today.;There is a test next Monday.;There is a test on the first of next month.
+おばさん|This person is my aunt.|This person is my mother's younger sister.;This person is my younger sister.;This person is my mother's younger brother.;This person is my mother's mother.
+おばあさん|That person is Tanaka-san's grandmother.|That person is Tanaka-san's father's mother.;That person is Tanaka-san's father's older sister.;That person is Tanaka-san's mother's father.;That person is Tanaka-san's mother's younger sister.
+一人|I went on a trip alone.|Nobody went with me.;A friend went with me.;My whole family went.;I didn't go.
+留学生|Lin-san is an international student.|Lin-san came from abroad to study.;Lin-san came from abroad for fun.;Lin-san works abroad.;Lin-san has never been abroad.
+喫茶店|This is a coffee shop.|You drink coffee here.;You take the train here.;You mail letters here.;You borrow books here.
+郵便局|That is a post office.|You buy stamps and postcards there.;You buy bread and cake there.;You buy meat and fish there.;You buy shoes and bags there.
+お手洗い|Excuse me, where is the restroom?|Excuse me, where is the bathroom?;Excuse me, where is the exit?;Excuse me, where are the stairs?;Excuse me, where is the kitchen?
+毎晩|I listen to the radio every night.|I always listen to the radio at night.;I sometimes listen to the radio at night.;I always listen to the radio in the morning.;I sometimes listen to the radio in the morning.
+つまらない|That movie was boring.|That movie wasn't interesting.;That movie wasn't long.;That movie wasn't difficult.;That movie wasn't new.
+多い|This school has a large number of foreign students.|There are a lot of foreign students at this school.;There is one foreign student at this school.;There aren't many foreign students at this school.;There are no foreign students at this school.
+少ない|This park has few trees.|There aren't many trees in this park.;There are a lot of trees in this park.;The trees in this park aren't very tall.;The trees in this park are very beautiful.
+暗い|This room is dark.|This room isn't bright.;This room isn't big.;This room isn't cold.;This room isn't old.
+悪い|The weather was bad yesterday.|The weather wasn't good yesterday.;The weather was very good yesterday.;It wasn't very cold yesterday.;It was very warm yesterday.
+晴れる|It's sunny today.|The weather is nice today.;It's rainy today.;It's windy today.;It's snowing today.
+大勢|There is a crowd of children in the park.|There are a lot of children in the park.;There are a few children in the park.;There are two children in the park.;There are some older children in the park.
+大好き|My younger sister loves cats.|My younger sister likes cats very much.;My younger sister doesn't like cats very much.;My younger sister really dislikes cats.;My younger sister likes big cats.
+勤める|My older brother is employed at a hospital.|My older brother works at a hospital.;My older brother is resting at a hospital.;My older brother is waiting at a hospital.;My older brother is sleeping at a hospital.
+奥さん|This person is Yamada-san's wife.|Yamada-san is married to this person.;Yamada-san studies with this person.;Yamada-san works with this person.;Yamada-san is traveling with this person.
+終わる|My work ends at five.|I work until five.;I work from five.;I work for five hours.;I go to the office at five.
+出かける|My mother is out.|My mother isn't home right now.;My mother is sleeping at home right now.;My mother is in the kitchen right now.;My mother is on the phone right now.
+二十歳|I am twenty years old.|I was born twenty years ago.;I got married twenty years ago.;I was born on February 10.;I was born on the 20th.
+掃除|I cleaned my room yesterday.|I made my room neat and clean yesterday.;I made my room brighter yesterday.;I made my room warmer yesterday.;I made my room bigger yesterday.
+洗濯|My mother is doing the laundry. She's washing shirts.|My mother is washing shirts.;My mother is wearing a shirt.;My mother is buying shirts.;My mother is making shirts.
+自動車|My older brother bought a new automobile.|My older brother bought a new car.;My older brother bought a new bicycle.;My older brother bought a new book about trains.;My older brother bought a new phone.
+警官|That person is a police officer.|That person is a policeman.;That person is a doctor.;That person is a school teacher.;That person is a college student.
+温い|This tea is lukewarm.|This tea isn't very hot.;This tea isn't very sweet.;This tea isn't very expensive.;This tea isn't very good.
+ひと月|I was in Japan for a month.|I was in Japan for one month.;I was in Japan for one week.;I was in Japan for one day.;I was in Japan for one year.
+生徒|I am a student at this school.|I study at this school.;I teach at this school.;I founded this school.;I don't know this school.
+ペット|We have pets at home.|We have dogs and cats at home.;I have younger brothers and sisters at home.;We have chairs and desks at home.;We have a car and bicycles at home.
+休む|I took the day off work yesterday.|I didn't go to the office yesterday.;I left the office late yesterday.;I read a book at the office yesterday.;I ate lunch at the office yesterday.
+いくら|How much is this?|How many yen is this?;What is this?;Whose is this?;Where is this from?
+どなた|May I ask who that person is?|Who is that person?;What country is that person from?;How old is that person?;Where is that person?
+夕飯|Have you had supper yet?|Have you had dinner yet?;Have you had lunch yet?;Have you had breakfast yet?;Have you had your boxed lunch yet?
+嫌|I hate the idea of going to the party.|I don't want to go to the party.;I've never been to a party.;I don't have time to go to the party.;I'm fine with going to the party.

@@ -20,6 +20,90 @@
 祖母|My grandmother turns ninety this year.
 説明|The teacher explained how to use it.
 都合|Saturday isn't convenient for me.
+会議|There is a meeting from 1 p.m.
+連絡|Please contact me when you get to the station.
+出席|I will attend tomorrow's party.
+卒業|I will graduate from university next March.
+入学|My younger sister entered elementary school in April.
+授業|I don't have any afternoon classes today.
+復習|After I get home, I review what I learned today.
+予習|I'll prepare for tomorrow's class in advance.
+翻訳|This book has been translated into English.
+紹介|I introduced my friend to my family.
+注意|Please watch out for cars when you cross the street.
+空港|I took my parents to the airport.
+出発|The bus leaves at nine.
+案内|Let me show you around the town.
+観光|A lot of people come to Kyoto for sightseeing.
+反対|My parents are against my studying abroad.
+近所|A new supermarket has opened in my neighborhood.
+美術館|I saw a famous painting at the art museum.
+博物館|There are many old tools in the museum.
+駐車場|Please park your car in the parking lot.
+交差点|Please turn left at the next intersection.
+信号|Let's cross when the light turns green.
+急行|If you take the next express, you'll get there early.
+注文|I ordered spaghetti at the restaurant.
+品物|This store has all kinds of goods.
+お土産|I bought sweets as a souvenir of my trip.
+味|This soup tastes strange.
+招待|I invited my friends to my birthday party.
+複雑|This machine is very complicated to use.
+簡単|This dish is easy to make.
+普通|I usually eat bread in the morning.
+工業|Industry is thriving in this town.
+丈夫|This bag is sturdy and will last a long time.
+熱心|Tanaka-san is studying enthusiastically.
+珍しい|This is a rare flower in Japan.
+悲しい|That movie was very sad.
+厳しい|The new teacher is very strict.
+不便|This place is far from the station and inconvenient.
+残念|It's a real shame that we lost the game.
+比べる|I compared the prices at two stores.
+泣く|A baby is crying in the next room.
+守る|You must keep your promises.
+政治|My father often watches news about politics.
+経済|I plan to study economics at university.
+社会|I'll finish school and go out into the working world.
+技術|Japan's car technology is famous.
+原因|The cause of the accident is still unknown.
+関係|These two incidents are not related.
+興味|I'm interested in foreign music.
+趣味|My hobby is taking photos.
+将来|I want to be a doctor in the future.
+理由|Please tell me the reason you quit your job.
+地震|There was a big earthquake last night.
+季節|Spring is my favorite season.
+湖|This lake is the largest in Japan.
+島|I took a boat to a small island.
+星|You can see the stars clearly tonight.
+石|I picked up a round stone by the river.
+畑|My grandfather grows vegetables in his field.
+番組|What is your favorite TV show?
+人口|The population of this town is fifty thousand.
+国際|My older sister is making an international call.
+競争|Those two stores are competing by lowering their prices.
+法律|Under this country's law, you can drink alcohol from age twenty.
+田舎|I'm going to my grandmother's place in the country for summer vacation.
+腕|My arm hurts, so I can't carry my bags.
+枝|A branch of the tree is broken.
+鏡|I comb my hair while looking in the mirror.
+壁|A picture is hanging on the wall of the room.
+警察|I lost my wallet, so I went to the police.
+選ぶ|Please choose what you like from these.
+美しい|You can see beautiful scenery from the top of the mountain.
+運動|I exercise every day for my health.
+火事|There was a fire nearby last night.
+客|That store always has a lot of customers.
+教会|I go to church on Sunday mornings.
+公務員|My father is a city government employee.
+神社|My family went to a shrine at New Year's.
+水道|There's no water coming out of the tap.
+戦争|My grandfather told me about the war.
+途中|I ran into my teacher on the way to school.
+文法|I'm studying Japanese grammar.
+港|A big ship is docked at the port.
+息子|My son will be a high school student next year.
 
 [write]
 予約|I made a reservation at a restaurant.
@@ -37,6 +121,66 @@
 森|I saw a small bird in the forest.
 習慣|I want to get into the habit of waking up early.
 試合|I have an important match next week.
+最近|I've been very busy lately.
+最初|It was hard at first, but now it's easy.
+最後|I read the book to the end.
+特急|I'm going to Kyoto by limited express.
+用事|I have something to do today, so I'm going home early.
+両方|Please hold it with both hands.
+旅館|I stayed at an old Japanese inn.
+小学校|My younger brother is in third grade.
+社長|The company president is abroad right now.
+部長|Excuse me, do you have a moment? (to a department manager)
+課長|Someone called for the section chief.
+試験|I have an English exam tomorrow.
+時代|This is a painting from the Edo period.
+女性|That woman is my teacher.
+生産|This factory produces cars.
+席|Excuse me, is this seat free?
+大事|This is a precious watch that my mother gave me.
+正しい|Please circle the correct answer.
+建てる|They are building a hotel in front of the station.
+通る|I take this street to school every day.
+住所|Please write your name and address here.
+受ける|I'm taking a Japanese test next month.
+打つ|I hit the ball hard.
+起こす|Please wake me up at six tomorrow morning.
+落ちる|A lot of leaves have fallen.
+店員|I asked the store clerk the price.
+着物|My older sister wore a kimono at the wedding.
+親|I went shopping with my parents on my day off.
+心|Yamada-san is a kind-hearted person.
+力|My older brother is very strong.
+光る|Stars are shining in the sky.
+林|There is a small grove behind the house.
+会場|Where is the party being held?
+会話|We practice Japanese conversation.
+数学|I'm not good at math.
+水泳|I want to take swimming lessons when summer comes.
+小説|This novel is very popular.
+発音|Is Japanese pronunciation difficult?
+文学|I'm studying Japanese literature at university.
+生活|I've gotten used to living alone.
+問題|This question is too difficult for me.
+動物園|I went to the zoo with my child.
+利用|When you use the meeting room, please write your name at the reception desk.
+無理|Please don't push yourself when you're tired.
+夢|I had a scary dream last night.
+雲|There are white clouds in the sky.
+船|I went to the island on a big ship.
+急|It suddenly started to rain.
+親切|A person I met on the street kindly showed me the way.
+勝つ|We won yesterday's game.
+負ける|We lost the soccer game.
+投げる|Please throw the ball to me.
+集める|My hobby is collecting foreign stamps.
+忘れる|I left my umbrella in the classroom.
+送る|I sent a package to my parents back home.
+思う|I think this book is very good.
+考える|Please think carefully before you answer.
+乗り物|This town has no convenient transportation.
+男性|There is a young man at the reception desk.
+高校|My older brother teaches math at a high school.
 
 [context]
 間に合う|I ran, so I made it in time for the train.|made it in time;was delivered;was found;continued
@@ -63,6 +207,102 @@
 相談|I talked with my parents about studying abroad.|discussion, asking for advice;sightseeing;invitation;an order
 機会|At work I don't have many chances to talk with Japanese people.|a chance;convenience;a hobby;daily life
 叱る|I was talking with a friend in class and got scolded by the teacher.|was scolded;was praised;was stepped on;was robbed
+届く|The package my mother sent from home arrived yesterday.|arrived;delivered;carried;picked up
+引っ越す|I plan to move to a bigger apartment next month.|move (to a new home);tell, convey;replace;tidy up
+見つける|I finally found my lost key under the desk.|found;was found;compared;made a mistake
+見つかる|I'm having trouble because I just can't find a good job.|not be found;not find (something);not stop;not change
+決める|Let's talk it over together and decide where to go on our trip.|let's decide;let's stop;let's quit;let's close
+決まる|The meeting time has been set for three o'clock.|was decided;decided (something);continued;started (something)
+乾く|The weather is nice today, so the laundry will dry quickly.|dry;get wet;get dirty;get cold
+壊す|My younger brother broke my camera, so I can't take pictures now.|break (something);be broken;fall over;be late
+直す|I had my father fix the clock that had stopped working.|fix;break;lose;get wrong
+包む|It's a present, so please wrap it in pretty paper.|wrap;bake;pick up;step on
+挨拶|When you see your teacher in the morning, greet them with "Good morning."|greeting;introduction;promise;invitation
+地図|It was my first time in the town, so I walked around looking at a map.|map;diary;comic book;dictionary
+売り場|Excuse me, what floor is the shoe department on?|sales floor;venue;reception desk;office
+柔らかい|This bread is soft, so even an elderly woman can eat it.|soft;hard;bitter;deep
+焼く|Please grill this fish for about five minutes before you eat it.|grill, bake;boil (water);paint, spread;break
+足りる|A thousand yen isn't enough, so please lend me a little more.|not be enough;not pay;not change;not stick
+払う|I'll pay for the meal.|pay;pick up;be enough;visit, ask
+お祝い|I gave my friend a pretty plate to celebrate their wedding.|celebration gift;get-well visit;change (money);thank-you gift
+喧嘩|When I was a child, I often fought with my younger brother and got scolded by our mother.|fight;contact;taking care;plan
+別れる|I said goodbye to my friend in front of the station and went home alone.|part from;forget;crack;break down
+手伝う|When I moved, my friend helped me carry my things.|help;ask (a favor);decorate;inform
+頼む|I was busy, so I asked my younger brother to do the shopping.|asked (a favor);helped;gathered;was conveyed
+真面目|Yamada-san is a serious student who has never missed a class.|serious, diligent;boring;enough;inconvenient
+素晴らしい|The view from the top of the mountain was truly wonderful. I took lots of photos.|wonderful;embarrassing;strict;lonely
+恥ずかしい|I fell down in front of everyone, and it was really embarrassing.|embarrassing;rare;kind;beautiful
+寂しい|All my friends have gone back to their countries, and I'm very lonely.|lonely;kind;amazing;deep
+優しい|My grandmother is a gentle person who has never once gotten angry.|gentle, kind;strict;scary;lonely
+用意|Our guests will be here soon, so I'll get the tea ready.|preparation;errand;interval;injury
+伝える|If you see Tanaka-san, please tell them that tomorrow's meeting starts at ten.|tell, pass on;ask;memorize;look up
+変わる|Please cross after the light changes from red to green.|change;change (something);turn;spin
+続く|It kept raining for three days, and the river rose.|continue;continue (something);arrive;move
+間違える|I got the phone number wrong and called a stranger.|get wrong;memorize;replace;ask
+思い出す|When I look at this photo, I remember my childhood.|remember, recall;be surprised;pull out;memorize
+驚く|There was a sudden loud noise in the middle of the night, and I was startled.|was surprised;prayed;chose;slept
+困る|I lost my passport on my trip and was in real trouble.|was in trouble;carried;won;touched
+怒る|My younger brother ate my cake, so I got angry.|got angry;laughed;was glad;slept
+倒れる|The big tree in the yard fell over in yesterday's strong wind.|fell over;got cold;stopped (rain);closed
+逃げる|When I opened the door, the dog got out and ran away.|run away;throw;lower;bend
+捕まえる|The police caught the thief who broke into the store.|caught;got wrong;replaced;thought
+育てる|My mother grows all kinds of flowers in the yard.|grow, raise;throw away;build;compare
+予定|I'm planning to see a movie with a friend next Saturday.|plan;reservation;preparing for class;preparation
+咲く|In spring, lots of flowers bloom in the park.|bloom;cry;blow;shine
+植える|I planted three small trees in the yard.|planted;attached;grew;fell
+飼う|I've had a dog at home since I was a child. I take it for a walk every day.|keep (a pet);plant;pick up;break
+浅い|This river is shallow, so it's safe for children to play in.|shallow;deep;bitter;far
+嘘|What she said was a lie. It wasn't true.|lie;place;reason;feeling
+お祭り|In summer, this town has a festival where everyone dances together.|festival;get-well visit;thanks;talk
+飾る|I decorated the table with flowers and waited for the guests.|decorate;go home;pay;spin
+噛む|Please chew your food well.|chew;step on;rest;wrap
+通う|My daughter goes to high school by bicycle every day.|commute;pass through;go around;remain
+探す|My glasses are missing, and I'm looking around the room, but I can't find them.|look for;make noise;decorate;break
+騒ぐ|Please don't be noisy in the library. People are studying.|don't make noise;don't hurry;don't forget;don't fall down
+触る|Please don't touch this painting with your hands. Just look at it.|don't touch;don't spin;don't decorate;don't move
+滑る|It's easy to slip on the road on snowy days, so please be careful.|slip;cross;turn;stop
+床屋|My hair had gotten long, so I went to the barber and had it cut.|barber shop;dentist;fruit and vegetable store;inn
+苦い|This medicine is very bitter, so children don't want to take it.|bitter;sleepy;terrible;dark
+日記|Before bed, I write about what happened that day in my diary.|diary;novel;weather;dictionary
+盗む|Someone stole my wallet at the station.|was stolen;was stepped on;was called;was asked
+熱|I have a fever of 39 degrees, so I'm taking the day off.|fever;hot water;blood;fire
+眠い|I only slept two hours last night, so I'm very sleepy.|sleepy;terrible;bitter;hard
+引き出し|My important letters are in the desk drawer.|drawer;closet;mirror;air conditioning
+太る|I ate cake every day and ended up gaining three kilos.|gain weight;lose weight;stretch;close
+布団|At Japanese inns, you sleep on a futon laid out on the tatami.|futon;bag;wall;desk
+具合|My stomach is bothering me, so I'm going to the hospital.|condition;convenience;way of doing;appearance
+必ず|It's an important meeting, so please be sure to come tomorrow.|without fail;never;not at all;not easily
+決して|I will never tell anyone this secret.|never;quite a lot;roughly;very
+邪魔|If you leave your bags in the middle of the path, you'll be in people's way.|obstacle, in the way;preparation;being away;care
+過ぎる|It was past twelve when I had lunch.|pass;be finished;stop;be late
+済む|When you're done with work, would you like to go get something to eat?|be finished;stop;break;step on
+足す|It's bland, so please add a little salt.|add;turn off;fix;bend
+訪ねる|Yesterday I visited my teacher's home for the first time in a while.|visited;told;replaced;welcomed
+例えば|I like sweet things, for example, cake and chocolate.|for example;but;that much;and then
+楽しみ|I'm really looking forward to next month's trip.|looking forward to;feeling;hobby;interest
+連れる|On Sunday I took my children to the zoo.|take (a person) along;carry (a thing);transport;pick up
+似る|People tell me I look a lot like my mother.|resemble;be visible;fit;be used to
+塗る|My father painted the old wall white.|painted;baked;folded;took
+残る|I made a lot of food, so there was some left over.|be left over;stop;spin;move
+久しぶり|I saw my friend for the first time in ages and we talked about all sorts of things. We hadn't seen each other in five years.|after a long time;with all one's effort;last;first
+深い|This lake is very deep, so it's dangerous for children to swim in it.|deep;short;thin;round
+踏む|The person next to me stepped on my foot on the train.|was stepped on;was stolen;was wrapped;was bitten
+迎える|My friend is coming to Japan, so I'm going to the airport to pick them up.|pick up, welcome;see off;ask;part
+戻る|I had forgotten something, so I hurried back home.|went back;remained;went around;went down
+役に立つ|This dictionary is very useful when you study Japanese.|be useful;come to like;catch a cold;get hurt
+止む|Let's go for a walk when the rain stops.|stop (rain);be finished;fly;step on
+揺れる|The house shook in the earthquake, and books fell off the shelf.|shake;get wet;be late;get dark
+汚れる|I walked on a rainy day, so my shoes got dirty. I have to wash them.|get dirty;break off;tear;dry
+寄る|On my way home from work, I stopped by a bookstore and bought a magazine.|stop by;break;decorate;win
+割れる|I dropped the glass and it broke.|break (into pieces);break off, snap;burn;shake
+うれしい|I passed the exam, and I'm very happy.|happy;sad;scary;terrible
+すっかり|It was a long time ago, so I've completely forgotten.|completely;firmly;clearly;slowly
+はっきり|With my glasses on, I can see even distant letters clearly.|clearly;completely;carelessly;being surprised
+しばらく|I'm a little tired, so let's rest here for a while.|for a while;once in a while;these days;soon
+そろそろ|It's already nine. I should be going soon.|about time to;quite, not easily;roughly;these days
+ほとんど|It's Sunday, so almost all the stores are closed. Only one is open.|almost all;not at all;never;soon
+どんどん|More and more foreign tourists have been coming, and the town has become lively.|rapidly, more and more;about time to;once in a while;not at all
+もうすぐ|It's almost summer vacation. Are you going anywhere?|soon;a little while ago;the other day;once in a while
 
 [para]
 留守|My father is out now.|My father is not at home now.;My father is busy now.;My father is sleeping now.;My father is taking time off work now.
@@ -77,3 +317,51 @@
 増える|The population of this town is growing.|More people are living in this town.;Fewer people are living in this town.;Fewer people are coming to this town.;The people working in this town are getting younger.
 乗り換える|I changed trains at Shinjuku.|I got off the train at Shinjuku and got on another one.;I got off the train at Shinjuku and walked home.;I got on the train at Shinjuku and got off at Tokyo.;I waited for the train at Shinjuku and met a friend.
 世話|My mother takes care of the dog every day.|My mother feeds and walks the dog every day.;My mother takes photos and draws pictures of the dog every day.;My mother reads books about dogs and watches TV every day.;My mother talks about dogs and sings songs every day.
+亡くなる|My grandfather passed away last year.|My grandfather died last year.;My grandfather got sick last year.;My grandfather was hospitalized last year.;My grandfather quit his job last year.
+拝見|I have read your letter, Professor. (humble)|I read the teacher's letter.;I wrote a letter to the teacher.;I mailed a letter to the teacher.;I lost the teacher's letter.
+召し上がる|The teacher had some cake. (respectful)|The teacher ate the cake.;The teacher made the cake.;The teacher bought the cake.;The teacher brought the cake.
+伺う|I will call on my teacher at home tomorrow. (humble)|I will go to my teacher's house tomorrow.;I will stay overnight at my teacher's house tomorrow.;I will phone my teacher's house tomorrow.;I will work at my teacher's house tomorrow.
+おっしゃる|"It's all right," the teacher said. (respectful)|The teacher said, "It's all right.";The teacher wrote, "It's all right.";The teacher thought, "It's all right.";The teacher read out, "It's all right."
+ご覧になる|Have you had a look at this photo? (respectful)|Did you see this photo?;Did you take this photo?;Did you receive this photo?;Do you have this photo?
+参る|My father will be here shortly. (humble)|My father will come soon.;My father will go to bed soon.;My father will get up soon.;My father will eat soon.
+差し上げる|I presented flowers to my teacher. (humble)|I gave flowers to my teacher.;I got flowers from my teacher.;I showed flowers to my teacher.;I asked my teacher for flowers.
+いただく|I received a book from my teacher. (humble)|My teacher gave me a book.;I gave my teacher a book.;My teacher lent me a book.;I returned a book to my teacher.
+くださる|The president was kind enough to give me this watch.|I got this watch from the president.;I gave this watch to the president.;I sold this watch to the president.;I showed this watch to the president.
+なさる|The teacher takes a walk every morning. (respectful)|The teacher goes for a walk every morning.;The teacher watches people walk every morning.;The teacher skips the walk every morning.;The teacher forgets the walk every morning.
+ご存じ|Do you happen to know that person? (respectful)|Do you know that person?;Are you waiting for that person?;Are you looking for that person?;Have you learned who that person is?
+大抵|I'm usually home on Sundays.|I'm at home most Sundays.;I'm rarely at home on Sundays.;I'm never at home on Sundays.;I'm only at home in the morning on Sundays.
+最も|This is the oldest building in town.|This is the oldest building in town.;This is the second oldest building in town.;This is the only old building in town.;This is a rather old building in town.
+非常に|This problem is extremely difficult.|This problem is very difficult.;This problem is a little difficult.;This problem isn't very difficult.;This problem isn't difficult at all.
+大体|I'm mostly done with my homework.|I have just a little homework left.;I have finished all my homework.;I haven't started my homework yet.;I have finished only half of my homework.
+以外|This store is open except on Sundays.|This store is closed only on Sundays.;This store is open only on Sundays.;This store is open on Sundays, too.;This store is closed every day.
+倍|This store has twice as many customers as last year.|There were 100 last year, but 200 came this year.;There were 200 last year, but 100 came this year.;There were 100 last year, and 100 came this year, too.;There were 100 last year, but 102 came this year.
+冷える|The beer is well chilled.|The beer is very cold.;The beer has become very tasty.;The beer has become very cheap.;There is very little beer left.
+金持ち|That person is rich.|That person has a lot of money.;That person has no money at all.;That person doesn't spend a lot of money.;That person is borrowing money.
+お礼|I thanked Tanaka-san.|I said "Thank you very much" to Tanaka-san.;I said "Good night" to Tanaka-san.;I said "How are you?" to Tanaka-san.;I said "Excuse me for leaving first" to Tanaka-san.
+復習|I went over yesterday's lesson.|I studied what I learned yesterday once more.;I studied tomorrow's material ahead of time.;I missed yesterday's class.;I forgot the homework from yesterday's class.
+予習|I prepared for tomorrow's class.|I studied tomorrow's material ahead of time.;I studied what we learned yesterday once more.;I said I would miss tomorrow's class.;I checked the time of tomorrow's class.
+欠席|Tanaka-san was absent from today's meeting.|Tanaka-san didn't attend today's meeting.;Tanaka-san was late for today's meeting.;Tanaka-san spoke at today's meeting.;Tanaka-san was asleep in today's meeting.
+卒業|My older brother graduated from university last year.|My older brother was a university student until last year.;My older brother has been a university student since last year.;My older brother became a university teacher last year.;My older brother failed the university exam last year.
+細かい|I don't have any small change.|I don't have any 10- or 100-yen coins.;I don't have a 10,000-yen bill.;I don't have any foreign money.;I don't have any money in the bank.
+空く|The morning train wasn't crowded.|There weren't many people on the morning train.;There were many people on the morning train.;The morning train was fast.;The morning train was late.
+やめる|My father quit smoking.|My father doesn't smoke anymore.;My father still smokes.;My father went to buy cigarettes.;My father smoked one cigarette.
+盛ん|Soccer is popular in this country.|Many people play soccer in this country.;Many people don't know soccer in this country.;You can't play soccer in this country.;Soccer has only just begun in this country.
+輸出|This country exports rice.|This country sells rice to other countries.;This country buys rice from other countries.;This country receives rice from other countries for free.;This country doesn't grow much rice.
+輸入|This company imports wine.|This company buys wine from other countries.;This company sells wine to other countries.;This company makes wine abroad.;This company drinks wine abroad.
+治る|I've finally gotten over my cold.|I'm finally well again.;I finally went to the hospital.;I finally bought medicine.;It's finally quiet.
+昔|Long ago, there used to be a school here.|A long time ago, there was a school here.;A little while ago, there was a school here.;There was a school here last month.;There is a school here now.
+今夜|I'll give you a call tonight.|I'll call you tonight.;I'll call you tomorrow night.;I'll call you late this afternoon.;I'll call you tomorrow morning.
+再来週|There is an exam the week after next.|There is an exam in the week following next week.;There is an exam in the week following this week.;There is an exam in the month following next month.;There is an exam every week.
+この間|I ran into my teacher at the station the other day.|I met my teacher at the station a few days ago.;I met my teacher at the station many years ago.;I met my teacher at the station just now.;I met my teacher at the station many times.
+無くなる|We've run out of milk.|There isn't a single carton of milk left.;There is still one carton of milk.;The milk is in the refrigerator.;You'd better not drink the milk.
+知らせる|Please let me know when the time is decided.|Please tell me when the time is decided.;Please memorize it when the time is decided.;Please write it when the time is decided.;Please wait when the time is decided.
+尋ねる|I asked for directions at the station.|At the station I asked, "How do I get there?";At the station I said, "Please be careful.";At the station I told someone, "Please go straight.";At the station I said, "I'll be waiting here."
+支度|I'm getting ready to go out.|I'm making preparations to go out.;I'm choosing a place to go.;I'm waiting for the time to go out.;I'm looking at people going out.
+別|Let's go to a different store.|Let's go to another store.;Let's go to the same store.;Let's go to a nearby store.;Let's go to a new store.
+帰り|I did some shopping after school on my way back.|I went shopping on the way home from school.;I went shopping on the way to school.;I went shopping inside the school.;I skipped school and went shopping.
+一生懸命|I worked as hard as I could.|I worked very hard.;I worked only a little.;I worked happily.;I worked alone.
+二階建て|My house is a two-story house.|My house has a first floor and a second floor.;My home is on the second floor of an apartment building.;My house has two rooms.;My house is the second one from the station.
+ちっとも|This book isn't the least bit interesting.|This book isn't interesting at all.;This book has become more interesting than before.;This book is very interesting.;This book is a little interesting.
+よろしい|Would it be all right if I sat here? (polite)|May I sit here?;Were you sitting here?;Do you want to sit here?;Won't you sit here?
+だめ|You can't take photos here.|You must not take photos here.;You may take photos here.;Let's take photos here.;I have never taken photos here.
+すごい|It rained incredibly hard yesterday.|It rained a great deal yesterday.;It rained only a little yesterday.;The rain stopped quickly yesterday.;It didn't rain yesterday.
