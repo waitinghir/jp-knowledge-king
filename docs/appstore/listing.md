@@ -35,7 +35,7 @@ App Store Connect 上的文字都以這份為準。改版時先改這裡，再�
 日文,日語,學日文,日文檢定,背單字,挑戰,測驗,快問快答,日本語,語言學習,益智,學習遊戲,記憶,五十音,平假名,片假名,考試,練習,問答,詞彙,單字卡,自學,學習,能力試驗,外語,題庫,知識
 ```
 
-**描述**（1.8.0 送審時貼上；1.7.0 線上仍是舊描述）
+**描述**（1.8.6 起加上模擬考那一行，2026-12-26 送審）
 ```
 挑戰你的日文實力！
 
@@ -48,6 +48,7 @@ App Store Connect 上的文字都以這份為準。改版時先改這裡，再�
 答對得越快，分數越高；超過 10 秒就算超時。
 
 — 核心特色 —
+・單字模擬考：N5、N4、N3 各級 30 題、限時 25 分鐘，考完看分數和弱點分析
 ・每日任務：每天 3 個小目標和一個今日主題戰，完成就在月曆上蓋章
 ・答錯的字會在之後的對戰再出現，答對了才算「已掌握」
 ・首頁看得到練習天數和已掌握的字數
@@ -90,7 +91,7 @@ Race an opponent to answer Japanese vocab! Be fast, be right, and remember JLPT 
 n5,n4,n3,n2,hiragana,katakana,words,learn,study,exam,language,trivia,game,practice,nihongo,japan
 ```
 
-**Description** (paste with 1.8.0; 1.7.0 still has the old text)
+**Description** (mock test line added with 1.8.6, submitted 2026-12-26)
 ```
 Put your Japanese to the test!
 
@@ -103,6 +104,7 @@ Swipe to pick your level, then start a battle.
 The faster you answer correctly, the more points you score. Take longer than 10 seconds and it's a timeout.
 
 FEATURES
+- JLPT vocabulary mock tests for N5, N4 and N3: 30 questions in 25 minutes, with your score and weak spots.
 - Daily missions: three small goals and a daily theme battle each day. Finish them to stamp your calendar.
 - Words you miss come back in later battles, and only count as mastered once you get them right.
 - See your practice days and mastered words on the home screen.
